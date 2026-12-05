@@ -22,6 +22,14 @@ declare global {
     selectChestType?: (el: HTMLElement, moveType: string) => void;
     selectLangdonType?: (el: HTMLElement, moveType: string) => void;
     selectStrathType?: (el: HTMLElement, moveType: string) => void;
+    turnstile?: {
+      render: (
+        container: HTMLElement,
+        options: { sitekey: string; theme?: "light" | "dark" | "auto" }
+      ) => string;
+      reset: (widgetId?: string) => void;
+      remove: (widgetId?: string) => void;
+    };
   }
 }
 
@@ -36,6 +44,65 @@ export function PageContentRenderer({ page }: { page: PageData }) {
     const cleanups: Array<() => void> = [];
     const todayStr = new Date().toISOString().split("T")[0];
     const formLoadTime = Math.floor(Date.now() / 1000);
+    const turnstileSiteKey =
+      process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY?.trim() || "";
+    let contactTurnstileWidgetId: string | undefined;
+
+    // 0. Mount Cloudflare Turnstile widget on Contact Page Form
+    const contactForm = root.querySelector<HTMLFormElement>(".contact-form-card form");
+    if (contactForm && turnstileSiteKey) {
+      let slot = contactForm.querySelector<HTMLElement>(".turnstile-slot");
+      if (!slot) {
+        slot = document.createElement("div");
+        slot.className = "turnstile-slot";
+        slot.style.margin = "4px 0";
+        const submitBtn = contactForm.querySelector('button[type="submit"]');
+        if (submitBtn) {
+          contactForm.insertBefore(slot, submitBtn);
+        } else {
+          contactForm.appendChild(slot);
+        }
+      }
+
+      const mountTurnstile = () => {
+        if (!slot || !window.turnstile || contactTurnstileWidgetId) return;
+        slot.innerHTML = "";
+        contactTurnstileWidgetId = window.turnstile.render(slot, {
+          sitekey: turnstileSiteKey,
+          theme: "light",
+        });
+      };
+
+      if (window.turnstile) {
+        mountTurnstile();
+      } else {
+        let script = document.querySelector<HTMLScriptElement>(
+          'script[data-cf-turnstile="true"]'
+        );
+        if (!script) {
+          script = document.createElement("script");
+          script.src =
+            "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+          script.async = true;
+          script.defer = true;
+          script.setAttribute("data-cf-turnstile", "true");
+          document.head.appendChild(script);
+        }
+        script.addEventListener("load", mountTurnstile);
+        cleanups.push(() => script?.removeEventListener("load", mountTurnstile));
+      }
+
+      cleanups.push(() => {
+        if (contactTurnstileWidgetId && window.turnstile) {
+          try {
+            window.turnstile.remove(contactTurnstileWidgetId);
+          } catch {
+            // ignore cleanup errors
+          }
+          contactTurnstileWidgetId = undefined;
+        }
+      });
+    }
 
     // 1. Enforce min=today on date pickers
     root.querySelectorAll<HTMLInputElement>('input[type="date"]').forEach((el) => {
@@ -158,18 +225,31 @@ export function PageContentRenderer({ page }: { page: PageData }) {
         document.getElementById("sidebarFormSuccess");
 
       const originalBtnHtml = submitBtn ? submitBtn.innerHTML : "Send Message";
+      const formData = new FormData(form);
+      const isContactCardForm = Boolean(form.closest(".contact-form-card"));
+
+      if (isContactCardForm && turnstileSiteKey) {
+        const token = String(formData.get("cf-turnstile-response") || "").trim();
+        if (!token) {
+          void showErrorAlert(
+            "Verification Required",
+            "Please complete the security verification check before submitting."
+          );
+          return;
+        }
+      }
+
       if (submitBtn) {
         submitBtn.innerHTML = "<span>Sending Request...</span>";
         submitBtn.disabled = true;
       }
 
-      const formData = new FormData(form);
       if (!formData.has("form_type")) {
         if (form.id === "sidebarBusinessQuoteForm") {
           formData.append("form_type", "Commercial Left Sidebar");
         } else if (form.id === "sidebarQuoteForm") {
           formData.append("form_type", "Residential Sticky Sidebar");
-        } else if (form.closest(".contact-form-card")) {
+        } else if (isContactCardForm) {
           formData.append("form_type", "Contact Page Form");
         } else {
           formData.append("form_type", "Website Quote Form");
@@ -189,6 +269,9 @@ export function PageContentRenderer({ page }: { page: PageData }) {
               "Thank you! Our Calgary dispatch team will contact you shortly."
             );
           } else {
+            if (isContactCardForm && contactTurnstileWidgetId && window.turnstile) {
+              window.turnstile.reset(contactTurnstileWidgetId);
+            }
             void showErrorAlert(
               "Submission Failed",
               data?.message || "Unable to send inquiry. Please call 587-839-9052."
@@ -200,6 +283,9 @@ export function PageContentRenderer({ page }: { page: PageData }) {
           }
         })
         .catch(() => {
+          if (isContactCardForm && contactTurnstileWidgetId && window.turnstile) {
+            window.turnstile.reset(contactTurnstileWidgetId);
+          }
           void showErrorAlert(
             "Connection Error",
             "Please call us directly at 587-839-9052."

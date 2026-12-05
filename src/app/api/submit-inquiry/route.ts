@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { DatabaseConfigError } from "@/lib/db";
 import { insertInquiry, updateInquiryEmailStatus } from "@/lib/inquiries-db";
 import { sendInquiryEmail } from "@/lib/mailer";
+import { isTurnstileConfigured, verifyTurnstileToken } from "@/lib/turnstile";
 
 const KNOWN_KEYS = new Set([
   "form_type",
@@ -23,6 +24,7 @@ const KNOWN_KEYS = new Set([
   "message",
   "pageUrl",
   "form_load_time",
+  "cf-turnstile-response",
 ]);
 
 export async function POST(request: NextRequest) {
@@ -79,6 +81,30 @@ export async function POST(request: NextRequest) {
         },
         { status: 400 }
       );
+    }
+
+    const turnstileToken = (payload["cf-turnstile-response"] || "").trim();
+    const requiresTurnstile =
+      isTurnstileConfigured() &&
+      (formType === "Contact Page Form" || Boolean(turnstileToken));
+
+    if (requiresTurnstile) {
+      const forwardedFor = request.headers.get("x-forwarded-for");
+      const remoteIp =
+        forwardedFor?.split(",")[0]?.trim() ||
+        request.headers.get("x-real-ip") ||
+        null;
+      const verifyResult = await verifyTurnstileToken(turnstileToken, remoteIp);
+      if (!verifyResult.success) {
+        return NextResponse.json(
+          {
+            success: false,
+            message:
+              "Security verification failed. Please complete the Turnstile check and try again.",
+          },
+          { status: 400 }
+        );
+      }
     }
 
     const extraFields: Record<string, string> = {};
