@@ -1,0 +1,465 @@
+{
+  "extractedAt": "2026-12-05T04:42:36.341Z",
+  "baseUrl": "https://alldaymovers.ca",
+  "siteName": "All Day Movers",
+  "header": {
+    "logoSrc": "/assets/images/logo.png",
+    "logoAlt": "AllDay Movers Calgary",
+    "topLinks": [],
+    "navItems": [
+      {
+        "label": "ABOUT US",
+        "href": "/about-us/",
+        "badge": null,
+        "megaTitle": null,
+        "megaCta": null,
+        "children": [
+          {
+            "title": "About Us",
+            "href": "/about-us/"
+          },
+          {
+            "title": "FAQ's",
+            "href": "/faqs/"
+          },
+          {
+            "title": "Blog",
+            "href": "/blog/"
+          },
+          {
+            "title": "Videos",
+            "href": "/videos/"
+          },
+          {
+            "title": "Insurance and Policy Claims",
+            "href": "/insurance-and-policy-claims/"
+          }
+        ]
+      },
+      {
+        "label": "RESIDENTIAL",
+        "href": "/residential-moving/",
+        "badge": "Popular",
+        "megaTitle": "Residential Moving Solutions",
+        "megaCta": {
+          "text": "Get Home Moving Estimate →",
+          "href": "/contact-us/"
+        },
+        "children": [
+          {
+            "title": "Storage Services",
+            "href": "/storage-services/"
+          },
+          {
+            "title": "Manpower Only",
+            "href": "/manpower-only/"
+          },
+          {
+            "title": "Appliances Moving",
+            "href": "/appliances-moving/"
+          },
+          {
+            "title": "Piano Moving",
+            "href": "/piano-moving/"
+          },
+          {
+            "title": "Seniors Moving",
+            "href": "/seniors-moving/"
+          },
+          {
+            "title": "Student Moving",
+            "href": "/student-moving/"
+          },
+          {
+            "title": "Packaging Materials",
+            "href": "/packaging-materials/"
+          },
+          {
+            "title": "Junk Removal",
+            "href": "/junk-removal/"
+          },
+          {
+            "title": "Antique & Art Moving",
+            "href": "/antique-and-art-moving/"
+          },
+          {
+            "title": "Furniture Transportation",
+            "href": "/furniture-transportation/"
+          },
+          {
+            "title": "Condo & Apartment Moving",
+            "href": "/condo-and-apartment-moving/"
+          }
+        ]
+      },
+      {
+        "label": "BUSINESS",
+        "href": "/commercial-moving/",
+        "badge": "B2B",
+        "megaTitle": "Commercial & Business Moving",
+        "megaCta": {
+          "text": "Request Commercial RFP →",
+          "href": "/contact-us/"
+        },
+        "children": [
+          {
+            "title": "Commercial Moving",
+            "href": "/commercial-moving/"
+          },
+          {
+            "title": "Business Factory Move",
+            "href": "/business-factory-move/"
+          },
+          {
+            "title": "Office Relocations",
+            "href": "/office-relocations/"
+          },
+          {
+            "title": "Office Furniture Moving",
+            "href": "/office-furniture-moving/"
+          },
+          {
+            "title": "White Gloves Service for B2B",
+            "href": "/white-gloves-service-for-b2b/"
+          },
+          {
+            "title": "Transportation of Items",
+            "href": "/transportation-of-items/"
+          },
+          {
+            "title": "IT and Computer Equipment Moving",
+            "href": "/it-and-computer-equipment-moving/"
+          },
+          {
+            "title": "School Moving and Public Areas Moving",
+            "href": "/school-moving-and-public-areas-moving/"
+          },
+          {
+            "title": "Installation and Removal of Furniture",
+            "href": "/installation-and-removal-of-furniture/"
+          }
+        ]
+      },
+      {
+        "label": "LONG DISTANCE",
+        "href": "/long-distance-moving-and-packing/",
+        "badge": "Coast-to-Coast",
+        "megaTitle": null,
+        "megaCta": null,
+        "children": [
+          {
+            "title": "Employee Relocation",
+            "href": "/employee-relocation/"
+          },
+          {
+            "title": "Cross Country Moving",
+            "href": "/cross-country-moving/"
+          },
+          {
+            "title": "Interprovincial Moving",
+            "href": "/interprovincial-moving/"
+          },
+          {
+            "title": "Long Distance Moving & Packing",
+            "href": "/long-distance-moving-and-packing/"
+          }
+        ]
+      },
+      {
+        "label": "LOCATIONS",
+        "href": "/locations/",
+        "badge": null,
+        "megaTitle": null,
+        "megaCta": null,
+        "children": []
+      },
+      {
+        "label": "CONTACT US",
+        "href": "/contact-us/",
+        "badge": null,
+        "megaTitle": null,
+        "megaCta": null,
+        "children": []
+      }
+    ]
+  },
+  "footer": {
+    "text": "Ready for a Smooth, Stress-Free Move? Speak with our Calgary moving specialists today. Transparent pricing, professional packing, and on-time arrival guaranteed. Call 587-839-9052 Request Free Estimate Calgary’s leading licensed and insured moving company. Delivering precision residential, commercial, and nationwide cross-country relocation services with white-glove care. Licensed & Insured WCB Alberta 4.9★ Google Rated BBB Accredited Residential Condo & Apartment Moving Appliances Moving Piano Moving Seniors Moving Student Moving Packaging Materials Storage Services Junk Removal Antique & Art Moving Furniture Transportation Manpower Only Business & B2B Commercial Moving Office Relocations Business Factory Move Office Furniture Moving White Gloves Service for B2B Transportation of Items IT & Computer Moving School & Public Moving Furniture Installation & Removal Company & Routes Cross Country Moving Interprovincial Moving Employee Relocation Long Distance Moving & Packing Locations & Service Areas About Us FAQ's Blog Videos Insurance & Policy Claims Dispatch & HQ Call Us Anytime 587-839-9052 Email Support info@alldaymovers.ca Main Office 1207 Martindale Blvd NE, Calgary, AB T3J 3Z9 Working Hours 24 Hours © 2026 AllDay Movers. All rights reserved. Registered & Insured in Alberta, Canada. Back to Top",
+    "columns": [],
+    "allLinks": [
+      {
+        "text": "Call 587-839-9052",
+        "href": "tel:5878399052"
+      },
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "",
+        "href": "https://www.facebook.com/alldaymoverscalgary/"
+      },
+      {
+        "text": "",
+        "href": "https://www.instagram.com/alldaymoversinc/"
+      },
+      {
+        "text": "",
+        "href": "https://www.youtube.com/@alldaymoverscalgary"
+      },
+      {
+        "text": "Condo & Apartment Moving",
+        "href": "/condo-and-apartment-moving/"
+      },
+      {
+        "text": "Appliances Moving",
+        "href": "/appliances-moving/"
+      },
+      {
+        "text": "Piano Moving",
+        "href": "/piano-moving/"
+      },
+      {
+        "text": "Seniors Moving",
+        "href": "/seniors-moving/"
+      },
+      {
+        "text": "Student Moving",
+        "href": "/student-moving/"
+      },
+      {
+        "text": "Packaging Materials",
+        "href": "/packaging-materials/"
+      },
+      {
+        "text": "Storage Services",
+        "href": "/storage-services/"
+      },
+      {
+        "text": "Junk Removal",
+        "href": "/junk-removal/"
+      },
+      {
+        "text": "Antique & Art Moving",
+        "href": "/antique-and-art-moving/"
+      },
+      {
+        "text": "Furniture Transportation",
+        "href": "/furniture-transportation/"
+      },
+      {
+        "text": "Manpower Only",
+        "href": "/manpower-only/"
+      },
+      {
+        "text": "Commercial Moving",
+        "href": "/commercial-moving/"
+      },
+      {
+        "text": "Office Relocations",
+        "href": "/office-relocations/"
+      },
+      {
+        "text": "Business Factory Move",
+        "href": "/business-factory-move/"
+      },
+      {
+        "text": "Office Furniture Moving",
+        "href": "/office-furniture-moving/"
+      },
+      {
+        "text": "White Gloves Service for B2B",
+        "href": "/white-gloves-service-for-b2b/"
+      },
+      {
+        "text": "Transportation of Items",
+        "href": "/transportation-of-items/"
+      },
+      {
+        "text": "IT & Computer Moving",
+        "href": "/it-and-computer-equipment-moving/"
+      },
+      {
+        "text": "School & Public Moving",
+        "href": "/school-moving-and-public-areas-moving/"
+      },
+      {
+        "text": "Furniture Installation & Removal",
+        "href": "/installation-and-removal-of-furniture/"
+      },
+      {
+        "text": "Cross Country Moving",
+        "href": "/cross-country-moving/"
+      },
+      {
+        "text": "Interprovincial Moving",
+        "href": "/interprovincial-moving/"
+      },
+      {
+        "text": "Employee Relocation",
+        "href": "/employee-relocation/"
+      },
+      {
+        "text": "Long Distance Moving & Packing",
+        "href": "/long-distance-moving-and-packing/"
+      },
+      {
+        "text": "Locations & Service Areas",
+        "href": "/locations/"
+      },
+      {
+        "text": "About Us",
+        "href": "/about-us/"
+      },
+      {
+        "text": "FAQ's",
+        "href": "/faqs/"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog/"
+      },
+      {
+        "text": "Videos",
+        "href": "/videos/"
+      },
+      {
+        "text": "Insurance & Policy Claims",
+        "href": "/insurance-and-policy-claims/"
+      },
+      {
+        "text": "587-839-9052",
+        "href": "tel:5878399052"
+      },
+      {
+        "text": "info@alldaymovers.ca",
+        "href": "mailto:info@alldaymovers.ca"
+      },
+      {
+        "text": "1207 Martindale Blvd NE, Calgary, AB T3J 3Z9",
+        "href": "https://maps.app.goo.gl/76Tm3V9Th1KgNGXj6"
+      }
+    ],
+    "mapEmbed": {
+      "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d320545.65502907697!2d-113.954956!3d51.122058!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5371639f61ab0943%3A0x61bb20a71bc8d627!2sAll%20Day%20Movers%20Inc%20-%20Best%20Packers%20%26%20Movers%20in%20Calgary%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sus!4v1790401591320!5m2!1sen!2sus",
+      "title": "All Day Movers Calgary Google Map"
+    }
+  },
+  "quoteModalForms": [
+    {
+      "id": "quoteModalForm",
+      "className": "quote-modal-form",
+      "action": null,
+      "method": "GET",
+      "fields": [
+        {
+          "tag": "select",
+          "type": "select",
+          "name": null,
+          "id": "moveType",
+          "label": "Move Type",
+          "placeholder": null,
+          "required": true,
+          "options": [
+            {
+              "value": "residential",
+              "text": "Residential Moving"
+            },
+            {
+              "value": "business",
+              "text": "Commercial & Office Moving"
+            },
+            {
+              "value": "long-distance",
+              "text": "Long Distance / Cross Canada"
+            },
+            {
+              "value": "storage",
+              "text": "Storage & Packing Only"
+            }
+          ]
+        },
+        {
+          "tag": "input",
+          "type": "date",
+          "name": null,
+          "id": "moveDate",
+          "label": "Preferred Move Date",
+          "placeholder": null,
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": null,
+          "id": "fromCity",
+          "label": "Moving From (Postal/City)",
+          "placeholder": "e.g. Calgary SW, AB",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": null,
+          "id": "toCity",
+          "label": "Moving To (Postal/City)",
+          "placeholder": "e.g. Edmonton, Vancouver, Toronto",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": null,
+          "id": "fullName",
+          "label": "Your Full Name",
+          "placeholder": "John Doe",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": null,
+          "id": "phoneNum",
+          "label": "Phone Number",
+          "placeholder": "587-839-9052",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false,
+          "text": "Calculate & Lock In My Rate"
+        }
+      ]
+    }
+  ],
+  "externalResources": {
+    "fonts": [
+      "https://fonts.googleapis.com",
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap"
+    ],
+    "icons": [],
+    "favicons": [
+      {
+        "rel": "icon",
+        "type": "image/png",
+        "href": "/favicon.png"
+      },
+      {
+        "rel": "shortcut icon",
+        "type": "image/x-icon",
+        "href": "/favicon.ico"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "type": null,
+        "href": "/favicon.png"
+      }
+    ],
+    "googleSiteVerification": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+  }
+}

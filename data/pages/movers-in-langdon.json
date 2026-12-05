@@ -1,0 +1,356 @@
+{
+  "slug": "movers-in-langdon",
+  "route": "/movers-in-langdon/",
+  "url": "https://alldaymovers.ca/movers-in-langdon/",
+  "finalUrl": "https://alldaymovers.ca/movers-in-langdon/",
+  "pageType": "location",
+  "httpStatus": 200,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/movers-in-langdon/",
+    "lastmod": "2026-09-26",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Movers in Langdon, AB | Residential & Commercial Moves",
+    "description": "Need movers in Langdon? Get professional help with household moves, office relocations, furniture transport and moves to destinations across Alberta.",
+    "canonical": "https://alldaymovers.ca/movers-in-langdon/",
+    "robots": null,
+    "keywords": null,
+    "openGraph": {
+      "og:title": "Best Movers in Langdon | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "og:description": "Looking for the best movers in Langdon? All Day Movers offers affordable house, commercial, and long-distance moving services with professional packing, safe transport, and reliable on-time delivery.",
+      "og:type": "website",
+      "og:url": "https://alldaymovers.ca/movers-in-langdon/",
+      "og:image": "/assets/images/logo.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Movers in Langdon | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "twitter:description": "Looking for the best movers in Langdon? All Day Movers offers affordable house, commercial, and long-distance moving services with professional packing, safe transport, and reliable on-time delivery.",
+      "twitter:image": "/assets/images/logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+      }
+    ],
+    "jsonLdTypes": [
+      "MovingCompany"
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "All Day Movers - Movers in Langdon",
+        "url": "https://alldaymovers.ca/movers-in-langdon/",
+        "telephone": "+1-587-839-9052",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Langdon"
+        },
+        "provider": {
+          "@type": "MovingCompany",
+          "name": "All Day Movers Inc",
+          "url": "https://alldaymovers.ca/"
+        },
+        "description": "Need movers in Langdon? Get professional help with household moves, office relocations, furniture transport and moves to destinations across Alberta."
+      }
+    ]
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "/assets/css/style.css"
+    ],
+    "scripts": [
+      "/assets/js/main.js"
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "Movers in LangdonLocal and Long-Distance Movers in Langdon",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Our Chestermere Moving Services",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Residential moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Commercial moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Apartment relocation",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Office moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Packing services",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Furniture moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Long-distance transportation",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Professional Moving Support in Langdon",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Request A Free Quote",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Why Choose All Day Movers?",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Skilled moving team",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Safe handling methods",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Affordable pricing",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Flexible scheduling",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Reliable transportation",
+      "id": null
+    }
+  ],
+  "wordCount": 1198,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "langdon-hero",
+      "heading": "Movers in LangdonLocal and Long-Distance Movers in Langdon",
+      "text": "Home › Locations › Movers in Langdon Langdon & East Calgary Metro Area Movers in LangdonLocal and Long-Distance Movers in Langdon Looking for experienced movers in Langdon? All Day Movers offers reliable moving services designed to make your local or long-distance relocation smooth and stress-free. We help homeowners, renters, and businesses relocate safely with organized moving support tailored to their schedules. Our movers focus on efficiency, careful handling, and dependable customer service. Contact Us Request a Free Quote",
+      "markdown": "[Home](/) › [Locations](/locations/) › Movers in Langdon    Langdon & East Calgary Metro Area\n\n# Movers in Langdon Local and Long-Distance Movers in Langdon\n\nLooking for experienced movers in Langdon? All Day Movers offers reliable moving services designed to make your local or long-distance relocation smooth and stress-free. We help homeowners, renters, and businesses relocate safely with organized moving support tailored to their schedules.\n\n Our movers focus on efficiency, careful handling, and dependable customer service.\n\n  [Contact Us](/contact-us/) **Request a Free Quote**",
+      "html": "<section class=\"langdon-hero\">\n        <div class=\"site-container\">\n            <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\" style=\"margin-bottom: 20px;\">\n                <a href=\"/\" style=\"color: #cbd5e1;\">Home</a>\n                <span class=\"sep\" style=\"color: #64748b;\">›</span>\n                <a href=\"/locations/\" style=\"color: #cbd5e1;\">Locations</a>\n                <span class=\"sep\" style=\"color: #64748b;\">›</span>\n                <span class=\"current\" style=\"color: #f3ae0f;\">Movers in Langdon</span>\n            </nav>\n\n            <span class=\"langdon-tag\">\n                <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.5\"></circle></svg>\n                Langdon &amp; East Calgary Metro Area\n            </span>\n\n            <h1>Movers in Langdon<br><span>Local and Long-Distance Movers in Langdon</span></h1>\n\n            <p class=\"langdon-hero-desc\">\n                Looking for experienced movers in Langdon? All Day Movers offers reliable moving services designed to make your local or long-distance relocation smooth and stress-free. We help homeowners, renters, and businesses relocate safely with organized moving support tailored to their schedules.<br><br>\n                Our movers focus on efficiency, careful handling, and dependable customer service.\n            </p>\n\n            <div class=\"langdon-hero-btns\">\n                <a href=\"/contact-us/\" class=\"btn-strath-gold\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                    <span>Contact Us</span>\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n                <button type=\"button\" class=\"btn-strath-outline\" onclick=\"openQuoteModal()\">\n                    Request a Free Quote\n                </button>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "langdon-services-section",
+      "heading": "Our Chestermere Moving Services",
+      "text": "Our Chestermere Moving Services Complete relocation solutions tailored to residential, acreage, and corporate relocations. Residential moving Commercial moving Apartment relocation Office moving Packing services Furniture moving Long-distance transportation",
+      "markdown": "## Our Chestermere Moving Services\n\nComplete relocation solutions tailored to residential, acreage, and corporate relocations.\n\n### Residential moving\n\n### Commercial moving\n\n### Apartment relocation\n\n### Office moving\n\n### Packing services\n\n### Furniture moving\n\n### Long-distance transportation",
+      "html": "<section class=\"langdon-services-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-sec-title\">\n                <h2>Our Chestermere Moving Services</h2>\n                <p>Complete relocation solutions tailored to residential, acreage, and corporate relocations.</p>\n            </div>\n\n            <div class=\"langdon-services-grid\">\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path></svg>\n                    </div>\n                    <h3>Residential moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path></svg>\n                    </div>\n                    <h3>Commercial moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\" ry=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"22.01\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"22.01\"></line><line x1=\"9\" y1=\"18\" x2=\"9\" y2=\"18.01\"></line><line x1=\"15\" y1=\"18\" x2=\"15\" y2=\"18.01\"></line></svg>\n                    </div>\n                    <h3>Apartment relocation</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><line x1=\"8\" y1=\"21\" x2=\"16\" y2=\"21\"></line><line x1=\"12\" y1=\"17\" x2=\"12\" y2=\"21\"></line></svg>\n                    </div>\n                    <h3>Office moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg>\n                    </div>\n                    <h3>Packing services</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg>\n                    </div>\n                    <h3>Furniture moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n                    </div>\n                    <h3>Long-distance transportation</h3>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "langdon-deep-section",
+      "heading": "Professional Moving Support in Langdon",
+      "text": "Professional Moving Support in Langdon Langdon continues to grow as more families and businesses choose the area for its community atmosphere and convenient location near Calgary. At All Day Movers, we help residents and business owners relocate safely with dependable moving services designed around their specific needs. Our experienced movers focus on careful handling, organized transportation, and reliable scheduling throughout every move. We assist with residential moving, office relocation, apartment moves, and commercial transportation while helping ensure belongings remain protected throughout the process. We understand that every move is unique. That’s why we provide flexible moving services ranging from basic transportation to complete packing and moving assistance. Our team is committed to delivering a stress-free moving experience backed by professionalism and customer-focused service. Request A Free Quote Choose your property size below to start your free, guaranteed price estimation. Select Move Type 3 + Bedroom 2 Bedroom 1 Bedroom Office Main Your Phone Number Request a Free Quote Direct Line: 587-839-9052",
+      "markdown": "## Professional Moving Support in Langdon\n\nLangdon continues to grow as more families and businesses choose the area for its community atmosphere and convenient location near Calgary. At All Day Movers, we help residents and business owners relocate safely with dependable moving services designed around their specific needs.\n\nOur experienced movers focus on careful handling, organized transportation, and reliable scheduling throughout every move. We assist with residential moving, office relocation, apartment moves, and commercial transportation while helping ensure belongings remain protected throughout the process.\n\nWe understand that every move is unique. That’s why we provide flexible moving services ranging from basic transportation to complete packing and moving assistance.\n\nOur team is committed to delivering a stress-free moving experience backed by professionalism and customer-focused service.\n\n### Request A Free Quote\n\nChoose your property size below to start your free, guaranteed price estimation.\n\n Select Move Type  **3 + Bedroom** **2 Bedroom** **1 Bedroom** **Office Main**   Your Phone Number   **Request a Free Quote**  Direct Line: [587-839-9052](tel:5878399052)",
+      "html": "<section class=\"langdon-deep-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-dual-row\">\n                <div class=\"langdon-support-card\">\n                    <h2>Professional Moving Support in Langdon</h2>\n                    <p>\n                        Langdon continues to grow as more families and businesses choose the area for its community atmosphere and convenient location near Calgary. At All Day Movers, we help residents and business owners relocate safely with dependable moving services designed around their specific needs.\n                    </p>\n                    <p>\n                        Our experienced movers focus on careful handling, organized transportation, and reliable scheduling throughout every move. We assist with residential moving, office relocation, apartment moves, and commercial transportation while helping ensure belongings remain protected throughout the process.\n                    </p>\n                    <p>\n                        We understand that every move is unique. That’s why we provide flexible moving services ranging from basic transportation to complete packing and moving assistance.\n                    </p>\n                    <p>\n                        Our team is committed to delivering a stress-free moving experience backed by professionalism and customer-focused service.\n                    </p>\n                </div>\n\n                <form class=\"langdon-quote-box inline-quote-form\" id=\"quote\" method=\"POST\">\n                    <input type=\"hidden\" name=\"form_type\" value=\"Movers in Langdon Direct Quote\">\n                    <input type=\"hidden\" name=\"service\" value=\"3 + Bedroom\">\n\n                    <h3>Request A Free Quote</h3>\n                    <p>Choose your property size below to start your free, guaranteed price estimation.</p>\n\n                    <span class=\"langdon-type-lbl\">Select Move Type</span>\n                    <div class=\"langdon-types-grid\" id=\"langdonMoveTypes\">\n                        <button type=\"button\" class=\"langdon-type-btn active\" onclick=\"setFormMoveType(this, '3 + Bedroom')\">3 + Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, '2 Bedroom')\">2 Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, '1 Bedroom')\">1 Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, 'Office Main')\">Office Main</button>\n                    </div>\n\n                    <div style=\"margin-bottom: 16px;\">\n                        <label style=\"display: block; font-size: 13px; font-weight: 700; color: #f3ae0f; margin-bottom: 6px; text-transform: uppercase;\">Your Phone Number</label>\n                        <input type=\"tel\" name=\"phone\" placeholder=\"Enter Phone (e.g. 587-839-9052)\" required=\"\" style=\"width: 100%; padding: 13px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #fff; font-size: 15px; outline: none; box-sizing: border-box;\">\n                    </div>\n\n                    <button type=\"submit\" class=\"btn-langdon-submit\">\n                        Request a Free Quote\n                    </button>\n                    <div style=\"text-align: center; margin-top: 15px; font-size: 13px; color: #94a3b8;\">\n                        Direct Line: <a href=\"tel:5878399052\" style=\"color: #f3ae0f; font-weight: 700; text-decoration: none;\">587-839-9052</a>\n                    </div>\n                </form>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "langdon-why-section",
+      "heading": "Why Choose All Day Movers?",
+      "text": "Why Choose All Day Movers? Choose All Day Movers for trusted moving services in Langdon. Skilled moving team Safe handling methods Affordable pricing Flexible scheduling Reliable transportation Contact All Day Movers in Langdon",
+      "markdown": "## Why Choose All Day Movers?\n\nChoose All Day Movers for trusted moving services in Langdon.\n\n#### Skilled moving team\n\n#### Safe handling methods\n\n#### Affordable pricing\n\n#### Flexible scheduling\n\n#### Reliable transportation\n\n    [Contact All Day Movers in Langdon](/contact-us/)",
+      "html": "<section class=\"langdon-why-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-sec-title\">\n                <h2>Why Choose All Day Movers?</h2>\n                <p>Choose All Day Movers for trusted moving services in Langdon.</p>\n            </div>\n\n            <div class=\"langdon-why-grid\">\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Skilled moving team</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Safe handling methods</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Affordable pricing</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Flexible scheduling</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Reliable transportation</h4>\n                </div>\n            </div>\n\n            <div style=\"text-align: center; margin-top: 40px;\">\n                <a href=\"/contact-us/\" class=\"btn-strath-gold\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                    <span>Contact All Day Movers in Langdon</span>\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n            </div>\n        </div>\n    </section>"
+    }
+  ],
+  "mainHtml": "<!-- Hero Section -->\n    <section class=\"langdon-hero\">\n        <div class=\"site-container\">\n            <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\" style=\"margin-bottom: 20px;\">\n                <a href=\"/\" style=\"color: #cbd5e1;\">Home</a>\n                <span class=\"sep\" style=\"color: #64748b;\">›</span>\n                <a href=\"/locations/\" style=\"color: #cbd5e1;\">Locations</a>\n                <span class=\"sep\" style=\"color: #64748b;\">›</span>\n                <span class=\"current\" style=\"color: #f3ae0f;\">Movers in Langdon</span>\n            </nav>\n\n            <span class=\"langdon-tag\">\n                <svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><path d=\"M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z\"></path><circle cx=\"12\" cy=\"10\" r=\"2.5\"></circle></svg>\n                Langdon &amp; East Calgary Metro Area\n            </span>\n\n            <h1>Movers in Langdon<br><span>Local and Long-Distance Movers in Langdon</span></h1>\n\n            <p class=\"langdon-hero-desc\">\n                Looking for experienced movers in Langdon? All Day Movers offers reliable moving services designed to make your local or long-distance relocation smooth and stress-free. We help homeowners, renters, and businesses relocate safely with organized moving support tailored to their schedules.<br><br>\n                Our movers focus on efficiency, careful handling, and dependable customer service.\n            </p>\n\n            <div class=\"langdon-hero-btns\">\n                <a href=\"/contact-us/\" class=\"btn-strath-gold\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                    <span>Contact Us</span>\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n                <button type=\"button\" class=\"btn-strath-outline\" onclick=\"openQuoteModal()\">\n                    Request a Free Quote\n                </button>\n            </div>\n        </div>\n    </section>\n\n    <!-- Our Chestermere Moving Services (Preserved as provided) -->\n    <section class=\"langdon-services-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-sec-title\">\n                <h2>Our Chestermere Moving Services</h2>\n                <p>Complete relocation solutions tailored to residential, acreage, and corporate relocations.</p>\n            </div>\n\n            <div class=\"langdon-services-grid\">\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path></svg>\n                    </div>\n                    <h3>Residential moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path></svg>\n                    </div>\n                    <h3>Commercial moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\" ry=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"22.01\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"22.01\"></line><line x1=\"9\" y1=\"18\" x2=\"9\" y2=\"18.01\"></line><line x1=\"15\" y1=\"18\" x2=\"15\" y2=\"18.01\"></line></svg>\n                    </div>\n                    <h3>Apartment relocation</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><line x1=\"8\" y1=\"21\" x2=\"16\" y2=\"21\"></line><line x1=\"12\" y1=\"17\" x2=\"12\" y2=\"21\"></line></svg>\n                    </div>\n                    <h3>Office moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"21 8 21 21 3 21 3 8\"></polyline><rect x=\"1\" y=\"3\" width=\"22\" height=\"5\"></rect><line x1=\"10\" y1=\"12\" x2=\"14\" y2=\"12\"></line></svg>\n                    </div>\n                    <h3>Packing services</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z\"></path></svg>\n                    </div>\n                    <h3>Furniture moving</h3>\n                </div>\n\n                <div class=\"langdon-srv-card\">\n                    <div class=\"langdon-srv-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"1\" y=\"3\" width=\"15\" height=\"13\"></rect><polygon points=\"16 8 20 8 23 11 23 16 16 16 16 8\"></polygon><circle cx=\"5.5\" cy=\"18.5\" r=\"2.5\"></circle><circle cx=\"18.5\" cy=\"18.5\" r=\"2.5\"></circle></svg>\n                    </div>\n                    <h3>Long-distance transportation</h3>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- Support Details & Move Type Selector -->\n    <section class=\"langdon-deep-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-dual-row\">\n                <div class=\"langdon-support-card\">\n                    <h2>Professional Moving Support in Langdon</h2>\n                    <p>\n                        Langdon continues to grow as more families and businesses choose the area for its community atmosphere and convenient location near Calgary. At All Day Movers, we help residents and business owners relocate safely with dependable moving services designed around their specific needs.\n                    </p>\n                    <p>\n                        Our experienced movers focus on careful handling, organized transportation, and reliable scheduling throughout every move. We assist with residential moving, office relocation, apartment moves, and commercial transportation while helping ensure belongings remain protected throughout the process.\n                    </p>\n                    <p>\n                        We understand that every move is unique. That’s why we provide flexible moving services ranging from basic transportation to complete packing and moving assistance.\n                    </p>\n                    <p>\n                        Our team is committed to delivering a stress-free moving experience backed by professionalism and customer-focused service.\n                    </p>\n                </div>\n\n                <form class=\"langdon-quote-box inline-quote-form\" id=\"quote\" method=\"POST\">\n                    <input type=\"hidden\" name=\"form_type\" value=\"Movers in Langdon Direct Quote\">\n                    <input type=\"hidden\" name=\"service\" value=\"3 + Bedroom\">\n\n                    <h3>Request A Free Quote</h3>\n                    <p>Choose your property size below to start your free, guaranteed price estimation.</p>\n\n                    <span class=\"langdon-type-lbl\">Select Move Type</span>\n                    <div class=\"langdon-types-grid\" id=\"langdonMoveTypes\">\n                        <button type=\"button\" class=\"langdon-type-btn active\" onclick=\"setFormMoveType(this, '3 + Bedroom')\">3 + Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, '2 Bedroom')\">2 Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, '1 Bedroom')\">1 Bedroom</button>\n                        <button type=\"button\" class=\"langdon-type-btn\" onclick=\"setFormMoveType(this, 'Office Main')\">Office Main</button>\n                    </div>\n\n                    <div style=\"margin-bottom: 16px;\">\n                        <label style=\"display: block; font-size: 13px; font-weight: 700; color: #f3ae0f; margin-bottom: 6px; text-transform: uppercase;\">Your Phone Number</label>\n                        <input type=\"tel\" name=\"phone\" placeholder=\"Enter Phone (e.g. 587-839-9052)\" required=\"\" style=\"width: 100%; padding: 13px 16px; border-radius: 8px; border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.08); color: #fff; font-size: 15px; outline: none; box-sizing: border-box;\">\n                    </div>\n\n                    <button type=\"submit\" class=\"btn-langdon-submit\">\n                        Request a Free Quote\n                    </button>\n                    <div style=\"text-align: center; margin-top: 15px; font-size: 13px; color: #94a3b8;\">\n                        Direct Line: <a href=\"tel:5878399052\" style=\"color: #f3ae0f; font-weight: 700; text-decoration: none;\">587-839-9052</a>\n                    </div>\n                </form>\n            </div>\n        </div>\n    </section>\n\n    <!-- Official Gallery Slider -->\n    \n<div class=\"service-gallery-slider-widget\" id=\"serviceGallerySliderWidget\">\n    <div class=\"gallery-slider-top-bar\">\n        <div class=\"gallery-slider-controls\">\n            <button type=\"button\" class=\"gallery-nav-btn prev-btn\" id=\"galleryPrevBtn\" aria-label=\"Previous Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n            </button>\n            <button type=\"button\" class=\"gallery-nav-btn next-btn\" id=\"galleryNextBtn\" aria-label=\"Next Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n            </button>\n        </div>\n    </div>\n\n    <!-- 1 Row x 3 Columns Slider Track (Images ONLY) -->\n    <div class=\"gallery-track-viewport\">\n        <div class=\"gallery-track-inner\" id=\"galleryTrackInner\">\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"0\" onclick=\"openGalleryLightbox(0)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/moving-truck-fleet.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"1\" onclick=\"openGalleryLightbox(1)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/office-relocation-packers.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"2\" onclick=\"openGalleryLightbox(2)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/truck-loading-boxes.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"3\" onclick=\"openGalleryLightbox(3)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/storage-packing-supplies.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"4\" onclick=\"openGalleryLightbox(4)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/equipment-appliance-moving.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"5\" onclick=\"openGalleryLightbox(5)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/floor-carpet-protection.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    </div>\n\n    <!-- Progress Indicator Dots -->\n    <div class=\"gallery-dots-row\" id=\"galleryDotsRow\"></div>\n</div>\n\n<!-- Full-Size Lightbox Modal (Images ONLY) -->\n<div class=\"gallery-lightbox-modal\" id=\"galleryLightboxModal\" aria-hidden=\"true\" onclick=\"handleLightboxBackdropClick(event)\">\n    <div class=\"lightbox-dialog\">\n        <button type=\"button\" class=\"lightbox-close-btn\" onclick=\"closeGalleryLightbox()\" aria-label=\"Close Lightbox\">\n            <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"></line><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"></line></svg>\n        </button>\n\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-prev-btn\" onclick=\"changeLightboxSlide(-1)\" aria-label=\"Previous Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n        </button>\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-next-btn\" onclick=\"changeLightboxSlide(1)\" aria-label=\"Next Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n        </button>\n\n        <div class=\"lightbox-img-wrapper\">\n            <img src=\"\" alt=\"All Day Movers Work Photo\" id=\"lightboxCurrentImg\" class=\"lightbox-full-img\">\n        </div>\n    </div>\n</div>\n\n<style>\n/* Pure Image Gallery Slider */\n.service-gallery-slider-widget {\n    margin: 35px 0;\n    padding: 20px;\n    background: #ffffff;\n    border-radius: 14px;\n    border: 1px solid var(--border);\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);\n}\n\n.gallery-slider-top-bar {\n    display: flex;\n    justify-content: flex-end;\n    margin-bottom: 14px;\n}\n\n.gallery-slider-controls {\n    display: flex;\n    gap: 10px;\n}\n\n.gallery-nav-btn {\n    width: 40px;\n    height: 40px;\n    border-radius: 50%;\n    background: var(--off-white);\n    border: 1px solid var(--border);\n    color: var(--dark);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-nav-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n    color: #ffffff;\n    transform: translateY(-2px);\n    box-shadow: 0 6px 14px rgba(212, 160, 23, 0.3);\n}\n\n.gallery-track-viewport {\n    overflow: hidden;\n    position: relative;\n    border-radius: 10px;\n}\n\n.gallery-track-inner {\n    display: flex;\n    gap: 16px;\n    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);\n    will-change: transform;\n}\n\n/* 1 row 3 columns (Pure image cards) */\n.gallery-slide-card {\n    flex: 0 0 calc((100% - 32px) / 3);\n    max-width: calc((100% - 32px) / 3);\n    border-radius: 10px;\n    overflow: hidden;\n    cursor: pointer;\n    border: 1px solid var(--border);\n    background: #111111;\n    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;\n}\n\n.gallery-slide-card:hover {\n    transform: translateY(-4px);\n    border-color: var(--primary);\n    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);\n}\n\n.gallery-card-thumb {\n    position: relative;\n    width: 100%;\n    height: 240px;\n    overflow: hidden;\n}\n\n.gallery-card-thumb img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.35s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-thumb img {\n    transform: scale(1.05);\n}\n\n.gallery-card-overlay {\n    position: absolute;\n    inset: 0;\n    background: rgba(23, 23, 23, 0.4);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-overlay {\n    opacity: 1;\n}\n\n.gallery-zoom-icon {\n    width: 48px;\n    height: 48px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    border: 1px solid rgba(255, 255, 255, 0.3);\n    transform: scale(0.85);\n    transition: transform 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-zoom-icon {\n    transform: scale(1);\n}\n\n.gallery-dots-row {\n    display: flex;\n    justify-content: center;\n    gap: 8px;\n    margin-top: 16px;\n}\n\n.gallery-dot {\n    width: 8px;\n    height: 8px;\n    border-radius: 50%;\n    background: var(--border);\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-dot.active {\n    background: var(--primary);\n    width: 20px;\n    border-radius: 9999px;\n}\n\n/* Lightbox Modal */\n.gallery-lightbox-modal {\n    position: fixed;\n    inset: 0;\n    z-index: 999999;\n    background: rgba(10, 10, 10, 0.94);\n    backdrop-filter: blur(6px);\n    display: none;\n    align-items: center;\n    justify-content: center;\n    padding: 24px;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-lightbox-modal.is-open {\n    display: flex;\n    opacity: 1;\n}\n\n.lightbox-dialog {\n    position: relative;\n    max-width: 960px;\n    width: 100%;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);\n    display: flex;\n    justify-content: center;\n    align-items: center;\n}\n\n.lightbox-close-btn {\n    position: absolute;\n    top: 16px;\n    right: 16px;\n    z-index: 10;\n    width: 42px;\n    height: 42px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-close-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-arrow-btn {\n    position: absolute;\n    top: 50%;\n    transform: translateY(-50%);\n    z-index: 10;\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-prev-btn { left: 16px; }\n.lightbox-next-btn { right: 16px; }\n\n.lightbox-arrow-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-img-wrapper {\n    width: 100%;\n    max-height: 82vh;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.lightbox-full-img {\n    max-width: 100%;\n    max-height: 82vh;\n    object-fit: contain;\n    border-radius: 8px;\n    display: block;\n}\n\n/* Responsive */\n@media (max-width: 991px) {\n    .gallery-slide-card {\n        flex: 0 0 calc((100% - 16px) / 2);\n        max-width: calc((100% - 16px) / 2);\n    }\n}\n\n@media (max-width: 640px) {\n    .service-gallery-slider-widget {\n        padding: 14px;\n    }\n    .gallery-slide-card {\n        flex: 0 0 100%;\n        max-width: 100%;\n    }\n    .gallery-card-thumb {\n        height: 210px;\n    }\n}\n</style>\n\n<script>\n(function() {\n    const images = [\"\\/assets\\/images\\/gallery\\/moving-truck-fleet.png\",\"\\/assets\\/images\\/gallery\\/office-relocation-packers.png\",\"\\/assets\\/images\\/gallery\\/truck-loading-boxes.png\",\"\\/assets\\/images\\/gallery\\/storage-packing-supplies.png\",\"\\/assets\\/images\\/gallery\\/equipment-appliance-moving.png\",\"\\/assets\\/images\\/gallery\\/floor-carpet-protection.png\"];\n    let currentIndex = 0;\n    let activeLightboxIndex = 0;\n\n    const track = document.getElementById('galleryTrackInner');\n    const prevBtn = document.getElementById('galleryPrevBtn');\n    const nextBtn = document.getElementById('galleryNextBtn');\n    const dotsContainer = document.getElementById('galleryDotsRow');\n\n    function getVisibleCards() {\n        if (window.innerWidth <= 640) return 1;\n        if (window.innerWidth <= 991) return 2;\n        return 3;\n    }\n\n    function getMaxIndex() {\n        return Math.max(0, images.length - getVisibleCards());\n    }\n\n    function updateSlider() {\n        const maxIndex = getMaxIndex();\n        if (currentIndex > maxIndex) currentIndex = maxIndex;\n        if (currentIndex < 0) currentIndex = 0;\n\n        const slide = track ? track.children[0] : null;\n        if (slide && track) {\n            const slideWidth = slide.getBoundingClientRect().width;\n            const gap = 16;\n            const offset = currentIndex * (slideWidth + gap);\n            track.style.transform = `translateX(-${offset}px)`;\n        }\n\n        if (dotsContainer) {\n            dotsContainer.innerHTML = '';\n            const totalDots = maxIndex + 1;\n            for (let i = 0; i < totalDots; i++) {\n                const dot = document.createElement('span');\n                dot.className = 'gallery-dot' + (i === currentIndex ? ' active' : '');\n                dot.onclick = () => { currentIndex = i; updateSlider(); };\n                dotsContainer.appendChild(dot);\n            }\n        }\n    }\n\n    if (prevBtn) {\n        prevBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex > 0) ? currentIndex - 1 : getMaxIndex();\n            updateSlider();\n        });\n    }\n\n    if (nextBtn) {\n        nextBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex < getMaxIndex()) ? currentIndex + 1 : 0;\n            updateSlider();\n        });\n    }\n\n    window.addEventListener('resize', updateSlider);\n    setTimeout(updateSlider, 100);\n\n    // Lightbox\n    window.openGalleryLightbox = function(index) {\n        activeLightboxIndex = index;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.add('is-open');\n            document.body.style.overflow = 'hidden';\n        }\n    };\n\n    window.closeGalleryLightbox = function() {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.remove('is-open');\n            document.body.style.overflow = '';\n        }\n    };\n\n    window.changeLightboxSlide = function(dir) {\n        activeLightboxIndex = (activeLightboxIndex + dir + images.length) % images.length;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n    };\n\n    window.handleLightboxBackdropClick = function(e) {\n        if (e.target.id === 'galleryLightboxModal' || e.target.classList.contains('lightbox-img-wrapper')) {\n            closeGalleryLightbox();\n        }\n    };\n\n    document.addEventListener('keydown', function(e) {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (!modal || !modal.classList.contains('is-open')) return;\n        if (e.key === 'Escape') closeGalleryLightbox();\n        if (e.key === 'ArrowLeft') changeLightboxSlide(-1);\n        if (e.key === 'ArrowRight') changeLightboxSlide(1);\n    });\n})();\n</script>\n\n    <!-- Why Choose All Day Movers -->\n    <section class=\"langdon-why-section\">\n        <div class=\"site-container\">\n            <div class=\"langdon-sec-title\">\n                <h2>Why Choose All Day Movers?</h2>\n                <p>Choose All Day Movers for trusted moving services in Langdon.</p>\n            </div>\n\n            <div class=\"langdon-why-grid\">\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Skilled moving team</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Safe handling methods</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Affordable pricing</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Flexible scheduling</h4>\n                </div>\n\n                <div class=\"langdon-why-card\">\n                    <div class=\"langdon-why-icon\">\n                        <svg width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h4>Reliable transportation</h4>\n                </div>\n            </div>\n\n            <div style=\"text-align: center; margin-top: 40px;\">\n                <a href=\"/contact-us/\" class=\"btn-strath-gold\" style=\"display: inline-flex; align-items: center; gap: 8px;\">\n                    <span>Contact All Day Movers in Langdon</span>\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"5\" y1=\"12\" x2=\"19\" y2=\"12\"></line><polyline points=\"12 5 19 12 12 19\"></polyline></svg>\n                </a>\n            </div>\n        </div>\n    </section>",
+  "markdown": "[Home](/) › [Locations](/locations/) › Movers in Langdon    Langdon & East Calgary Metro Area\n\n# Movers in Langdon Local and Long-Distance Movers in Langdon\n\nLooking for experienced movers in Langdon? All Day Movers offers reliable moving services designed to make your local or long-distance relocation smooth and stress-free. We help homeowners, renters, and businesses relocate safely with organized moving support tailored to their schedules.\n\n Our movers focus on efficiency, careful handling, and dependable customer service.\n\n  [Contact Us](/contact-us/) **Request a Free Quote**\n\n## Our Chestermere Moving Services\n\nComplete relocation solutions tailored to residential, acreage, and corporate relocations.\n\n### Residential moving\n\n### Commercial moving\n\n### Apartment relocation\n\n### Office moving\n\n### Packing services\n\n### Furniture moving\n\n### Long-distance transportation\n\n## Professional Moving Support in Langdon\n\nLangdon continues to grow as more families and businesses choose the area for its community atmosphere and convenient location near Calgary. At All Day Movers, we help residents and business owners relocate safely with dependable moving services designed around their specific needs.\n\nOur experienced movers focus on careful handling, organized transportation, and reliable scheduling throughout every move. We assist with residential moving, office relocation, apartment moves, and commercial transportation while helping ensure belongings remain protected throughout the process.\n\nWe understand that every move is unique. That’s why we provide flexible moving services ranging from basic transportation to complete packing and moving assistance.\n\nOur team is committed to delivering a stress-free moving experience backed by professionalism and customer-focused service.\n\n### Request A Free Quote\n\nChoose your property size below to start your free, guaranteed price estimation.\n\n Select Move Type  **3 + Bedroom** **2 Bedroom** **1 Bedroom** **Office Main**   Your Phone Number   **Request a Free Quote**  Direct Line: [587-839-9052](tel:5878399052)\n\n              ![All Day Movers Work Photo](/assets/images/gallery/moving-truck-fleet.png)          ![All Day Movers Work Photo](/assets/images/gallery/office-relocation-packers.png)          ![All Day Movers Work Photo](/assets/images/gallery/truck-loading-boxes.png)          ![All Day Movers Work Photo](/assets/images/gallery/storage-packing-supplies.png)          ![All Day Movers Work Photo](/assets/images/gallery/equipment-appliance-moving.png)          ![All Day Movers Work Photo](/assets/images/gallery/floor-carpet-protection.png)\n\n## Why Choose All Day Movers?\n\nChoose All Day Movers for trusted moving services in Langdon.\n\n#### Skilled moving team\n\n#### Safe handling methods\n\n#### Affordable pricing\n\n#### Flexible scheduling\n\n#### Reliable transportation\n\n    [Contact All Day Movers in Langdon](/contact-us/)",
+  "media": {
+    "images": [
+      {
+        "src": "/assets/images/gallery/moving-truck-fleet.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/moving-truck-fleet.png",
+        "publicPath": "/assets/images/gallery/moving-truck-fleet.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/office-relocation-packers.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/office-relocation-packers.png",
+        "publicPath": "/assets/images/gallery/office-relocation-packers.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/truck-loading-boxes.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/truck-loading-boxes.png",
+        "publicPath": "/assets/images/gallery/truck-loading-boxes.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/storage-packing-supplies.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/storage-packing-supplies.png",
+        "publicPath": "/assets/images/gallery/storage-packing-supplies.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/equipment-appliance-moving.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/equipment-appliance-moving.png",
+        "publicPath": "/assets/images/gallery/equipment-appliance-moving.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/floor-carpet-protection.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/floor-carpet-protection.png",
+        "publicPath": "/assets/images/gallery/floor-carpet-protection.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "",
+        "resolvedUrl": null,
+        "publicPath": null,
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      }
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [
+    {
+      "id": "quote",
+      "className": "langdon-quote-box inline-quote-form",
+      "action": null,
+      "method": "POST",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "form_type",
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "hidden",
+          "name": "service",
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": "phone",
+          "id": null,
+          "label": null,
+          "placeholder": "Enter Phone (e.g. 587-839-9052)",
+          "required": true
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false,
+          "text": "Request a Free Quote"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://alldaymovers.ca/",
+      "https://alldaymovers.ca/contact-us/",
+      "https://alldaymovers.ca/locations/"
+    ],
+    "external": []
+  }
+}

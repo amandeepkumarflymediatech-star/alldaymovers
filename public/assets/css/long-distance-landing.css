@@ -1,0 +1,935 @@
+/**
+ * AllDay Movers - Long Distance & Corporate Relocation Landing Pages Stylesheet
+ * Covers:
+ * - Cross Country Moving (/cross-country-moving/)
+ * - Employee Relocation (/employee-relocation/)
+ * - Interprovincial Moving (/interprovincial-moving/)
+ * - Long Distance Moving & Packing (/long-distance-moving-and-packing/)
+ */
+
+:root {
+    --adm-gold: #D4A017;
+    --adm-gold-hover: #B88812;
+    --adm-dark: #121417;
+    --adm-card-dark: #1A1D22;
+    --adm-slate-bg: #F8FAF7;
+    --adm-text-dark: #334155;
+    --adm-soft-gold: #FBF4DE;
+    --adm-border: #E2E8F0;
+}
+
+/* Typography Helpers */
+.adm-font-heading {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.adm-font-nav {
+    font-family: 'DM Sans', -apple-system, sans-serif;
+}
+
+.adm-gold-gradient-text {
+    background: linear-gradient(135deg, #ffffff 0%, #D4A017 55%, #FBF4DE 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent;
+}
+
+/* Hero Section */
+.adm-hero-bg {
+    background: radial-gradient(circle at 85% 15%, rgba(212, 160, 23, 0.20) 0%, transparent 45%),
+                radial-gradient(circle at 15% 85%, rgba(212, 160, 23, 0.08) 0%, transparent 40%),
+                linear-gradient(135deg, #0d0f12 0%, #1a1d22 100%);
+    position: relative;
+    padding: 75px 0 95px;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(212, 160, 23, 0.22);
+    overflow: hidden;
+}
+
+.adm-hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+@media (min-width: 992px) {
+    .adm-hero-grid {
+        grid-template-columns: 7fr 5fr;
+        gap: 50px;
+    }
+}
+
+.adm-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 16px;
+    border-radius: 999px;
+    background: rgba(212, 160, 23, 0.12);
+    border: 1px solid rgba(212, 160, 23, 0.35);
+    color: var(--adm-gold);
+    font-weight: 700;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    backdrop-filter: blur(8px);
+    margin-bottom: 16px;
+}
+
+.adm-badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--adm-gold);
+    display: inline-block;
+    box-shadow: 0 0 10px var(--adm-gold);
+}
+
+.adm-sub-badge {
+    display: inline-block;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    font-weight: 800;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.adm-hero-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 38px;
+    font-weight: 800;
+    line-height: 1.1;
+    color: #ffffff;
+    margin: 0 0 18px;
+    letter-spacing: -0.5px;
+}
+
+@media (min-width: 768px) {
+    .adm-hero-title {
+        font-size: 56px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .adm-hero-title {
+        font-size: 64px;
+    }
+}
+
+.adm-hero-lead {
+    font-size: 17px;
+    color: #e2e8f0;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    max-width: 620px;
+}
+
+.adm-hero-subtext {
+    font-size: 14px;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 26px;
+    max-width: 620px;
+}
+
+.adm-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.adm-btn-gold {
+    padding: 13px 26px;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    font-weight: 800;
+    font-size: 14px;
+    border-radius: 12px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 8px 20px rgba(212, 160, 23, 0.3);
+    transition: all 0.25s ease;
+}
+
+.adm-btn-gold:hover {
+    background: var(--adm-gold-hover);
+    color: var(--adm-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(212, 160, 23, 0.4);
+}
+
+.adm-btn-ghost {
+    padding: 13px 26px;
+    background: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+    font-weight: 800;
+    font-size: 14px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.25s ease;
+}
+
+.adm-btn-ghost:hover {
+    background: rgba(255, 255, 255, 0.18);
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Glass Card / Hero Quote Widget */
+.adm-glass-card {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(212, 160, 23, 0.22);
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 24px 50px -15px rgba(0, 0, 0, 0.5);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.adm-glass-card:hover {
+    border-color: rgba(212, 160, 23, 0.6);
+    box-shadow: 0 20px 40px -15px rgba(212, 160, 23, 0.25);
+}
+
+.adm-widget-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 16px;
+    box-shadow: 0 4px 14px rgba(212, 160, 23, 0.35);
+}
+
+.adm-widget-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 4px;
+}
+
+.adm-widget-sub {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin: 0 0 20px;
+}
+
+.adm-move-types-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.move-type-btn {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(255, 255, 255, 0.05);
+    color: #e2e8f0;
+    font-size: 12.5px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+    width: 100%;
+}
+
+.move-type-btn:hover {
+    border-color: var(--adm-gold);
+    color: var(--adm-gold);
+    background: rgba(212, 160, 23, 0.1);
+}
+
+.move-type-btn.active {
+    border-color: var(--adm-gold) !important;
+    background: rgba(212, 160, 23, 0.2) !important;
+    color: var(--adm-gold) !important;
+}
+
+/* Sections */
+.adm-section-light {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.adm-section-slate {
+    padding: 75px 0;
+    background: #f8fafc;
+}
+
+.adm-section-dark {
+    padding: 75px 0;
+    background: var(--adm-dark);
+    color: #ffffff;
+}
+
+.adm-pill-label {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--adm-gold);
+    background: var(--adm-soft-gold);
+    padding: 4px 12px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.adm-section-h2 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 34px;
+    font-weight: 800;
+    color: var(--adm-dark);
+    line-height: 1.2;
+    margin: 0 0 14px;
+    letter-spacing: -0.3px;
+}
+
+.adm-section-dark .adm-section-h2 {
+    color: #ffffff;
+}
+
+@media (min-width: 768px) {
+    .adm-section-h2 {
+        font-size: 42px;
+    }
+}
+
+.adm-gold-divider {
+    width: 60px;
+    height: 4px;
+    background: var(--adm-gold);
+    border-radius: 999px;
+    margin-bottom: 20px;
+}
+
+.adm-gold-divider-center {
+    width: 60px;
+    height: 4px;
+    background: var(--adm-gold);
+    border-radius: 999px;
+    margin: 12px auto 35px;
+}
+
+/* 6-Card Features & Offers Grid */
+.adm-offer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 640px) {
+    .adm-offer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 992px) {
+    .adm-offer-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.adm-offer-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 24px;
+    transition: all 0.25s ease;
+}
+
+.adm-offer-card:hover {
+    border-color: rgba(212, 160, 23, 0.6);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.adm-offer-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.adm-offer-card h3 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 8px;
+}
+
+.adm-offer-card p {
+    font-size: 13.5px;
+    color: #cbd5e1;
+    line-height: 1.55;
+    margin: 0;
+}
+
+/* Light Feature Cards (in Slate / White sections) */
+.adm-card-white {
+    background: #ffffff;
+    padding: 26px;
+    border-radius: 18px;
+    border: 1px solid var(--adm-border);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.adm-card-white:hover {
+    border-color: var(--adm-gold);
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.07);
+}
+
+.adm-card-white .adm-card-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    background: var(--adm-dark);
+    color: var(--adm-gold);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    margin-bottom: 16px;
+    transition: all 0.2s ease;
+}
+
+.adm-card-white:hover .adm-card-icon {
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+}
+
+.adm-card-white h3 {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--adm-dark);
+    margin: 0 0 8px;
+}
+
+.adm-card-white p {
+    font-size: 13.5px;
+    color: var(--adm-text-dark);
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Checklist / Advantage items */
+.adm-advantage-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.adm-advantage-item {
+    padding: 14px 18px;
+    border-radius: 14px;
+    background: #ffffff;
+    border: 1px solid var(--adm-border);
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.adm-advantage-item:hover {
+    border-color: var(--adm-gold);
+    transform: translateX(3px);
+}
+
+.adm-adv-icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    background: var(--adm-soft-gold);
+    color: var(--adm-gold);
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.adm-adv-text {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--adm-dark);
+}
+
+/* 3-Card Carousel Work Showcase Component */
+.adm-carousel-section {
+    padding: 75px 0;
+    background: #ffffff;
+}
+
+.adm-carousel-outer {
+    position: relative;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 45px;
+}
+
+@media (min-width: 640px) {
+    .adm-carousel-outer {
+        padding: 0 55px;
+    }
+}
+
+.adm-carousel-box {
+    background: #101827;
+    padding: 16px;
+    border-radius: 24px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+}
+
+.adm-carousel-window {
+    overflow: hidden;
+    width: 100%;
+}
+
+.adm-carousel-track {
+    display: flex;
+    gap: 16px;
+    transition: transform 0.45s ease-out;
+}
+
+.adm-carousel-slide {
+    flex: 0 0 calc(100% - 0px);
+    border-radius: 16px;
+    overflow: hidden;
+    background: #000000;
+    position: relative;
+    cursor: pointer;
+}
+
+@media (min-width: 640px) {
+    .adm-carousel-slide {
+        flex: 0 0 calc(50% - 8px);
+    }
+}
+
+@media (min-width: 1024px) {
+    .adm-carousel-slide {
+        flex: 0 0 calc(33.333% - 10.7px);
+    }
+}
+
+.adm-carousel-slide img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+@media (min-width: 768px) {
+    .adm-carousel-slide img {
+        height: 330px;
+    }
+}
+
+.adm-carousel-slide:hover img {
+    transform: scale(1.05);
+}
+
+.adm-slide-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    opacity: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.25s ease;
+}
+
+.adm-carousel-slide:hover .adm-slide-overlay {
+    opacity: 1;
+}
+
+.adm-expand-badge {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.adm-carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--adm-gold);
+    color: var(--adm-dark);
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+    cursor: pointer;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+    transition: all 0.2s ease;
+    z-index: 10;
+}
+
+.adm-carousel-arrow:hover {
+    background: #ffffff;
+    transform: translateY(-50%) scale(1.08);
+}
+
+.adm-carousel-prev {
+    left: 0;
+}
+
+.adm-carousel-next {
+    right: 0;
+}
+
+.adm-carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 24px;
+}
+
+.adm-carousel-dot {
+    height: 8px;
+    width: 8px;
+    border-radius: 999px;
+    background: #cbd5e1;
+    border: none;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.adm-carousel-dot.active {
+    width: 28px;
+    background: var(--adm-gold);
+}
+
+/* FAQ Accordion Component */
+.adm-faq-container {
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: #ffffff;
+    border: 1px solid var(--adm-border);
+    border-radius: 14px;
+    overflow: hidden;
+    margin-bottom: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: border-color 0.2s ease;
+}
+
+.faq-item:hover {
+    border-color: rgba(212, 160, 23, 0.5);
+}
+
+.faq-question-btn {
+    width: 100%;
+    text-align: left;
+    padding: 16px 20px;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--adm-dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 14px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.faq-icon {
+    color: var(--adm-gold);
+    font-size: 13px;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.faq-item.active .faq-icon {
+    transform: rotate(180deg);
+}
+
+.faq-wrapper {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease;
+    opacity: 0;
+}
+
+.faq-item.active .faq-wrapper {
+    max-height: 800px;
+    opacity: 1;
+}
+
+.faq-inner {
+    overflow: hidden;
+}
+
+.faq-answer {
+    border-top: 1px solid var(--adm-border);
+    background: #f8fafc;
+    color: var(--adm-text-dark);
+    font-size: 13.5px;
+    line-height: 1.65;
+    padding: 16px 20px;
+}
+
+/* CTA Closing Box */
+.adm-cta-banner {
+    padding: 70px 20px;
+    background: var(--adm-dark);
+    color: #ffffff;
+    text-align: center;
+    border-top: 1px solid rgba(212, 160, 23, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.adm-cta-pill {
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 999px;
+    background: rgba(212, 160, 23, 0.15);
+    border: 1px solid rgba(212, 160, 23, 0.4);
+    color: var(--adm-gold);
+    font-weight: 800;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 16px;
+}
+
+.adm-cta-title {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 34px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 0 0 16px;
+    line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+    .adm-cta-title {
+        font-size: 46px;
+    }
+}
+
+.adm-cta-desc {
+    font-size: 15px;
+    color: #cbd5e1;
+    max-width: 680px;
+    margin: 0 auto 26px;
+    line-height: 1.6;
+}
+
+.adm-cta-quote-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(212, 160, 23, 0.35);
+    padding: 16px 24px;
+    border-radius: 14px;
+    max-width: 620px;
+    margin: 0 auto 28px;
+    color: var(--adm-gold);
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.adm-cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+}
+
+/* Animations & Keyframes */
+@keyframes floatSlow {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-8px) rotate(0.5deg); }
+}
+
+.adm-animate-float {
+    animation: floatSlow 5s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+    0%, 100% { opacity: 0.3; transform: scale(1); }
+    50% { opacity: 0.65; transform: scale(1.06); }
+}
+
+.adm-animate-pulse-glow {
+    animation: pulseGlow 4s ease-in-out infinite;
+}
+
+.adm-reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.adm-reveal.adm-active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Lightbox Modal */
+#lightbox-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(0, 0, 0, 0.9);
+    backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+#lightbox-modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+#lightbox-modal.inactive {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* 2-Column Responsive Layouts */
+.adm-two-col-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+@media (min-width: 992px) {
+    .adm-two-col-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+.adm-two-col-unequal {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: center;
+}
+@media (min-width: 992px) {
+    .adm-two-col-unequal {
+        grid-template-columns: 5fr 7fr;
+        gap: 40px;
+    }
+}
+
+/* Glass Info Box (Hero Floating Card) */
+.adm-glass-info-box {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+.adm-glass-info-icon {
+    color: var(--adm-gold);
+    font-size: 26px;
+    flex-shrink: 0;
+}
+.adm-glass-info-text {
+    font-size: 13px;
+    color: #cbd5e1;
+    line-height: 1.5;
+}
+
+/* Dark CTA Card in Add-On Services */
+.adm-card-dark-cta {
+    background: var(--adm-dark);
+    border: 1px solid rgba(212, 160, 23, 0.4);
+    border-radius: 18px;
+    padding: 26px;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.adm-card-dark-cta h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #ffffff;
+    margin: 6px 0 10px;
+}
+.adm-card-dark-cta p {
+    font-size: 12.5px;
+    color: #94a3b8;
+    line-height: 1.6;
+    margin-bottom: 16px;
+}
+
+/* Pill indicators for carousel */
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    padding: 0;
+}
+

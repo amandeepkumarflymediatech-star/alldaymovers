@@ -1,0 +1,609 @@
+
+        /* ==========================================================================
+           1. RESET & VARIABLES
+           ========================================================================== */
+        :root {
+            --primary-gold: #D4A017;
+            --dark-bg: #171717;
+            --body-text: #555555;
+            --white: #FFFFFF;
+            --off-white: #F8F7F3;
+            --soft-gold: #FBF4DE;
+            --border-color: #E8E5DD;
+            
+            --font-heading: "Cormorant Garamond", serif;
+            --font-body: "Manrope", sans-serif;
+            --font-nav: "DM Sans", sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--body-text);
+            background-color: var(--white);
+            line-height: 1.6;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .site-container {
+            width: 100%;
+            max-width: 1340px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        /* ==========================================================================
+           2. HERO SECTION
+           ========================================================================== */
+        .page-hero-banner {
+            background: linear-gradient(135deg, #111111 0%, #1e1e1e 60%, #292929 100%);
+            padding: 75px 0 70px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid var(--primary-gold);
+        }
+
+        .page-hero-banner::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: radial-gradient(circle at 85% 20%, rgba(212, 160, 23, 0.15), transparent 45%);
+            pointer-events: none;
+        }
+
+        .page-hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 16px;
+            font-family: var(--font-nav);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .page-breadcrumb a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .page-breadcrumb a:hover {
+            color: var(--primary-gold);
+        }
+
+        .page-breadcrumb .sep {
+            color: var(--primary-gold);
+            font-size: 14px;
+        }
+
+        .page-breadcrumb .current {
+            color: var(--primary-gold);
+        }
+
+        .page-hero-title {
+            font-family: var(--font-heading);
+            font-size: 48px;
+            font-weight: 900;
+            color: var(--white);
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .page-hero-subtitle {
+            font-family: var(--font-body);
+            font-size: 17px;
+            color: #d1d5db;
+            max-width: 720px;
+            line-height: 1.6;
+            margin: 0 0 28px 0;
+        }
+
+        /* ==========================================================================
+           3. BUTTONS & STYLES
+           ========================================================================== */
+        .btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--primary-gold);
+            color: var(--dark-bg);
+            font-family: var(--font-nav);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(212, 160, 23, 0.25);
+        }
+
+        .btn-gold:hover {
+            background-color: #b88a10;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 160, 23, 0.35);
+        }
+
+        .section-tag {
+            font-family: var(--font-nav);
+            color: var(--primary-gold);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-heading {
+            font-family: var(--font-heading);
+            font-size: 38px;
+            color: var(--dark-bg);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .section-desc {
+            color: var(--body-text);
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        /* ==========================================================================
+           4. INTRO SECTION (SAFE & EFFICIENT MOVING)
+           ========================================================================== */
+        .intro-section {
+            padding: 90px 0;
+            background-color: var(--white);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .intro-image-wrapper {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border: 1px solid var(--border-color);
+        }
+
+        .intro-image {
+            width: 100%;
+            height: 520px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .intro-image-wrapper:hover .intro-image {
+            transform: scale(1.03);
+        }
+
+        .intro-badge {
+            position: absolute;
+            bottom: 24px;
+            left: 24px;
+            background: var(--dark-bg);
+            color: var(--white);
+            padding: 16px 24px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-gold);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .intro-badge-icon {
+            color: var(--primary-gold);
+            width: 24px;
+            height: 24px;
+        }
+
+        /* ==========================================================================
+           5. MOVING SERVICES LIST SECTION
+           ========================================================================== */
+        .services-section {
+            background-color: var(--off-white);
+            padding: 90px 0;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 40px;
+        }
+
+        .service-number-card {
+            background: var(--white);
+            padding: 28px 24px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .service-card-left {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .service-number-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary-gold);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+        }
+
+        .service-num {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            font-weight: 900;
+            color: var(--primary-gold);
+            line-height: 1;
+            background: var(--soft-gold);
+            width: 50px;
+            height: 50px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .service-title {
+            font-family: var(--font-nav);
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--dark-bg);
+        }
+
+        .service-arrow {
+            color: var(--primary-gold);
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* ==========================================================================
+           6. WHY WORK WITH US SECTION (DARK - LEFT ALIGNED HEADER)
+           ========================================================================== */
+        .why-us-section {
+            padding: 90px 0;
+            background-color: var(--dark-bg);
+            color: var(--white);
+        }
+
+        .why-header-left {
+            max-width: 750px;
+            margin-bottom: 50px;
+            text-align: left;
+        }
+
+        .why-header-left .section-heading {
+            color: var(--white);
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .why-card {
+            background-color: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 35px 20px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .why-card:hover {
+            background-color: rgba(255,255,255,0.06);
+            border-color: var(--primary-gold);
+            transform: translateY(-5px);
+        }
+
+        .why-badge-num {
+            font-family: var(--font-heading);
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary-gold);
+            margin-bottom: 12px;
+        }
+
+        .why-title {
+            font-family: var(--font-nav);
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--white);
+            line-height: 1.4;
+        }
+
+        /* ==========================================================================
+           7. CONTACT BANNER SECTION
+           ========================================================================== */
+        .contact-banner {
+            padding: 85px 0;
+            background: linear-gradient(rgba(23, 23, 23, 0.88), rgba(23, 23, 23, 0.88)), url('https://spcdn.shortpixel.ai/spio/ret_img,q_cdnize,to_auto,s_webp:avif/alldaymovers.ca/wp-content/uploads/2026/09/antique-art-movers-calgary-all-day-movers.jpeg') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .contact-content {
+            max-width: 750px;
+            margin: 0 auto;
+        }
+
+        .contact-content h2 {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .contact-content p {
+            color: #dddddd;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        /* ==========================================================================
+           8. RECENT WORK CAROUSEL SECTION
+           ========================================================================== */
+        .work-section {
+            padding: 90px 0;
+            background-color: var(--white);
+            overflow: hidden;
+        }
+
+        .carousel-container {
+            position: relative;
+            margin-top: 40px;
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .carousel-track-container {
+            overflow: hidden;
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .carousel-track {
+            display: flex;
+            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            gap: 20px;
+        }
+
+        .carousel-slide {
+            flex: 0 0 calc((100% - 40px) / 3);
+            width: calc((100% - 40px) / 3);
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            border: 1px solid var(--border-color);
+            background-color: var(--dark-bg);
+            aspect-ratio: 16 / 10;
+        }
+
+        .carousel-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .carousel-slide:hover .carousel-img {
+            transform: scale(1.05);
+        }
+
+        .carousel-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .carousel-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: var(--white);
+            border: 2px solid var(--border-color);
+            color: var(--dark-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .carousel-btn:hover {
+            background-color: var(--primary-gold);
+            border-color: var(--primary-gold);
+            color: var(--dark-bg);
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--border-color);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-dot.active {
+            background-color: var(--primary-gold);
+            width: 24px;
+            border-radius: 10px;
+        }
+
+        /* Lightbox Modal */
+        .lightbox-modal {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(17, 17, 17, 0.95);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+        }
+
+        .lightbox-modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 1100px;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .lightbox-caption {
+            margin-top: 16px;
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 32px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .lightbox-close:hover {
+            color: var(--primary-gold);
+        }
+
+        .lightbox-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--white);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .lightbox-arrow:hover {
+            background: var(--primary-gold);
+            color: var(--dark-bg);
+            border-color: var(--primary-gold);
+        }
+
+        .lightbox-prev { left: -70px; }
+        .lightbox-next { right: -70px; }
+
+        /* ==========================================================================
+           9. RESPONSIVE BREAKPOINTS
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .carousel-slide {
+                flex: 0 0 calc((100% - 20px) / 2);
+                width: calc((100% - 20px) / 2);
+            }
+            .lightbox-prev { left: 10px; }
+            .lightbox-next { right: 10px; }
+        }
+
+        @media (max-width: 768px) {
+            .page-hero-banner {
+                padding: 50px 0 45px;
+            }
+            .page-hero-title {
+                font-size: 34px;
+            }
+            .page-hero-subtitle {
+                font-size: 15px;
+            }
+            .intro-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .carousel-slide {
+                flex: 0 0 100%;
+                width: 100%;
+            }
+            .section-heading {
+                font-size: 30px;
+            }
+        }

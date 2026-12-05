@@ -1,0 +1,344 @@
+{
+  "slug": "movers-in-medicine-hat",
+  "route": "/movers-in-medicine-hat/",
+  "url": "https://alldaymovers.ca/movers-in-medicine-hat/",
+  "finalUrl": "https://alldaymovers.ca/movers-in-medicine-hat/",
+  "pageType": "location",
+  "httpStatus": 200,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/movers-in-medicine-hat/",
+    "lastmod": "2026-10-02",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Movers in Medicine Hat, AB | Home & Business Moving",
+    "description": "Planning a move in Medicine Hat? Get professional residential, office and long-distance moving services with careful handling and efficient transport.",
+    "canonical": "https://alldaymovers.ca/movers-in-medicine-hat/",
+    "robots": null,
+    "keywords": null,
+    "openGraph": {
+      "og:title": "Best Movers in Medicine Hat | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "og:description": "Looking for the best movers in Medicine Hat? All Day Movers provides affordable house, commercial, and long-distance moving services with expert packing, secure transport, and dependable on-time delivery.",
+      "og:type": "website",
+      "og:url": "https://alldaymovers.ca/movers-in-medicine-hat/",
+      "og:image": "/assets/images/logo.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Movers in Medicine Hat | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "twitter:description": "Looking for the best movers in Medicine Hat? All Day Movers provides affordable house, commercial, and long-distance moving services with expert packing, secure transport, and dependable on-time delivery.",
+      "twitter:image": "/assets/images/logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+      }
+    ],
+    "jsonLdTypes": [
+      "MovingCompany",
+      "FAQPage"
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "All Day Movers - Movers in Medicine Hat",
+        "url": "https://alldaymovers.ca/movers-in-medicine-hat/",
+        "telephone": "+1-587-839-9052",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "Medicine Hat"
+        },
+        "provider": {
+          "@type": "MovingCompany",
+          "name": "All Day Movers Inc",
+          "url": "https://alldaymovers.ca/"
+        },
+        "description": "Planning a move in Medicine Hat? Get professional residential, office and long-distance moving services with careful handling and efficient transport."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do you provide white-glove services in Medicine Hat?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is it my responsibility to reserve the building elevator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the price calculated for long-distance moving?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you hold my items if my move-in date is delayed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "/assets/css/style.css",
+      "/assets/css/medicinehat.css"
+    ],
+    "scripts": [
+      "/assets/js/main.js"
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "Your Trusted House And Commercial Movers In Medicine Hat",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Excellence Meets Smart Moving Solutions",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Dedicated House & Office Relocation Services",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "House Moving Services",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Commercial & IT Relocation",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "We Make Long-Distance Moving Stress-Free",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Cross-Country Moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Real-Time Tracking",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Secure Storage Solutions",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Book Your Antique & Art Transportation Today",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "id": null
+    }
+  ],
+  "wordCount": 1471,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "page-hero-banner",
+      "heading": "Your Trusted House And Commercial Movers In Medicine Hat",
+      "text": "Home › Locations › Movers In Medicine Hat Your Trusted House And Commercial Movers In Medicine Hat Movers In Medicine Hat by All Day Movers: Seamless and Trouble-Free Moving Solutions",
+      "markdown": "[Home](/) › [Locations](/locations/) › Movers In Medicine Hat\n\n# Your Trusted House And Commercial Movers In Medicine Hat\n\nMovers In Medicine Hat by All Day Movers: Seamless and Trouble-Free Moving Solutions",
+      "html": "<section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <!-- Breadcrumbs Navigation -->\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <a href=\"/locations/\">Locations</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Movers In Medicine Hat</span>\n                </nav>\n\n                <!-- Main Page Title & Subtitle -->\n                <h1 class=\"page-hero-title\">Your Trusted House And Commercial Movers In Medicine Hat</h1>\n                <p class=\"page-hero-subtitle\">Movers In Medicine Hat by All Day Movers: Seamless and Trouble-Free Moving Solutions</p>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "intro-section",
+      "heading": "Excellence Meets Smart Moving Solutions",
+      "text": "100% Protection Guaranteed Scratch-Free Relocation Medicine Hat Moving Solutions Excellence Meets Smart Moving Solutions At All Day Movers, excellence meets smart moving solutions to provide you with a seamless and trouble-free moving process. Our well-trained movers in Medicine Hat easily carry your heavy furniture such as desks, conference tables and dining tables without causing any damage, thus reflecting our perfectionism in each moving step. Through our specific moving plan, we ensure to eliminate all the moving challenges, such as narrow staircases or door paths, through disassembling your furniture for a seamless move. Such a comprehensive and mindful approach of our best movers in Medicine Hat makes us quite compatible, transparent and perfectionist compared to others. Contact Our Movers Today",
+      "markdown": "![All Day Movers Truck Medicine Hat](/assets/images/work.jpg)    **100% Protection Guaranteed** Scratch-Free Relocation     Medicine Hat Moving Solutions\n\n## Excellence Meets Smart Moving Solutions\n\nAt All Day Movers, excellence meets smart moving solutions to provide you with a seamless and trouble-free moving process. Our well-trained movers in Medicine Hat easily carry your heavy furniture such as desks, conference tables and dining tables without causing any damage, thus reflecting our perfectionism in each moving step.\n\nThrough our specific moving plan, we ensure to eliminate all the moving challenges, such as narrow staircases or door paths, through disassembling your furniture for a seamless move. Such a comprehensive and mindful approach of our best movers in Medicine Hat makes us quite compatible, transparent and perfectionist compared to others.\n\n  [Contact Our Movers Today](/contact-us/)",
+      "html": "<section class=\"intro-section\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/work.jpg\" alt=\"All Day Movers Truck Medicine Hat\" class=\"intro-image\">\n                    <div class=\"intro-badge\">\n                        <svg class=\"intro-badge-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                        <div>\n                            <strong style=\"display:block; font-size: 14px; font-family: var(--font-nav);\">100% Protection Guaranteed</strong>\n                            <span style=\"font-size: 12px; color: #aaa;\">Scratch-Free Relocation</span>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Medicine Hat Moving Solutions</span>\n                    <h2 class=\"section-heading\">Excellence Meets Smart Moving Solutions</h2>\n                    <p class=\"section-desc\">At All Day Movers, excellence meets smart moving solutions to provide you with a seamless and trouble-free moving process. Our well-trained movers in Medicine Hat easily carry your heavy furniture such as desks, conference tables and dining tables without causing any damage, thus reflecting our perfectionism in each moving step.</p>\n                    <p class=\"section-desc\">Through our specific moving plan, we ensure to eliminate all the moving challenges, such as narrow staircases or door paths, through disassembling your furniture for a seamless move. Such a comprehensive and mindful approach of our best movers in Medicine Hat makes us quite compatible, transparent and perfectionist compared to others.</p>\n                    <div style=\"margin-top: 25px;\">\n                        <a href=\"/contact-us/\" class=\"btn-gold\">\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                            Contact Our Movers Today\n                        </a>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "promise-section",
+      "heading": "Dedicated House & Office Relocation Services",
+      "text": "Our \"No-Hassle\" Promise Dedicated House & Office Relocation Services We thoroughly supervise and analyze every moving process to prevent personal injury and item damage. House Moving Services Our best house movers in Medicine Hat ensure that all your house belongings, from lightweight to heavy and large ones, are packed in a precise manner. Afterwards, specific loading techniques, such as light-weight items on the tops of the heavy ones, are implemented with the purpose of preventing any sudden shift during transit. We wrap items with bubble wrap, plastic wrap, and place them safely into corrugated cardboard boxes with clear labels. Commercial & IT Relocation Planning to move to your new office? Our experienced commercial movers in Medicine Hat ensure to ease your office relocation process through strategic loading of essentials such as computers, laptops, desks, and conference tables. We provide proper safety to your IT equipment through specialized care, wrapping them with bubble wrap or foam, and completely shutting down systems prior to transport to prevent data loss.",
+      "markdown": "Our \"No-Hassle\" Promise\n\n## Dedicated House & Office Relocation Services\n\nWe thoroughly supervise and analyze every moving process to prevent personal injury and item damage.\n\n### House Moving Services\n\nOur best house movers in Medicine Hat ensure that all your house belongings, from lightweight to heavy and large ones, are packed in a precise manner.\n\nAfterwards, specific loading techniques, such as light-weight items on the tops of the heavy ones, are implemented with the purpose of preventing any sudden shift during transit. We wrap items with bubble wrap, plastic wrap, and place them safely into corrugated cardboard boxes with clear labels.\n\n### Commercial & IT Relocation\n\nPlanning to move to your new office? Our experienced commercial movers in Medicine Hat ensure to ease your office relocation process through strategic loading of essentials such as computers, laptops, desks, and conference tables.\n\nWe provide proper safety to your IT equipment through specialized care, wrapping them with bubble wrap or foam, and completely shutting down systems prior to transport to prevent data loss.",
+      "html": "<section class=\"promise-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Our \"No-Hassle\" Promise</span>\n                <h2 class=\"section-heading\">Dedicated House &amp; Office Relocation Services</h2>\n                <p class=\"section-desc\">We thoroughly supervise and analyze every moving process to prevent personal injury and item damage.</p>\n            </div>\n\n            <div class=\"promise-grid\">\n                <!-- House Relocation -->\n                <div class=\"promise-card\">\n                    <div class=\"card-icon-box\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg>\n                    </div>\n                    <h3 class=\"card-title\">House Moving Services</h3>\n                    <p class=\"section-desc\">Our best house movers in Medicine Hat ensure that all your house belongings, from lightweight to heavy and large ones, are packed in a precise manner.</p>\n                    <p class=\"section-desc\">Afterwards, specific loading techniques, such as light-weight items on the tops of the heavy ones, are implemented with the purpose of preventing any sudden shift during transit. We wrap items with bubble wrap, plastic wrap, and place them safely into corrugated cardboard boxes with clear labels.</p>\n                </div>\n\n                <!-- Office Relocation -->\n                <div class=\"promise-card\">\n                    <div class=\"card-icon-box\">\n                        <svg viewBox=\"0 0 24 24\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path></svg>\n                    </div>\n                    <h3 class=\"card-title\">Commercial &amp; IT Relocation</h3>\n                    <p class=\"section-desc\">Planning to move to your new office? Our experienced commercial movers in Medicine Hat ensure to ease your office relocation process through strategic loading of essentials such as computers, laptops, desks, and conference tables.</p>\n                    <p class=\"section-desc\">We provide proper safety to your IT equipment through specialized care, wrapping them with bubble wrap or foam, and completely shutting down systems prior to transport to prevent data loss.</p>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "features-section",
+      "heading": "We Make Long-Distance Moving Stress-Free",
+      "text": "Long-Distance & Interprovincial We Make Long-Distance Moving Stress-Free Cross-Country Moving Whether you're moving interprovincial or across the miles, our route planning ensures timely and safe transit. Real-Time Tracking We excel in providing real-time tracking of your belongings, prioritizing your peace of mind from start to finish. Secure Storage Solutions Delayed move-in date? Keep your items safe from pests and weather in our climate-controlled storage units.",
+      "markdown": "Long-Distance & Interprovincial\n\n## We Make Long-Distance Moving Stress-Free\n\n### Cross-Country Moving\n\nWhether you're moving interprovincial or across the miles, our route planning ensures timely and safe transit.\n\n### Real-Time Tracking\n\nWe excel in providing real-time tracking of your belongings, prioritizing your peace of mind from start to finish.\n\n### Secure Storage Solutions\n\nDelayed move-in date? Keep your items safe from pests and weather in our climate-controlled storage units.",
+      "html": "<section class=\"features-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Long-Distance &amp; Interprovincial</span>\n                <h2 class=\"section-heading\">We Make Long-Distance Moving Stress-Free</h2>\n            </div>\n\n            <div class=\"features-grid\">\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"></path><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"></line></svg>\n                    </div>\n                    <h3>Cross-Country Moving</h3>\n                    <p>Whether you're moving interprovincial or across the miles, our route planning ensures timely and safe transit.</p>\n                </div>\n\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg>\n                    </div>\n                    <h3>Real-Time Tracking</h3>\n                    <p>We excel in providing real-time tracking of your belongings, prioritizing your peace of mind from start to finish.</p>\n                </div>\n\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path></svg>\n                    </div>\n                    <h3>Secure Storage Solutions</h3>\n                    <p>Delayed move-in date? Keep your items safe from pests and weather in our climate-controlled storage units.</p>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "antique-banner",
+      "heading": "Book Your Antique & Art Transportation Today",
+      "text": "Specialty Services Book Your Antique & Art Transportation Today Picking art for moving can get intimidating without the right professionals. At All Day Movers, we take the lead and take utmost care shifting fragile antiques, artwork, and pianos. Book An Appointment info@alldaymovers.ca",
+      "markdown": "Specialty Services\n\n## Book Your Antique & Art Transportation Today\n\nPicking art for moving can get intimidating without the right professionals. At All Day Movers, we take the lead and take utmost care shifting fragile antiques, artwork, and pianos.\n\n  [Book An Appointment](/contact-us/)   [info@alldaymovers.ca](/contact-us/)",
+      "html": "<section class=\"antique-banner\">\n        <div class=\"site-container\">\n            <div class=\"antique-content\">\n                <span class=\"section-tag\" style=\"color: var(--primary-gold);\">Specialty Services</span>\n                <h2>Book Your Antique &amp; Art Transportation Today</h2>\n                <p>Picking art for moving can get intimidating without the right professionals. At All Day Movers, we take the lead and take utmost care shifting fragile antiques, artwork, and pianos.</p>\n                <div>\n                    <a href=\"/contact-us/\" class=\"btn-gold\">Book An Appointment</a>\n                </div>\n                <div>\n                    <a href=\"/contact-us/\" class=\"email-link\">\n                        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                        info@alldaymovers.ca\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "faq-section",
+      "heading": "Frequently Asked Questions",
+      "text": "Got Questions? Frequently Asked Questions Got questions about your upcoming Medicine Hat move? Here are common answers. Do you provide white-glove services in Medicine Hat? + Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup. Is it my responsibility to reserve the building elevator? + Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day. How is the price calculated for long-distance moving? + Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage. Can you hold my items if my move-in date is delayed? + Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready.",
+      "markdown": "Got Questions?\n\n## Frequently Asked Questions\n\nGot questions about your upcoming Medicine Hat move? Here are common answers.\n\n    **Do you provide white-glove services in Medicine Hat? +**  Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup.    **Is it my responsibility to reserve the building elevator? +**  Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day.    **How is the price calculated for long-distance moving? +**  Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage.    **Can you hold my items if my move-in date is delayed? +**  Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready.",
+      "html": "<section class=\"faq-section\" style=\"padding: 70px 0; background: #ffffff;\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto 40px;\">\n                <span class=\"section-tag\">Got Questions?</span>\n                <h2 class=\"section-heading\">Frequently Asked Questions</h2>\n                <p class=\"section-desc\">Got questions about your upcoming Medicine Hat move? Here are common answers.</p>\n            </div>\n\n            <div class=\"faqs-accordion-wrapper\" style=\"max-width: 800px; margin: 0 auto;\">\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Do you provide white-glove services in Medicine Hat?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Is it my responsibility to reserve the building elevator?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>How is the price calculated for long-distance moving?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Can you hold my items if my move-in date is delayed?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready.\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>"
+    }
+  ],
+  "mainHtml": "<!-- 1. Page Title & Breadcrumb Hero Section -->\n    <section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <!-- Breadcrumbs Navigation -->\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <a href=\"/locations/\">Locations</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Movers In Medicine Hat</span>\n                </nav>\n\n                <!-- Main Page Title & Subtitle -->\n                <h1 class=\"page-hero-title\">Your Trusted House And Commercial Movers In Medicine Hat</h1>\n                <p class=\"page-hero-subtitle\">Movers In Medicine Hat by All Day Movers: Seamless and Trouble-Free Moving Solutions</p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. Intro / Main Content Section -->\n    <section class=\"intro-section\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/work.jpg\" alt=\"All Day Movers Truck Medicine Hat\" class=\"intro-image\">\n                    <div class=\"intro-badge\">\n                        <svg class=\"intro-badge-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                        <div>\n                            <strong style=\"display:block; font-size: 14px; font-family: var(--font-nav);\">100% Protection Guaranteed</strong>\n                            <span style=\"font-size: 12px; color: #aaa;\">Scratch-Free Relocation</span>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Medicine Hat Moving Solutions</span>\n                    <h2 class=\"section-heading\">Excellence Meets Smart Moving Solutions</h2>\n                    <p class=\"section-desc\">At All Day Movers, excellence meets smart moving solutions to provide you with a seamless and trouble-free moving process. Our well-trained movers in Medicine Hat easily carry your heavy furniture such as desks, conference tables and dining tables without causing any damage, thus reflecting our perfectionism in each moving step.</p>\n                    <p class=\"section-desc\">Through our specific moving plan, we ensure to eliminate all the moving challenges, such as narrow staircases or door paths, through disassembling your furniture for a seamless move. Such a comprehensive and mindful approach of our best movers in Medicine Hat makes us quite compatible, transparent and perfectionist compared to others.</p>\n                    <div style=\"margin-top: 25px;\">\n                        <a href=\"/contact-us/\" class=\"btn-gold\">\n                            <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                            Contact Our Movers Today\n                        </a>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 3. Promise Section (Residential & Commercial) -->\n    <section class=\"promise-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Our \"No-Hassle\" Promise</span>\n                <h2 class=\"section-heading\">Dedicated House &amp; Office Relocation Services</h2>\n                <p class=\"section-desc\">We thoroughly supervise and analyze every moving process to prevent personal injury and item damage.</p>\n            </div>\n\n            <div class=\"promise-grid\">\n                <!-- House Relocation -->\n                <div class=\"promise-card\">\n                    <div class=\"card-icon-box\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z\"></path><polyline points=\"9 22 9 12 15 12 15 22\"></polyline></svg>\n                    </div>\n                    <h3 class=\"card-title\">House Moving Services</h3>\n                    <p class=\"section-desc\">Our best house movers in Medicine Hat ensure that all your house belongings, from lightweight to heavy and large ones, are packed in a precise manner.</p>\n                    <p class=\"section-desc\">Afterwards, specific loading techniques, such as light-weight items on the tops of the heavy ones, are implemented with the purpose of preventing any sudden shift during transit. We wrap items with bubble wrap, plastic wrap, and place them safely into corrugated cardboard boxes with clear labels.</p>\n                </div>\n\n                <!-- Office Relocation -->\n                <div class=\"promise-card\">\n                    <div class=\"card-icon-box\">\n                        <svg viewBox=\"0 0 24 24\"><rect x=\"2\" y=\"7\" width=\"20\" height=\"14\" rx=\"2\" ry=\"2\"></rect><path d=\"M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16\"></path></svg>\n                    </div>\n                    <h3 class=\"card-title\">Commercial &amp; IT Relocation</h3>\n                    <p class=\"section-desc\">Planning to move to your new office? Our experienced commercial movers in Medicine Hat ensure to ease your office relocation process through strategic loading of essentials such as computers, laptops, desks, and conference tables.</p>\n                    <p class=\"section-desc\">We provide proper safety to your IT equipment through specialized care, wrapping them with bubble wrap or foam, and completely shutting down systems prior to transport to prevent data loss.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n \n    <!-- 5. Features Section -->\n    <section class=\"features-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Long-Distance &amp; Interprovincial</span>\n                <h2 class=\"section-heading\">We Make Long-Distance Moving Stress-Free</h2>\n            </div>\n\n            <div class=\"features-grid\">\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><circle cx=\"12\" cy=\"12\" r=\"10\"></circle><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"></path><line x1=\"2\" y1=\"12\" x2=\"22\" y2=\"12\"></line></svg>\n                    </div>\n                    <h3>Cross-Country Moving</h3>\n                    <p>Whether you're moving interprovincial or across the miles, our route planning ensures timely and safe transit.</p>\n                </div>\n\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z\"></path><circle cx=\"12\" cy=\"10\" r=\"3\"></circle></svg>\n                    </div>\n                    <h3>Real-Time Tracking</h3>\n                    <p>We excel in providing real-time tracking of your belongings, prioritizing your peace of mind from start to finish.</p>\n                </div>\n\n                <div class=\"feature-item\">\n                    <div class=\"feature-icon-wrapper\">\n                        <svg viewBox=\"0 0 24 24\"><path d=\"M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z\"></path></svg>\n                    </div>\n                    <h3>Secure Storage Solutions</h3>\n                    <p>Delayed move-in date? Keep your items safe from pests and weather in our climate-controlled storage units.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. Antique & Art Transportation -->\n    <section class=\"antique-banner\">\n        <div class=\"site-container\">\n            <div class=\"antique-content\">\n                <span class=\"section-tag\" style=\"color: var(--primary-gold);\">Specialty Services</span>\n                <h2>Book Your Antique &amp; Art Transportation Today</h2>\n                <p>Picking art for moving can get intimidating without the right professionals. At All Day Movers, we take the lead and take utmost care shifting fragile antiques, artwork, and pianos.</p>\n                <div>\n                    <a href=\"/contact-us/\" class=\"btn-gold\">Book An Appointment</a>\n                </div>\n                <div>\n                    <a href=\"/contact-us/\" class=\"email-link\">\n                        <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                        info@alldaymovers.ca\n                    </a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. Image Slider Component -->\n    \n<div class=\"service-gallery-slider-widget\" id=\"serviceGallerySliderWidget\">\n    <div class=\"gallery-slider-top-bar\">\n        <div class=\"gallery-slider-controls\">\n            <button type=\"button\" class=\"gallery-nav-btn prev-btn\" id=\"galleryPrevBtn\" aria-label=\"Previous Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n            </button>\n            <button type=\"button\" class=\"gallery-nav-btn next-btn\" id=\"galleryNextBtn\" aria-label=\"Next Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n            </button>\n        </div>\n    </div>\n\n    <!-- 1 Row x 3 Columns Slider Track (Images ONLY) -->\n    <div class=\"gallery-track-viewport\">\n        <div class=\"gallery-track-inner\" id=\"galleryTrackInner\">\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"0\" onclick=\"openGalleryLightbox(0)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/moving-truck-fleet.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"1\" onclick=\"openGalleryLightbox(1)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/office-relocation-packers.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"2\" onclick=\"openGalleryLightbox(2)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/truck-loading-boxes.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"3\" onclick=\"openGalleryLightbox(3)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/storage-packing-supplies.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"4\" onclick=\"openGalleryLightbox(4)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/equipment-appliance-moving.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"5\" onclick=\"openGalleryLightbox(5)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/floor-carpet-protection.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    </div>\n\n    <!-- Progress Indicator Dots -->\n    <div class=\"gallery-dots-row\" id=\"galleryDotsRow\"></div>\n</div>\n\n<!-- Full-Size Lightbox Modal (Images ONLY) -->\n<div class=\"gallery-lightbox-modal\" id=\"galleryLightboxModal\" aria-hidden=\"true\" onclick=\"handleLightboxBackdropClick(event)\">\n    <div class=\"lightbox-dialog\">\n        <button type=\"button\" class=\"lightbox-close-btn\" onclick=\"closeGalleryLightbox()\" aria-label=\"Close Lightbox\">\n            <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"></line><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"></line></svg>\n        </button>\n\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-prev-btn\" onclick=\"changeLightboxSlide(-1)\" aria-label=\"Previous Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n        </button>\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-next-btn\" onclick=\"changeLightboxSlide(1)\" aria-label=\"Next Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n        </button>\n\n        <div class=\"lightbox-img-wrapper\">\n            <img src=\"\" alt=\"All Day Movers Work Photo\" id=\"lightboxCurrentImg\" class=\"lightbox-full-img\">\n        </div>\n    </div>\n</div>\n\n<style>\n/* Pure Image Gallery Slider */\n.service-gallery-slider-widget {\n    margin: 35px 0;\n    padding: 20px;\n    background: #ffffff;\n    border-radius: 14px;\n    border: 1px solid var(--border);\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);\n}\n\n.gallery-slider-top-bar {\n    display: flex;\n    justify-content: flex-end;\n    margin-bottom: 14px;\n}\n\n.gallery-slider-controls {\n    display: flex;\n    gap: 10px;\n}\n\n.gallery-nav-btn {\n    width: 40px;\n    height: 40px;\n    border-radius: 50%;\n    background: var(--off-white);\n    border: 1px solid var(--border);\n    color: var(--dark);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-nav-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n    color: #ffffff;\n    transform: translateY(-2px);\n    box-shadow: 0 6px 14px rgba(212, 160, 23, 0.3);\n}\n\n.gallery-track-viewport {\n    overflow: hidden;\n    position: relative;\n    border-radius: 10px;\n}\n\n.gallery-track-inner {\n    display: flex;\n    gap: 16px;\n    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);\n    will-change: transform;\n}\n\n/* 1 row 3 columns (Pure image cards) */\n.gallery-slide-card {\n    flex: 0 0 calc((100% - 32px) / 3);\n    max-width: calc((100% - 32px) / 3);\n    border-radius: 10px;\n    overflow: hidden;\n    cursor: pointer;\n    border: 1px solid var(--border);\n    background: #111111;\n    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;\n}\n\n.gallery-slide-card:hover {\n    transform: translateY(-4px);\n    border-color: var(--primary);\n    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);\n}\n\n.gallery-card-thumb {\n    position: relative;\n    width: 100%;\n    height: 240px;\n    overflow: hidden;\n}\n\n.gallery-card-thumb img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.35s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-thumb img {\n    transform: scale(1.05);\n}\n\n.gallery-card-overlay {\n    position: absolute;\n    inset: 0;\n    background: rgba(23, 23, 23, 0.4);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-overlay {\n    opacity: 1;\n}\n\n.gallery-zoom-icon {\n    width: 48px;\n    height: 48px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    border: 1px solid rgba(255, 255, 255, 0.3);\n    transform: scale(0.85);\n    transition: transform 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-zoom-icon {\n    transform: scale(1);\n}\n\n.gallery-dots-row {\n    display: flex;\n    justify-content: center;\n    gap: 8px;\n    margin-top: 16px;\n}\n\n.gallery-dot {\n    width: 8px;\n    height: 8px;\n    border-radius: 50%;\n    background: var(--border);\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-dot.active {\n    background: var(--primary);\n    width: 20px;\n    border-radius: 9999px;\n}\n\n/* Lightbox Modal */\n.gallery-lightbox-modal {\n    position: fixed;\n    inset: 0;\n    z-index: 999999;\n    background: rgba(10, 10, 10, 0.94);\n    backdrop-filter: blur(6px);\n    display: none;\n    align-items: center;\n    justify-content: center;\n    padding: 24px;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-lightbox-modal.is-open {\n    display: flex;\n    opacity: 1;\n}\n\n.lightbox-dialog {\n    position: relative;\n    max-width: 960px;\n    width: 100%;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);\n    display: flex;\n    justify-content: center;\n    align-items: center;\n}\n\n.lightbox-close-btn {\n    position: absolute;\n    top: 16px;\n    right: 16px;\n    z-index: 10;\n    width: 42px;\n    height: 42px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-close-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-arrow-btn {\n    position: absolute;\n    top: 50%;\n    transform: translateY(-50%);\n    z-index: 10;\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-prev-btn { left: 16px; }\n.lightbox-next-btn { right: 16px; }\n\n.lightbox-arrow-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-img-wrapper {\n    width: 100%;\n    max-height: 82vh;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.lightbox-full-img {\n    max-width: 100%;\n    max-height: 82vh;\n    object-fit: contain;\n    border-radius: 8px;\n    display: block;\n}\n\n/* Responsive */\n@media (max-width: 991px) {\n    .gallery-slide-card {\n        flex: 0 0 calc((100% - 16px) / 2);\n        max-width: calc((100% - 16px) / 2);\n    }\n}\n\n@media (max-width: 640px) {\n    .service-gallery-slider-widget {\n        padding: 14px;\n    }\n    .gallery-slide-card {\n        flex: 0 0 100%;\n        max-width: 100%;\n    }\n    .gallery-card-thumb {\n        height: 210px;\n    }\n}\n</style>\n\n<script>\n(function() {\n    const images = [\"\\/assets\\/images\\/gallery\\/moving-truck-fleet.png\",\"\\/assets\\/images\\/gallery\\/office-relocation-packers.png\",\"\\/assets\\/images\\/gallery\\/truck-loading-boxes.png\",\"\\/assets\\/images\\/gallery\\/storage-packing-supplies.png\",\"\\/assets\\/images\\/gallery\\/equipment-appliance-moving.png\",\"\\/assets\\/images\\/gallery\\/floor-carpet-protection.png\"];\n    let currentIndex = 0;\n    let activeLightboxIndex = 0;\n\n    const track = document.getElementById('galleryTrackInner');\n    const prevBtn = document.getElementById('galleryPrevBtn');\n    const nextBtn = document.getElementById('galleryNextBtn');\n    const dotsContainer = document.getElementById('galleryDotsRow');\n\n    function getVisibleCards() {\n        if (window.innerWidth <= 640) return 1;\n        if (window.innerWidth <= 991) return 2;\n        return 3;\n    }\n\n    function getMaxIndex() {\n        return Math.max(0, images.length - getVisibleCards());\n    }\n\n    function updateSlider() {\n        const maxIndex = getMaxIndex();\n        if (currentIndex > maxIndex) currentIndex = maxIndex;\n        if (currentIndex < 0) currentIndex = 0;\n\n        const slide = track ? track.children[0] : null;\n        if (slide && track) {\n            const slideWidth = slide.getBoundingClientRect().width;\n            const gap = 16;\n            const offset = currentIndex * (slideWidth + gap);\n            track.style.transform = `translateX(-${offset}px)`;\n        }\n\n        if (dotsContainer) {\n            dotsContainer.innerHTML = '';\n            const totalDots = maxIndex + 1;\n            for (let i = 0; i < totalDots; i++) {\n                const dot = document.createElement('span');\n                dot.className = 'gallery-dot' + (i === currentIndex ? ' active' : '');\n                dot.onclick = () => { currentIndex = i; updateSlider(); };\n                dotsContainer.appendChild(dot);\n            }\n        }\n    }\n\n    if (prevBtn) {\n        prevBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex > 0) ? currentIndex - 1 : getMaxIndex();\n            updateSlider();\n        });\n    }\n\n    if (nextBtn) {\n        nextBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex < getMaxIndex()) ? currentIndex + 1 : 0;\n            updateSlider();\n        });\n    }\n\n    window.addEventListener('resize', updateSlider);\n    setTimeout(updateSlider, 100);\n\n    // Lightbox\n    window.openGalleryLightbox = function(index) {\n        activeLightboxIndex = index;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.add('is-open');\n            document.body.style.overflow = 'hidden';\n        }\n    };\n\n    window.closeGalleryLightbox = function() {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.remove('is-open');\n            document.body.style.overflow = '';\n        }\n    };\n\n    window.changeLightboxSlide = function(dir) {\n        activeLightboxIndex = (activeLightboxIndex + dir + images.length) % images.length;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n    };\n\n    window.handleLightboxBackdropClick = function(e) {\n        if (e.target.id === 'galleryLightboxModal' || e.target.classList.contains('lightbox-img-wrapper')) {\n            closeGalleryLightbox();\n        }\n    };\n\n    document.addEventListener('keydown', function(e) {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (!modal || !modal.classList.contains('is-open')) return;\n        if (e.key === 'Escape') closeGalleryLightbox();\n        if (e.key === 'ArrowLeft') changeLightboxSlide(-1);\n        if (e.key === 'ArrowRight') changeLightboxSlide(1);\n    });\n})();\n</script>\n\n    <!-- 8. FAQ Section -->\n    <section class=\"faq-section\" style=\"padding: 70px 0; background: #ffffff;\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto 40px;\">\n                <span class=\"section-tag\">Got Questions?</span>\n                <h2 class=\"section-heading\">Frequently Asked Questions</h2>\n                <p class=\"section-desc\">Got questions about your upcoming Medicine Hat move? Here are common answers.</p>\n            </div>\n\n            <div class=\"faqs-accordion-wrapper\" style=\"max-width: 800px; margin: 0 auto;\">\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Do you provide white-glove services in Medicine Hat?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Is it my responsibility to reserve the building elevator?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>How is the price calculated for long-distance moving?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Can you hold my items if my move-in date is delayed?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready.\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+  "markdown": "[Home](/) › [Locations](/locations/) › Movers In Medicine Hat\n\n# Your Trusted House And Commercial Movers In Medicine Hat\n\nMovers In Medicine Hat by All Day Movers: Seamless and Trouble-Free Moving Solutions\n\n![All Day Movers Truck Medicine Hat](/assets/images/work.jpg)    **100% Protection Guaranteed** Scratch-Free Relocation     Medicine Hat Moving Solutions\n\n## Excellence Meets Smart Moving Solutions\n\nAt All Day Movers, excellence meets smart moving solutions to provide you with a seamless and trouble-free moving process. Our well-trained movers in Medicine Hat easily carry your heavy furniture such as desks, conference tables and dining tables without causing any damage, thus reflecting our perfectionism in each moving step.\n\nThrough our specific moving plan, we ensure to eliminate all the moving challenges, such as narrow staircases or door paths, through disassembling your furniture for a seamless move. Such a comprehensive and mindful approach of our best movers in Medicine Hat makes us quite compatible, transparent and perfectionist compared to others.\n\n  [Contact Our Movers Today](/contact-us/)\n\nOur \"No-Hassle\" Promise\n\n## Dedicated House & Office Relocation Services\n\nWe thoroughly supervise and analyze every moving process to prevent personal injury and item damage.\n\n### House Moving Services\n\nOur best house movers in Medicine Hat ensure that all your house belongings, from lightweight to heavy and large ones, are packed in a precise manner.\n\nAfterwards, specific loading techniques, such as light-weight items on the tops of the heavy ones, are implemented with the purpose of preventing any sudden shift during transit. We wrap items with bubble wrap, plastic wrap, and place them safely into corrugated cardboard boxes with clear labels.\n\n### Commercial & IT Relocation\n\nPlanning to move to your new office? Our experienced commercial movers in Medicine Hat ensure to ease your office relocation process through strategic loading of essentials such as computers, laptops, desks, and conference tables.\n\nWe provide proper safety to your IT equipment through specialized care, wrapping them with bubble wrap or foam, and completely shutting down systems prior to transport to prevent data loss.\n\nLong-Distance & Interprovincial\n\n## We Make Long-Distance Moving Stress-Free\n\n### Cross-Country Moving\n\nWhether you're moving interprovincial or across the miles, our route planning ensures timely and safe transit.\n\n### Real-Time Tracking\n\nWe excel in providing real-time tracking of your belongings, prioritizing your peace of mind from start to finish.\n\n### Secure Storage Solutions\n\nDelayed move-in date? Keep your items safe from pests and weather in our climate-controlled storage units.\n\nSpecialty Services\n\n## Book Your Antique & Art Transportation Today\n\nPicking art for moving can get intimidating without the right professionals. At All Day Movers, we take the lead and take utmost care shifting fragile antiques, artwork, and pianos.\n\n  [Book An Appointment](/contact-us/)   [info@alldaymovers.ca](/contact-us/)\n\n              ![All Day Movers Work Photo](/assets/images/gallery/moving-truck-fleet.png)          ![All Day Movers Work Photo](/assets/images/gallery/office-relocation-packers.png)          ![All Day Movers Work Photo](/assets/images/gallery/truck-loading-boxes.png)          ![All Day Movers Work Photo](/assets/images/gallery/storage-packing-supplies.png)          ![All Day Movers Work Photo](/assets/images/gallery/equipment-appliance-moving.png)          ![All Day Movers Work Photo](/assets/images/gallery/floor-carpet-protection.png)\n\nGot Questions?\n\n## Frequently Asked Questions\n\nGot questions about your upcoming Medicine Hat move? Here are common answers.\n\n    **Do you provide white-glove services in Medicine Hat? +**  Yes, we provide white-glove services for residential and commercial moves, taking extra care with delicate items, complete packing, careful unpacking, and furniture setup.    **Is it my responsibility to reserve the building elevator? +**  Yes, we recommend reserving the service elevator with your building management in advance to ensure smooth loading and unloading on move day.    **How is the price calculated for long-distance moving? +**  Long-distance rates are based on the total distance between locations, the volume and weight of your shipment, and any additional services like packing or storage.    **Can you hold my items if my move-in date is delayed? +**  Yes, we offer secure, climate-controlled temporary storage units across Alberta so your belongings stay safe until your new home or office is ready.",
+  "media": {
+    "images": [
+      {
+        "src": "/assets/images/work.jpg",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/work.jpg",
+        "publicPath": "/assets/images/work.jpg",
+        "alt": "All Day Movers Truck Medicine Hat",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      },
+      {
+        "src": "/assets/images/gallery/moving-truck-fleet.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/moving-truck-fleet.png",
+        "publicPath": "/assets/images/gallery/moving-truck-fleet.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/office-relocation-packers.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/office-relocation-packers.png",
+        "publicPath": "/assets/images/gallery/office-relocation-packers.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/truck-loading-boxes.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/truck-loading-boxes.png",
+        "publicPath": "/assets/images/gallery/truck-loading-boxes.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/storage-packing-supplies.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/storage-packing-supplies.png",
+        "publicPath": "/assets/images/gallery/storage-packing-supplies.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/equipment-appliance-moving.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/equipment-appliance-moving.png",
+        "publicPath": "/assets/images/gallery/equipment-appliance-moving.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/floor-carpet-protection.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/floor-carpet-protection.png",
+        "publicPath": "/assets/images/gallery/floor-carpet-protection.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "",
+        "resolvedUrl": null,
+        "publicPath": null,
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      }
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [],
+  "links": {
+    "internal": [
+      "https://alldaymovers.ca/",
+      "https://alldaymovers.ca/contact-us/",
+      "https://alldaymovers.ca/locations/"
+    ],
+    "external": []
+  }
+}

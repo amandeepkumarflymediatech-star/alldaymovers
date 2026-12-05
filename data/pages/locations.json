@@ -1,0 +1,75 @@
+{
+  "slug": "locations",
+  "route": "/locations/",
+  "url": "https://alldaymovers.ca/locations/",
+  "finalUrl": "https://alldaymovers.ca/locations/",
+  "pageType": "error-403",
+  "httpStatus": 403,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/locations/",
+    "lastmod": "2026-09-26",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "403 Forbidden",
+    "description": null,
+    "canonical": null,
+    "robots": null,
+    "keywords": null,
+    "openGraph": {},
+    "twitter": {},
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1, shrink-to-fit=no"
+      }
+    ],
+    "jsonLdTypes": [],
+    "jsonLd": []
+  },
+  "pageAssets": {
+    "stylesheets": [],
+    "scripts": []
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "403",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Forbidden",
+      "id": null
+    }
+  ],
+  "wordCount": 11,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "div",
+      "id": null,
+      "className": null,
+      "heading": "403",
+      "text": "403 Forbidden Access to this resource on the server is denied!",
+      "markdown": "# 403\n\n## Forbidden\n\nAccess to this resource on the server is denied!",
+      "html": "<div style=\"height:auto; min-height:100%; \">     <div style=\"text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;\">\n        <h1 style=\"margin:0; font-size:150px; line-height:150px; font-weight:bold;\">403</h1>\n<h2 style=\"margin-top:20px;font-size: 30px;\">Forbidden\n</h2>\n<p>Access to this resource on the server is denied!</p>\n</div></div>"
+    }
+  ],
+  "mainHtml": "<div style=\"height:auto; min-height:100%; \">     <div style=\"text-align: center; width:800px; margin-left: -400px; position:absolute; top: 30%; left:50%;\">\n        <h1 style=\"margin:0; font-size:150px; line-height:150px; font-weight:bold;\">403</h1>\n<h2 style=\"margin-top:20px;font-size: 30px;\">Forbidden\n</h2>\n<p>Access to this resource on the server is denied!</p>\n</div></div>",
+  "markdown": "# 403\n\n## Forbidden\n\nAccess to this resource on the server is denied!",
+  "media": {
+    "images": [],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [],
+  "links": {
+    "internal": [],
+    "external": []
+  }
+}

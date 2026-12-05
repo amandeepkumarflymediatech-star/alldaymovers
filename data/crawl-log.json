@@ -1,0 +1,2304 @@
+{
+  "crawledAt": "2026-12-05T04:40:05.212Z",
+  "baseUrl": "https://alldaymovers.ca",
+  "sitemapCount": 81,
+  "pagesCrawledCount": 91,
+  "assetsDiscoveredCount": 74,
+  "assetsOkCount": 73,
+  "assetsFailedCount": 1,
+  "pages": [
+    {
+      "url": "https://alldaymovers.ca/",
+      "finalUrl": "https://alldaymovers.ca/",
+      "slug": "index",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 130028,
+      "rawHtmlPath": "raw-html/index.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/",
+        "lastmod": "2026-12-04",
+        "changefreq": "daily",
+        "priority": "1.0"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "finalUrl": "https://alldaymovers.ca/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "slug": "index__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 130028,
+      "rawHtmlPath": "raw-html/index__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/about-us/",
+      "finalUrl": "https://alldaymovers.ca/about-us/",
+      "slug": "about-us",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 73740,
+      "rawHtmlPath": "raw-html/about-us.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/about-us/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/antique-and-art-moving/",
+      "finalUrl": "https://alldaymovers.ca/antique-and-art-moving/",
+      "slug": "antique-and-art-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 92186,
+      "rawHtmlPath": "raw-html/antique-and-art-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/antique-and-art-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/appliances-moving/",
+      "finalUrl": "https://alldaymovers.ca/appliances-moving/",
+      "slug": "appliances-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103641,
+      "rawHtmlPath": "raw-html/appliances-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/appliances-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+      "finalUrl": "https://alldaymovers.ca/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+      "slug": "are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108923,
+      "rawHtmlPath": "raw-html/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+      "finalUrl": "https://alldaymovers.ca/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+      "slug": "are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109877,
+      "rawHtmlPath": "raw-html/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+      "finalUrl": "https://alldaymovers.ca/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+      "slug": "are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109051,
+      "rawHtmlPath": "raw-html/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/",
+      "finalUrl": "https://alldaymovers.ca/blog/",
+      "slug": "blog",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 87474,
+      "rawHtmlPath": "raw-html/blog.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/blog/",
+        "lastmod": "2026-09-26",
+        "changefreq": "daily",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?cat=Moving+Guides",
+      "finalUrl": "https://alldaymovers.ca/blog/?cat=Moving+Guides",
+      "slug": "blog__q_-cat-Moving-Guides",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 87528,
+      "rawHtmlPath": "raw-html/blog__q_-cat-Moving-Guides.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=1",
+      "finalUrl": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=1",
+      "slug": "blog__q_-cat-Moving-Guides-page-1",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 87528,
+      "rawHtmlPath": "raw-html/blog__q_-cat-Moving-Guides-page-1.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=2",
+      "finalUrl": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=2",
+      "slug": "blog__q_-cat-Moving-Guides-page-2",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 86252,
+      "rawHtmlPath": "raw-html/blog__q_-cat-Moving-Guides-page-2.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=3",
+      "finalUrl": "https://alldaymovers.ca/blog/?cat=Moving+Guides&page=3",
+      "slug": "blog__q_-cat-Moving-Guides-page-3",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 79278,
+      "rawHtmlPath": "raw-html/blog__q_-cat-Moving-Guides-page-3.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?page=1",
+      "finalUrl": "https://alldaymovers.ca/blog/?page=1",
+      "slug": "blog__q_-page-1",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 87474,
+      "rawHtmlPath": "raw-html/blog__q_-page-1.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?page=2",
+      "finalUrl": "https://alldaymovers.ca/blog/?page=2",
+      "slug": "blog__q_-page-2",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 86198,
+      "rawHtmlPath": "raw-html/blog__q_-page-2.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/blog/?page=3",
+      "finalUrl": "https://alldaymovers.ca/blog/?page=3",
+      "slug": "blog__q_-page-3",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 79224,
+      "rawHtmlPath": "raw-html/blog__q_-page-3.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/business-factory-move/",
+      "finalUrl": "https://alldaymovers.ca/business-factory-move/",
+      "slug": "business-factory-move",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105084,
+      "rawHtmlPath": "raw-html/business-factory-move.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/business-factory-move/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/commercial-moving/",
+      "finalUrl": "https://alldaymovers.ca/commercial-moving/",
+      "slug": "commercial-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 93142,
+      "rawHtmlPath": "raw-html/commercial-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/commercial-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/condo-and-apartment-moving/",
+      "finalUrl": "https://alldaymovers.ca/condo-and-apartment-moving/",
+      "slug": "condo-and-apartment-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103538,
+      "rawHtmlPath": "raw-html/condo-and-apartment-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/condo-and-apartment-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/contact-us/",
+      "finalUrl": "https://alldaymovers.ca/contact-us/",
+      "slug": "contact-us",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 87252,
+      "rawHtmlPath": "raw-html/contact-us.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/contact-us/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+      "finalUrl": "https://alldaymovers.ca/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+      "slug": "corporate-relocation-done-right-why-companies-choose-allday-movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 107410,
+      "rawHtmlPath": "raw-html/corporate-relocation-done-right-why-companies-choose-allday-movers.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/cross-country-moving/",
+      "finalUrl": "https://alldaymovers.ca/cross-country-moving/",
+      "slug": "cross-country-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 112011,
+      "rawHtmlPath": "raw-html/cross-country-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/cross-country-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+      "finalUrl": "https://alldaymovers.ca/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+      "slug": "do-experienced-movers-matter-more-than-fast-movers-read-to-find-out",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108852,
+      "rawHtmlPath": "raw-html/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+      "finalUrl": "https://alldaymovers.ca/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+      "slug": "effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 117032,
+      "rawHtmlPath": "raw-html/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "lastmod": "2026-11-28",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+      "finalUrl": "https://alldaymovers.ca/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+      "slug": "elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 117558,
+      "rawHtmlPath": "raw-html/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "lastmod": "2026-11-26",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/employee-relocation/",
+      "finalUrl": "https://alldaymovers.ca/employee-relocation/",
+      "slug": "employee-relocation",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 110389,
+      "rawHtmlPath": "raw-html/employee-relocation.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/employee-relocation/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/faqs/",
+      "finalUrl": "https://alldaymovers.ca/faqs/",
+      "slug": "faqs",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 75971,
+      "rawHtmlPath": "raw-html/faqs.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/faqs/",
+        "lastmod": "2026-12-04",
+        "changefreq": "weekly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/furniture-transportation/",
+      "finalUrl": "https://alldaymovers.ca/furniture-transportation/",
+      "slug": "furniture-transportation",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103490,
+      "rawHtmlPath": "raw-html/furniture-transportation.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/furniture-transportation/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+      "finalUrl": "https://alldaymovers.ca/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+      "slug": "how-do-you-move-a-piano-without-damage-heres-the-complete-guide",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 117948,
+      "rawHtmlPath": "raw-html/how-do-you-move-a-piano-without-damage-heres-the-complete-guide.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "lastmod": "2026-11-26",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+      "finalUrl": "https://alldaymovers.ca/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+      "slug": "how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108231,
+      "rawHtmlPath": "raw-html/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+      "finalUrl": "https://alldaymovers.ca/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+      "slug": "how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109130,
+      "rawHtmlPath": "raw-html/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+      "finalUrl": "https://alldaymovers.ca/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+      "slug": "how-to-choose-the-right-moving-company-for-my-residential-move-in-canada",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 111988,
+      "rawHtmlPath": "raw-html/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-to-decide-which-furniture-needs-moving/",
+      "finalUrl": "https://alldaymovers.ca/how-to-decide-which-furniture-needs-moving/",
+      "slug": "how-to-decide-which-furniture-needs-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108705,
+      "rawHtmlPath": "raw-html/how-to-decide-which-furniture-needs-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-to-decide-which-furniture-needs-moving/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/how-to-take-photos-for-disputes-and-insurance-claims/",
+      "finalUrl": "https://alldaymovers.ca/how-to-take-photos-for-disputes-and-insurance-claims/",
+      "slug": "how-to-take-photos-for-disputes-and-insurance-claims",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 116217,
+      "rawHtmlPath": "raw-html/how-to-take-photos-for-disputes-and-insurance-claims.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/how-to-take-photos-for-disputes-and-insurance-claims/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/installation-and-removal-of-furniture/",
+      "finalUrl": "https://alldaymovers.ca/installation-and-removal-of-furniture/",
+      "slug": "installation-and-removal-of-furniture",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 112805,
+      "rawHtmlPath": "raw-html/installation-and-removal-of-furniture.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/installation-and-removal-of-furniture/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/insurance-and-policy-claims/",
+      "finalUrl": "https://alldaymovers.ca/insurance-and-policy-claims/",
+      "slug": "insurance-and-policy-claims",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 85874,
+      "rawHtmlPath": "raw-html/insurance-and-policy-claims.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/insurance-and-policy-claims/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/interprovincial-moving/",
+      "finalUrl": "https://alldaymovers.ca/interprovincial-moving/",
+      "slug": "interprovincial-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 110077,
+      "rawHtmlPath": "raw-html/interprovincial-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/interprovincial-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/it-and-computer-equipment-moving/",
+      "finalUrl": "https://alldaymovers.ca/it-and-computer-equipment-moving/",
+      "slug": "it-and-computer-equipment-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105042,
+      "rawHtmlPath": "raw-html/it-and-computer-equipment-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/it-and-computer-equipment-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/junk-removal/",
+      "finalUrl": "https://alldaymovers.ca/junk-removal/",
+      "slug": "junk-removal",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 91281,
+      "rawHtmlPath": "raw-html/junk-removal.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/junk-removal/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/locations/",
+      "finalUrl": "https://alldaymovers.ca/locations/",
+      "slug": "locations",
+      "status": 403,
+      "contentType": "text/html",
+      "bytes": 787,
+      "rawHtmlPath": "raw-html/locations.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/locations/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/long-distance-movers-in-red-deer/",
+      "finalUrl": "https://alldaymovers.ca/long-distance-movers-in-red-deer/",
+      "slug": "long-distance-movers-in-red-deer",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108854,
+      "rawHtmlPath": "raw-html/long-distance-movers-in-red-deer.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/long-distance-movers-in-red-deer/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/long-distance-moving-and-packing/",
+      "finalUrl": "https://alldaymovers.ca/long-distance-moving-and-packing/",
+      "slug": "long-distance-moving-and-packing",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 112477,
+      "rawHtmlPath": "raw-html/long-distance-moving-and-packing.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/long-distance-moving-and-packing/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/long-distance-moving-and-packing/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "finalUrl": "https://alldaymovers.ca/long-distance-moving-and-packing/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "slug": "long-distance-moving-and-packing__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 112477,
+      "rawHtmlPath": "raw-html/long-distance-moving-and-packing__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/manpower-only/",
+      "finalUrl": "https://alldaymovers.ca/manpower-only/",
+      "slug": "manpower-only",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103183,
+      "rawHtmlPath": "raw-html/manpower-only.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/manpower-only/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-airdrie/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-airdrie/",
+      "slug": "movers-in-airdrie",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 98426,
+      "rawHtmlPath": "raw-html/movers-in-airdrie.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-airdrie/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-athabasca/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-athabasca/",
+      "slug": "movers-in-athabasca",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108034,
+      "rawHtmlPath": "raw-html/movers-in-athabasca.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-athabasca/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-banff/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-banff/",
+      "slug": "movers-in-banff",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 107072,
+      "rawHtmlPath": "raw-html/movers-in-banff.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-banff/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-barrhead/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-barrhead/",
+      "slug": "movers-in-barrhead",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 107187,
+      "rawHtmlPath": "raw-html/movers-in-barrhead.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-barrhead/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-beaumont/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-beaumont/",
+      "slug": "movers-in-beaumont",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106048,
+      "rawHtmlPath": "raw-html/movers-in-beaumont.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-beaumont/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-bonnyville/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-bonnyville/",
+      "slug": "movers-in-bonnyville",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105855,
+      "rawHtmlPath": "raw-html/movers-in-bonnyville.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-bonnyville/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-brooks/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-brooks/",
+      "slug": "movers-in-brooks",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 104774,
+      "rawHtmlPath": "raw-html/movers-in-brooks.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-brooks/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-camrose/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-camrose/",
+      "slug": "movers-in-camrose",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105310,
+      "rawHtmlPath": "raw-html/movers-in-camrose.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-camrose/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-canmore/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-canmore/",
+      "slug": "movers-in-canmore",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103981,
+      "rawHtmlPath": "raw-html/movers-in-canmore.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-canmore/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-cardston/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-cardston/",
+      "slug": "movers-in-cardston",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105237,
+      "rawHtmlPath": "raw-html/movers-in-cardston.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-cardston/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-chestermere-ab/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-chestermere-ab/",
+      "slug": "movers-in-chestermere-ab",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106223,
+      "rawHtmlPath": "raw-html/movers-in-chestermere-ab.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-chestermere-ab/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-cochrane/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-cochrane/",
+      "slug": "movers-in-cochrane",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 100234,
+      "rawHtmlPath": "raw-html/movers-in-cochrane.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-cochrane/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-edmonton/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-edmonton/",
+      "slug": "movers-in-edmonton",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 102458,
+      "rawHtmlPath": "raw-html/movers-in-edmonton.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-edmonton/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-high-river/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-high-river/",
+      "slug": "movers-in-high-river",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 100673,
+      "rawHtmlPath": "raw-html/movers-in-high-river.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-high-river/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-langdon/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-langdon/",
+      "slug": "movers-in-langdon",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106183,
+      "rawHtmlPath": "raw-html/movers-in-langdon.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-langdon/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-medicine-hat/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-medicine-hat/",
+      "slug": "movers-in-medicine-hat",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 100794,
+      "rawHtmlPath": "raw-html/movers-in-medicine-hat.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-medicine-hat/",
+        "lastmod": "2026-10-02",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-nanton-ab/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-nanton-ab/",
+      "slug": "movers-in-nanton-ab",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 102632,
+      "rawHtmlPath": "raw-html/movers-in-nanton-ab.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-nanton-ab/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-okotoks/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-okotoks/",
+      "slug": "movers-in-okotoks",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 98910,
+      "rawHtmlPath": "raw-html/movers-in-okotoks.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-okotoks/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-red-deer/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-red-deer/",
+      "slug": "movers-in-red-deer",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 101054,
+      "rawHtmlPath": "raw-html/movers-in-red-deer.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-red-deer/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-strathmore/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-strathmore/",
+      "slug": "movers-in-strathmore",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108267,
+      "rawHtmlPath": "raw-html/movers-in-strathmore.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-strathmore/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-sylvan-lake/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-sylvan-lake/",
+      "slug": "movers-in-sylvan-lake",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 100326,
+      "rawHtmlPath": "raw-html/movers-in-sylvan-lake.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-sylvan-lake/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-westlock/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-westlock/",
+      "slug": "movers-in-westlock",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 110506,
+      "rawHtmlPath": "raw-html/movers-in-westlock.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-westlock/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-wetaskiwin/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-wetaskiwin/",
+      "slug": "movers-in-wetaskiwin",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109178,
+      "rawHtmlPath": "raw-html/movers-in-wetaskiwin.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-wetaskiwin/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/movers-in-whitecourt/",
+      "finalUrl": "https://alldaymovers.ca/movers-in-whitecourt/",
+      "slug": "movers-in-whitecourt",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 115042,
+      "rawHtmlPath": "raw-html/movers-in-whitecourt.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/movers-in-whitecourt/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+      "finalUrl": "https://alldaymovers.ca/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+      "slug": "moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 114244,
+      "rawHtmlPath": "raw-html/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "lastmod": "2026-11-26",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+      "finalUrl": "https://alldaymovers.ca/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+      "slug": "need-to-relocate-your-office-whats-the-best-way-to-start-the-process",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 108046,
+      "rawHtmlPath": "raw-html/need-to-relocate-your-office-whats-the-best-way-to-start-the-process.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+        "lastmod": "2026-11-26",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/office-furniture-moving/",
+      "finalUrl": "https://alldaymovers.ca/office-furniture-moving/",
+      "slug": "office-furniture-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105675,
+      "rawHtmlPath": "raw-html/office-furniture-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/office-furniture-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/office-furniture-moving/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "finalUrl": "https://alldaymovers.ca/office-furniture-moving/?utm_source=google&utm_medium=bookmarking&utm_campaign=AllDay+Movers",
+      "slug": "office-furniture-moving__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105675,
+      "rawHtmlPath": "raw-html/office-furniture-moving__q_-utm_source-google-utm_medium-bookmarking-utm_campaign-AllDay-Movers.html",
+      "inSitemap": false,
+      "sitemap": null
+    },
+    {
+      "url": "https://alldaymovers.ca/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+      "finalUrl": "https://alldaymovers.ca/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+      "slug": "office-moving-companies-vs-diy-moves-what-businesses-need-to-know",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 107310,
+      "rawHtmlPath": "raw-html/office-moving-companies-vs-diy-moves-what-businesses-need-to-know.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/office-relocations/",
+      "finalUrl": "https://alldaymovers.ca/office-relocations/",
+      "slug": "office-relocations",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 104696,
+      "rawHtmlPath": "raw-html/office-relocations.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/office-relocations/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/packaging-materials/",
+      "finalUrl": "https://alldaymovers.ca/packaging-materials/",
+      "slug": "packaging-materials",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 94683,
+      "rawHtmlPath": "raw-html/packaging-materials.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/packaging-materials/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/piano-moving/",
+      "finalUrl": "https://alldaymovers.ca/piano-moving/",
+      "slug": "piano-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103560,
+      "rawHtmlPath": "raw-html/piano-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/piano-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/residential-moving/",
+      "finalUrl": "https://alldaymovers.ca/residential-moving/",
+      "slug": "residential-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 89822,
+      "rawHtmlPath": "raw-html/residential-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/residential-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/school-moving-and-public-areas-moving/",
+      "finalUrl": "https://alldaymovers.ca/school-moving-and-public-areas-moving/",
+      "slug": "school-moving-and-public-areas-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 94709,
+      "rawHtmlPath": "raw-html/school-moving-and-public-areas-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/school-moving-and-public-areas-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/seniors-moving/",
+      "finalUrl": "https://alldaymovers.ca/seniors-moving/",
+      "slug": "seniors-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 102984,
+      "rawHtmlPath": "raw-html/seniors-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/seniors-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/storage-services/",
+      "finalUrl": "https://alldaymovers.ca/storage-services/",
+      "slug": "storage-services",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103280,
+      "rawHtmlPath": "raw-html/storage-services.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/storage-services/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/student-moving/",
+      "finalUrl": "https://alldaymovers.ca/student-moving/",
+      "slug": "student-moving",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 103162,
+      "rawHtmlPath": "raw-html/student-moving.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/student-moving/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/thank-you/",
+      "finalUrl": "https://alldaymovers.ca/thank-you/",
+      "slug": "thank-you",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 86599,
+      "rawHtmlPath": "raw-html/thank-you.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/thank-you/",
+        "lastmod": "2026-09-26",
+        "changefreq": "monthly",
+        "priority": "0.5"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/top-10-moving-companies-in-calgary/",
+      "finalUrl": "https://alldaymovers.ca/top-10-moving-companies-in-calgary/",
+      "slug": "top-10-moving-companies-in-calgary",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106415,
+      "rawHtmlPath": "raw-html/top-10-moving-companies-in-calgary.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/top-10-moving-companies-in-calgary/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/transportation-of-items/",
+      "finalUrl": "https://alldaymovers.ca/transportation-of-items/",
+      "slug": "transportation-of-items",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109989,
+      "rawHtmlPath": "raw-html/transportation-of-items.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/transportation-of-items/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/videos/",
+      "finalUrl": "https://alldaymovers.ca/videos/",
+      "slug": "videos",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 94061,
+      "rawHtmlPath": "raw-html/videos.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/videos/",
+        "lastmod": "2026-09-26",
+        "changefreq": "monthly",
+        "priority": "0.7"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+      "finalUrl": "https://alldaymovers.ca/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+      "slug": "what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 109463,
+      "rawHtmlPath": "raw-html/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+      "finalUrl": "https://alldaymovers.ca/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+      "slug": "what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 106147,
+      "rawHtmlPath": "raw-html/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/white-gloves-service-for-b2b/",
+      "finalUrl": "https://alldaymovers.ca/white-gloves-service-for-b2b/",
+      "slug": "white-gloves-service-for-b2b",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 105393,
+      "rawHtmlPath": "raw-html/white-gloves-service-for-b2b.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/white-gloves-service-for-b2b/",
+        "lastmod": "2026-09-26",
+        "changefreq": "weekly",
+        "priority": "0.9"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+      "finalUrl": "https://alldaymovers.ca/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+      "slug": "who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 118755,
+      "rawHtmlPath": "raw-html/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+        "lastmod": "2026-11-26",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+      "finalUrl": "https://alldaymovers.ca/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+      "slug": "why-elevator-and-parking-logistics-matter-for-the-house-relocation-process",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 110415,
+      "rawHtmlPath": "raw-html/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    },
+    {
+      "url": "https://alldaymovers.ca/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/",
+      "finalUrl": "https://alldaymovers.ca/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/",
+      "slug": "why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime",
+      "status": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "bytes": 107429,
+      "rawHtmlPath": "raw-html/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime.html",
+      "inSitemap": true,
+      "sitemap": {
+        "loc": "https://alldaymovers.ca/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/",
+        "lastmod": "2026-10-06",
+        "changefreq": "monthly",
+        "priority": "0.8"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://alldaymovers.ca/assets/css/airdrie.css",
+      "localPath": "public/assets/css/airdrie.css",
+      "publicPath": "/assets/css/airdrie.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 21828,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/blog.css",
+      "localPath": "public/assets/css/blog.css",
+      "publicPath": "/assets/css/blog.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17500,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/cochrane.css",
+      "localPath": "public/assets/css/cochrane.css",
+      "publicPath": "/assets/css/cochrane.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 18171,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/edmonton.css",
+      "localPath": "public/assets/css/edmonton.css",
+      "publicPath": "/assets/css/edmonton.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 20701,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/highriver.css",
+      "localPath": "public/assets/css/highriver.css",
+      "publicPath": "/assets/css/highriver.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 19162,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/location-pages.css",
+      "localPath": "public/assets/css/location-pages.css",
+      "publicPath": "/assets/css/location-pages.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17491,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/long-distance-landing.css",
+      "localPath": "public/assets/css/long-distance-landing.css",
+      "publicPath": "/assets/css/long-distance-landing.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 19116,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/longdistancemoversinreddeer.css",
+      "localPath": "public/assets/css/longdistancemoversinreddeer.css",
+      "publicPath": "/assets/css/longdistancemoversinreddeer.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17975,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/medicinehat.css",
+      "localPath": "public/assets/css/medicinehat.css",
+      "publicPath": "/assets/css/medicinehat.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 22204,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/okotoks.css",
+      "localPath": "public/assets/css/okotoks.css",
+      "publicPath": "/assets/css/okotoks.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17673,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/reddeer.css",
+      "localPath": "public/assets/css/reddeer.css",
+      "publicPath": "/assets/css/reddeer.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 20273,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/style.css",
+      "localPath": "public/assets/css/style.css",
+      "publicPath": "/assets/css/style.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 89324,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/css/sylvanlake.css",
+      "localPath": "public/assets/css/sylvanlake.css",
+      "publicPath": "/assets/css/sylvanlake.css",
+      "status": 200,
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 14578,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/boxes-isolated.jpg",
+      "localPath": "public/assets/images/boxes-isolated.jpg",
+      "publicPath": "/assets/images/boxes-isolated.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 554675,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/consultation-moving-quote.png",
+      "localPath": "public/assets/images/consultation-moving-quote.png",
+      "publicPath": "/assets/images/consultation-moving-quote.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 463666,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/floor-protection-runners.png",
+      "localPath": "public/assets/images/floor-protection-runners.png",
+      "publicPath": "/assets/images/floor-protection-runners.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 253049,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/freight-shipping-logistics.png",
+      "localPath": "public/assets/images/freight-shipping-logistics.png",
+      "publicPath": "/assets/images/freight-shipping-logistics.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 688612,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/equipment-appliance-moving.png",
+      "localPath": "public/assets/images/gallery/equipment-appliance-moving.png",
+      "publicPath": "/assets/images/gallery/equipment-appliance-moving.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 296072,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/floor-carpet-protection.png",
+      "localPath": "public/assets/images/gallery/floor-carpet-protection.png",
+      "publicPath": "/assets/images/gallery/floor-carpet-protection.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 253049,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/moving-truck-fleet.png",
+      "localPath": "public/assets/images/gallery/moving-truck-fleet.png",
+      "publicPath": "/assets/images/gallery/moving-truck-fleet.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 215641,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/office-relocation-packers.png",
+      "localPath": "public/assets/images/gallery/office-relocation-packers.png",
+      "publicPath": "/assets/images/gallery/office-relocation-packers.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 234298,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/storage-packing-supplies.png",
+      "localPath": "public/assets/images/gallery/storage-packing-supplies.png",
+      "publicPath": "/assets/images/gallery/storage-packing-supplies.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 386963,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/gallery/truck-loading-boxes.png",
+      "localPath": "public/assets/images/gallery/truck-loading-boxes.png",
+      "publicPath": "/assets/images/gallery/truck-loading-boxes.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 366774,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/hero-movers.jpg",
+      "localPath": "public/assets/images/hero-movers.jpg",
+      "publicPath": "/assets/images/hero-movers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "localPath": "public/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "publicPath": "/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "localPath": "public/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "publicPath": "/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 45728,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "localPath": "public/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "publicPath": "/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 27334,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "publicPath": "/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 31698,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "localPath": "public/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "publicPath": "/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 99546,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "localPath": "public/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "publicPath": "/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 132114,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "localPath": "public/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "publicPath": "/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 76868,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "localPath": "public/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "publicPath": "/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 30374,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "localPath": "public/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "publicPath": "/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 98154,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "publicPath": "/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 24825,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "localPath": "public/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "publicPath": "/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "status": 200,
+      "mimeType": "image/webp",
+      "bytes": 68806,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "publicPath": "/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 32934,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "publicPath": "/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 35729,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logo.png",
+      "localPath": "public/assets/images/logo.png",
+      "publicPath": "/assets/images/logo.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 63072,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "localPath": "public/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "publicPath": "/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 10587,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_22_yelpicon-1.png",
+      "localPath": "public/assets/images/logos/imgi_22_yelpicon-1.png",
+      "publicPath": "/assets/images/logos/imgi_22_yelpicon-1.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 44115,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_23_bbb.png",
+      "localPath": "public/assets/images/logos/imgi_23_bbb.png",
+      "publicPath": "/assets/images/logos/imgi_23_bbb.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 33263,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "localPath": "public/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "publicPath": "/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 20446,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "localPath": "public/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "publicPath": "/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 44136,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/moving-cost-calculation.png",
+      "localPath": "public/assets/images/moving-cost-calculation.png",
+      "publicPath": "/assets/images/moving-cost-calculation.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1013435,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/truck-loading-boxes.png",
+      "localPath": "public/assets/images/truck-loading-boxes.png",
+      "publicPath": "/assets/images/truck-loading-boxes.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 366774,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/images/work.jpg",
+      "localPath": "public/assets/images/work.jpg",
+      "publicPath": "/assets/images/work.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/js/location-pages.js",
+      "localPath": "public/assets/js/location-pages.js",
+      "publicPath": "/assets/js/location-pages.js",
+      "status": 200,
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 7595,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/js/long-distance-landing.js",
+      "localPath": "public/assets/js/long-distance-landing.js",
+      "publicPath": "/assets/js/long-distance-landing.js",
+      "status": 200,
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 8433,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/js/main.js",
+      "localPath": "public/assets/js/main.js",
+      "publicPath": "/assets/js/main.js",
+      "status": 200,
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 19456,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 55388,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 77053,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 136688,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 48516,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 56251,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 142726,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 47300,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 67500,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 56278,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 47747,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 56278,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 83950,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 66521,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 49430,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 58370,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "status": 200,
+      "mimeType": "image/jpeg",
+      "bytes": 60122,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1563156,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1801841,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1581228,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1405211,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1817018,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "publicPath": "/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 1746370,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/favicon.ico",
+      "localPath": "public/favicon.ico",
+      "publicPath": "/favicon.ico",
+      "status": 200,
+      "mimeType": "image/x-icon",
+      "bytes": 63072,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/favicon.png",
+      "localPath": "public/favicon.png",
+      "publicPath": "/favicon.png",
+      "status": 200,
+      "mimeType": "image/png",
+      "bytes": 63072,
+      "ok": true,
+      "usedOn": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "url": "https://alldaymovers.ca/wp-content/uploads/2026/09/office-relocation-calgary-all-day-movers.jpeg",
+      "status": 404,
+      "mimeType": "text/html; charset=UTF-8",
+      "ok": false,
+      "usedOn": [
+        "https://alldaymovers.ca/assets/css/edmonton.css"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1426 @@
+{
+  "generatedAt": "2026-12-05T04:42:37.242Z",
+  "downloadedAssetsCount": 73,
+  "failedAssetsCount": 1,
+  "assets": [
+    {
+      "publicPath": "/assets/css/airdrie.css",
+      "localPath": "public/assets/css/airdrie.css",
+      "url": "https://alldaymovers.ca/assets/css/airdrie.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 21828,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/blog.css",
+      "localPath": "public/assets/css/blog.css",
+      "url": "https://alldaymovers.ca/assets/css/blog.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17500,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/cochrane.css",
+      "localPath": "public/assets/css/cochrane.css",
+      "url": "https://alldaymovers.ca/assets/css/cochrane.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 18171,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/edmonton.css",
+      "localPath": "public/assets/css/edmonton.css",
+      "url": "https://alldaymovers.ca/assets/css/edmonton.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 20701,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/highriver.css",
+      "localPath": "public/assets/css/highriver.css",
+      "url": "https://alldaymovers.ca/assets/css/highriver.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 19162,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/location-pages.css",
+      "localPath": "public/assets/css/location-pages.css",
+      "url": "https://alldaymovers.ca/assets/css/location-pages.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17491,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/long-distance-landing.css",
+      "localPath": "public/assets/css/long-distance-landing.css",
+      "url": "https://alldaymovers.ca/assets/css/long-distance-landing.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 19116,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/longdistancemoversinreddeer.css",
+      "localPath": "public/assets/css/longdistancemoversinreddeer.css",
+      "url": "https://alldaymovers.ca/assets/css/longdistancemoversinreddeer.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17975,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/medicinehat.css",
+      "localPath": "public/assets/css/medicinehat.css",
+      "url": "https://alldaymovers.ca/assets/css/medicinehat.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 22204,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/okotoks.css",
+      "localPath": "public/assets/css/okotoks.css",
+      "url": "https://alldaymovers.ca/assets/css/okotoks.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 17673,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/reddeer.css",
+      "localPath": "public/assets/css/reddeer.css",
+      "url": "https://alldaymovers.ca/assets/css/reddeer.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 20273,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/style.css",
+      "localPath": "public/assets/css/style.css",
+      "url": "https://alldaymovers.ca/assets/css/style.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 89324,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/css/sylvanlake.css",
+      "localPath": "public/assets/css/sylvanlake.css",
+      "url": "https://alldaymovers.ca/assets/css/sylvanlake.css",
+      "mimeType": "text/css; charset=UTF-8",
+      "bytes": 14578,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/boxes-isolated.jpg",
+      "localPath": "public/assets/images/boxes-isolated.jpg",
+      "url": "https://alldaymovers.ca/assets/images/boxes-isolated.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 554675,
+      "usedOnRoutes": [
+        "/movers-in-high-river/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/consultation-moving-quote.png",
+      "localPath": "public/assets/images/consultation-moving-quote.png",
+      "url": "https://alldaymovers.ca/assets/images/consultation-moving-quote.png",
+      "mimeType": "image/png",
+      "bytes": 463666,
+      "usedOnRoutes": [
+        "/movers-in-cardston/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/floor-protection-runners.png",
+      "localPath": "public/assets/images/floor-protection-runners.png",
+      "url": "https://alldaymovers.ca/assets/images/floor-protection-runners.png",
+      "mimeType": "image/png",
+      "bytes": 253049,
+      "usedOnRoutes": [
+        "/movers-in-canmore/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/freight-shipping-logistics.png",
+      "localPath": "public/assets/images/freight-shipping-logistics.png",
+      "url": "https://alldaymovers.ca/assets/images/freight-shipping-logistics.png",
+      "mimeType": "image/png",
+      "bytes": 688612,
+      "usedOnRoutes": [
+        "/movers-in-cardston/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/equipment-appliance-moving.png",
+      "localPath": "public/assets/images/gallery/equipment-appliance-moving.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/equipment-appliance-moving.png",
+      "mimeType": "image/png",
+      "bytes": 296072,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/floor-carpet-protection.png",
+      "localPath": "public/assets/images/gallery/floor-carpet-protection.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/floor-carpet-protection.png",
+      "mimeType": "image/png",
+      "bytes": 253049,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/moving-truck-fleet.png",
+      "localPath": "public/assets/images/gallery/moving-truck-fleet.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/moving-truck-fleet.png",
+      "mimeType": "image/png",
+      "bytes": 215641,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/office-relocation-packers.png",
+      "localPath": "public/assets/images/gallery/office-relocation-packers.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/office-relocation-packers.png",
+      "mimeType": "image/png",
+      "bytes": 234298,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/storage-packing-supplies.png",
+      "localPath": "public/assets/images/gallery/storage-packing-supplies.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/storage-packing-supplies.png",
+      "mimeType": "image/png",
+      "bytes": 386963,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/gallery/truck-loading-boxes.png",
+      "localPath": "public/assets/images/gallery/truck-loading-boxes.png",
+      "url": "https://alldaymovers.ca/assets/images/gallery/truck-loading-boxes.png",
+      "mimeType": "image/png",
+      "bytes": 366774,
+      "usedOnRoutes": [
+        "/appliances-moving/",
+        "/business-factory-move/",
+        "/condo-and-apartment-moving/",
+        "/cross-country-moving/",
+        "/employee-relocation/",
+        "/furniture-transportation/",
+        "/installation-and-removal-of-furniture/",
+        "/interprovincial-moving/",
+        "/it-and-computer-equipment-moving/",
+        "/long-distance-movers-in-red-deer/",
+        "/long-distance-moving-and-packing/",
+        "/manpower-only/",
+        "/movers-in-airdrie/",
+        "/movers-in-athabasca/",
+        "/movers-in-banff/",
+        "/movers-in-barrhead/",
+        "/movers-in-beaumont/",
+        "/movers-in-bonnyville/",
+        "/movers-in-brooks/",
+        "/movers-in-camrose/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-chestermere-ab/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-langdon/",
+        "/movers-in-medicine-hat/",
+        "/movers-in-nanton-ab/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-strathmore/",
+        "/movers-in-sylvan-lake/",
+        "/movers-in-westlock/",
+        "/movers-in-wetaskiwin/",
+        "/movers-in-whitecourt/",
+        "/office-relocations/",
+        "/piano-moving/",
+        "/seniors-moving/",
+        "/storage-services/",
+        "/student-moving/",
+        "/transportation-of-items/",
+        "/white-gloves-service-for-b2b/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/hero-movers.jpg",
+      "localPath": "public/assets/images/hero-movers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/hero-movers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "usedOnRoutes": [
+        "/movers-in-airdrie/",
+        "/movers-in-cochrane/",
+        "/movers-in-edmonton/",
+        "/movers-in-high-river/",
+        "/movers-in-okotoks/",
+        "/movers-in-red-deer/",
+        "/movers-in-sylvan-lake/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "localPath": "public/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_2_all-day-movers-work.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "usedOnRoutes": [
+        "/",
+        "/about-us/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "localPath": "public/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_3_house-moving-Alldaymovers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 45728,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "localPath": "public/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_39_Allday-Movers-Works-2-768x576.webp",
+      "mimeType": "image/webp",
+      "bytes": 27334,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_4_Long-Distance-Moving-AlldayMovers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 31698,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "localPath": "public/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_40_Allday-Movers-Works-6.webp",
+      "mimeType": "image/webp",
+      "bytes": 99546,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "localPath": "public/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_42_Allday-Movers-Works-11.webp",
+      "mimeType": "image/webp",
+      "bytes": 132114,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "localPath": "public/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_43_Allday-Movers-Works-8.webp",
+      "mimeType": "image/webp",
+      "bytes": 76868,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "localPath": "public/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_44_Allday-Movers-Works-3.webp",
+      "mimeType": "image/webp",
+      "bytes": 30374,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "localPath": "public/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_45_Allday-Movers-Works-7.webp",
+      "mimeType": "image/webp",
+      "bytes": 98154,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_5_Office-Moving-AlldayMovers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 24825,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "localPath": "public/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_50_Allday-Movers-Works-5.webp",
+      "mimeType": "image/webp",
+      "bytes": 68806,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_7_Seniors-Moving_-AllDayMovers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 32934,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "localPath": "public/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "url": "https://alldaymovers.ca/assets/images/img/imgi_8_Junk-Removal-AllDayMovers.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 35729,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logo.png",
+      "localPath": "public/assets/images/logo.png",
+      "url": "https://alldaymovers.ca/assets/images/logo.png",
+      "mimeType": "image/png",
+      "bytes": 63072,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "localPath": "public/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_21_HomeStars-Logo.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 10587,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logos/imgi_22_yelpicon-1.png",
+      "localPath": "public/assets/images/logos/imgi_22_yelpicon-1.png",
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_22_yelpicon-1.png",
+      "mimeType": "image/png",
+      "bytes": 44115,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logos/imgi_23_bbb.png",
+      "localPath": "public/assets/images/logos/imgi_23_bbb.png",
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_23_bbb.png",
+      "mimeType": "image/png",
+      "bytes": 33263,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "localPath": "public/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_24_yellow-pages-logo.png",
+      "mimeType": "image/png",
+      "bytes": 20446,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "localPath": "public/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "url": "https://alldaymovers.ca/assets/images/logos/imgi_25_trustpilot-logo.png",
+      "mimeType": "image/png",
+      "bytes": 44136,
+      "usedOnRoutes": [
+        "/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/moving-cost-calculation.png",
+      "localPath": "public/assets/images/moving-cost-calculation.png",
+      "url": "https://alldaymovers.ca/assets/images/moving-cost-calculation.png",
+      "mimeType": "image/png",
+      "bytes": 1013435,
+      "usedOnRoutes": [
+        "/movers-in-cardston/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/truck-loading-boxes.png",
+      "localPath": "public/assets/images/truck-loading-boxes.png",
+      "url": "https://alldaymovers.ca/assets/images/truck-loading-boxes.png",
+      "mimeType": "image/png",
+      "bytes": 366774,
+      "usedOnRoutes": [
+        "/long-distance-movers-in-red-deer/",
+        "/movers-in-canmore/",
+        "/movers-in-cardston/",
+        "/movers-in-nanton-ab/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/images/work.jpg",
+      "localPath": "public/assets/images/work.jpg",
+      "url": "https://alldaymovers.ca/assets/images/work.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 48390,
+      "usedOnRoutes": [
+        "/movers-in-medicine-hat/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/js/location-pages.js",
+      "localPath": "public/assets/js/location-pages.js",
+      "url": "https://alldaymovers.ca/assets/js/location-pages.js",
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 7595,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/js/long-distance-landing.js",
+      "localPath": "public/assets/js/long-distance-landing.js",
+      "url": "https://alldaymovers.ca/assets/js/long-distance-landing.js",
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 8433,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/js/main.js",
+      "localPath": "public/assets/js/main.js",
+      "url": "https://alldaymovers.ca/assets/js/main.js",
+      "mimeType": "application/x-javascript; charset=UTF-8",
+      "bytes": 19456,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790419851_402.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 55388,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=3",
+        "/blog/?page=3",
+        "/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790419973_954.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 77053,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=3",
+        "/blog/?page=3",
+        "/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790420431_717.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 136688,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=3",
+        "/blog/?page=3",
+        "/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790420960_986.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 48516,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=3",
+        "/blog/?page=3",
+        "/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790424798_577.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 56251,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425087_897.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 142726,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425235_505.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 47300,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/how-to-decide-which-furniture-needs-moving/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425385_582.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 67500,
+      "usedOnRoutes": [
+        "/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425496_839.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 56278,
+      "usedOnRoutes": [
+        "/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425609_150.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 47747,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425695_575.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 56278,
+      "usedOnRoutes": [
+        "/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425780_790.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 83950,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/top-10-moving-companies-in-calgary/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425911_857.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 66521,
+      "usedOnRoutes": [
+        "/blog/?cat=Moving+Guides&page=2",
+        "/blog/?page=2",
+        "/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790425982_421.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 49430,
+      "usedOnRoutes": [
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/corporate-relocation-done-right-why-companies-choose-allday-movers/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790426046_228.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 58370,
+      "usedOnRoutes": [
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790426139_401.jpg",
+      "mimeType": "image/jpeg",
+      "bytes": 60122,
+      "usedOnRoutes": [
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1790578379_872.png",
+      "mimeType": "image/png",
+      "bytes": 1563156,
+      "usedOnRoutes": [
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/how-to-take-photos-for-disputes-and-insurance-claims/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1791436805_461.png",
+      "mimeType": "image/png",
+      "bytes": 1801841,
+      "usedOnRoutes": [
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1791957405_606.png",
+      "mimeType": "image/png",
+      "bytes": 1581228,
+      "usedOnRoutes": [
+        "/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+        "/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+        "/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+        "/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+        "/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+        "/how-to-decide-which-furniture-needs-moving/",
+        "/how-to-take-photos-for-disputes-and-insurance-claims/",
+        "/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+        "/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+        "/top-10-moving-companies-in-calgary/",
+        "/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+        "/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+        "/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+        "/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+        "/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1794475545_680.png",
+      "mimeType": "image/png",
+      "bytes": 1405211,
+      "usedOnRoutes": [
+        "/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+        "/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+        "/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+        "/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+        "/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+        "/how-to-decide-which-furniture-needs-moving/",
+        "/how-to-take-photos-for-disputes-and-insurance-claims/",
+        "/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+        "/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+        "/top-10-moving-companies-in-calgary/",
+        "/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+        "/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+        "/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+        "/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+        "/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1795503477_976.png",
+      "mimeType": "image/png",
+      "bytes": 1817018,
+      "usedOnRoutes": [
+        "/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+        "/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+        "/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+        "/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+        "/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+        "/how-to-decide-which-furniture-needs-moving/",
+        "/how-to-take-photos-for-disputes-and-insurance-claims/",
+        "/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+        "/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+        "/top-10-moving-companies-in-calgary/",
+        "/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+        "/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+        "/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+        "/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+        "/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "localPath": "public/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "url": "https://alldaymovers.ca/assets/uploads/blog/blog_feat_1795863991_603.png",
+      "mimeType": "image/png",
+      "bytes": 1746370,
+      "usedOnRoutes": [
+        "/are-you-hiring-a-removal-company-but-dont-know-how-to-select-the-best-company-here-is-a-guide/",
+        "/are-you-planning-on-moving-but-wondering-how-you-are-going-to-handle-it-consider-hiring-professional-movers/",
+        "/are-you-worried-about-moving-during-summer-read-out-to-find-more-about-it/",
+        "/blog/",
+        "/blog/?cat=Moving+Guides",
+        "/blog/?cat=Moving+Guides&page=1",
+        "/blog/?page=1",
+        "/corporate-relocation-done-right-why-companies-choose-allday-movers/",
+        "/do-experienced-movers-matter-more-than-fast-movers-read-to-find-out/",
+        "/effortless-moving-services-make-your-long-distance-move-stress-free-with-professional-movers/",
+        "/elevator-move-planning-for-calgary-high-rises-booking-windows-loading-bays-and-damage-protection/",
+        "/how-do-you-move-a-piano-without-damage-heres-the-complete-guide/",
+        "/how-long-distance-moving-companies-keep-your-belongings-safe-on-the-road/",
+        "/how-to-choose-a-trusted-moving-company-to-ensure-the-safety-of-your-belongings/",
+        "/how-to-choose-the-right-moving-company-for-my-residential-move-in-canada/",
+        "/how-to-decide-which-furniture-needs-moving/",
+        "/how-to-take-photos-for-disputes-and-insurance-claims/",
+        "/moving-day-parking-in-calgary-how-truck-access-can-save-your-time-and-money/",
+        "/need-to-relocate-your-office-whats-the-best-way-to-start-the-process/",
+        "/office-moving-companies-vs-diy-moves-what-businesses-need-to-know/",
+        "/top-10-moving-companies-in-calgary/",
+        "/what-are-common-moving-challenges-that-should-be-avoided-for-a-stress-free-move/",
+        "/what-is-the-best-way-to-handle-junk-removal-during-calgarys-rainy-season/",
+        "/who-disconnects-the-washer-fridge-and-gas-appliances-before-a-move/",
+        "/why-elevator-and-parking-logistics-matter-for-the-house-relocation-process/",
+        "/why-hiring-a-commercial-moving-company-saves-time-and-reduces-downtime/"
+      ],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/favicon.ico",
+      "localPath": "public/favicon.ico",
+      "url": "https://alldaymovers.ca/favicon.ico",
+      "mimeType": "image/x-icon",
+      "bytes": 63072,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    },
+    {
+      "publicPath": "/favicon.png",
+      "localPath": "public/favicon.png",
+      "url": "https://alldaymovers.ca/favicon.png",
+      "mimeType": "image/png",
+      "bytes": 63072,
+      "usedOnRoutes": [],
+      "referencedInCrawlFrom": [
+        "https://alldaymovers.ca/"
+      ]
+    }
+  ],
+  "failedAssets": [
+    {
+      "url": "https://alldaymovers.ca/wp-content/uploads/2026/09/office-relocation-calgary-all-day-movers.jpeg",
+      "status": 404,
+      "mimeType": "text/html; charset=UTF-8",
+      "ok": false,
+      "usedOn": [
+        "https://alldaymovers.ca/assets/css/edmonton.css"
+      ]
+    }
+  ],
+  "externalEmbeds": [
+    {
+      "src": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d320545.65502907697!2d-113.954956!3d51.122058!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5371639f61ab0943%3A0x61bb20a71bc8d627!2sAll%20Day%20Movers%20Inc%20-%20Best%20Packers%20%26%20Movers%20in%20Calgary%2C%20Local%20Movers%2C%20Commercial%20Movers%2C%20House%20Movers!5e0!3m2!1sen!2sus!4v1790401591320!5m2!1sen!2sus",
+      "title": "All Day Movers Calgary Google Map",
+      "type": "google-maps",
+      "usedOnRoutes": [
+        "/contact-us/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/h8cqnWzyZr8",
+      "title": "Professional Residential Moving & Teamwork",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/",
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/nwPB-JMyas4",
+      "title": "Safe Heavy Appliance & Furniture Loading",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/",
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/KD7nI0IWjJQ",
+      "title": "Calgary Moving Equipment & Fleet In Action",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/",
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/93r0T7VxdI8",
+      "title": "Expert Packing & Multi-Layer Protection Standards",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/5ZjGF_YcU8o",
+      "title": "Full Service House Relocation Walkthrough",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/XabhbPF4DnQ",
+      "title": "Specialty Furniture Transport & Disassembly",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/96SvY03jAzg",
+      "title": "Commercial & Office Moving Efficiency",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/0WjSHGJhUcY",
+      "title": "Piano & Heavy Delicate Cargo Rigging",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    },
+    {
+      "src": "https://www.youtube.com/embed/yi-idmMgNgU",
+      "title": "AllDay Movers Fleet & Customer Commitment",
+      "type": "youtube",
+      "usedOnRoutes": [
+        "/videos/"
+      ]
+    }
+  ]
+}

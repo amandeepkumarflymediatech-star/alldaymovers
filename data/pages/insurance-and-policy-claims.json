@@ -1,0 +1,320 @@
+{
+  "slug": "insurance-and-policy-claims",
+  "route": "/insurance-and-policy-claims/",
+  "url": "https://alldaymovers.ca/insurance-and-policy-claims/",
+  "finalUrl": "https://alldaymovers.ca/insurance-and-policy-claims/",
+  "pageType": "service",
+  "httpStatus": 200,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/insurance-and-policy-claims/",
+    "lastmod": "2026-09-26",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Insurance & Policy Claims | All Day Movers",
+    "description": "Learn about All Day Movers insurance coverage and policy claims process. Get all the reliable information from here.",
+    "canonical": "https://alldaymovers.ca/insurance-and-policy-claims/",
+    "robots": null,
+    "keywords": null,
+    "openGraph": {
+      "og:title": "Insurance & Policy Claims | AllDay Movers",
+      "og:description": "Learn about All Day Movers insurance coverage and policy claims process. Get all the reliable information from here.",
+      "og:type": "website",
+      "og:url": "https://alldaymovers.ca/insurance-and-policy-claims/",
+      "og:image": "/assets/images/logo.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Insurance & Policy Claims | AllDay Movers",
+      "twitter:description": "Learn about All Day Movers insurance coverage and policy claims process. Get all the reliable information from here.",
+      "twitter:image": "/assets/images/logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+      }
+    ],
+    "jsonLdTypes": [
+      "Service"
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "Insurance and Policy Claims",
+        "name": "Insurance & Policy Claims | All Day Movers",
+        "description": "Learn about All Day Movers insurance coverage and policy claims process. Get all the reliable information from here.",
+        "url": "https://alldaymovers.ca/insurance-and-policy-claims/",
+        "provider": {
+          "@type": "MovingCompany",
+          "name": "All Day Movers Calgary",
+          "telephone": "+1-587-839-9052",
+          "url": "https://alldaymovers.ca/",
+          "image": "https://alldaymovers.ca/assets/images/logo.png"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ]
+      }
+    ]
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "/assets/css/style.css"
+    ],
+    "scripts": [
+      "/assets/js/main.js"
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "Insurance and Policy Claims",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "We are fully licensed and Insured",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "What are the things that are covered in insurance?",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "How do I File a Claim?",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "1 Details of Damage",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "2 Provide the necessary details",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "3 Review and Resolution",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Safeguarding the Items",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Need Assistance With A Policy or Claim?",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Related Services",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Get a Free Estimate",
+      "id": null
+    },
+    {
+      "tag": "h4",
+      "level": 4,
+      "text": "Speak With A Relocation Expert",
+      "id": null
+    }
+  ],
+  "wordCount": 475,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "page-hero-banner",
+      "heading": "Insurance and Policy Claims",
+      "text": "Home › Insurance and Policy Claims Insurance and Policy Claims",
+      "markdown": "[Home](/) › Insurance and Policy Claims\n\n# Insurance and Policy Claims",
+      "html": "<section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Insurance and Policy Claims</span>\n                </nav>\n                <h1 class=\"page-hero-title\">Insurance and Policy Claims</h1>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "service-content-section",
+      "heading": "We are fully licensed and Insured",
+      "text": "At All Day Movers, one of our top priority is customer satisfaction and thus we make sure that all your belongings are safe during the moving process. In general, the process of moving can be quite stressful and hence safeguarding all your items is part of our duty. We are fully licensed and Insured We as a moving company is completely insured and licensed. With our insurance coverage, all your possessions would be safeguarded against the damage that might take place during loading, packing, unloading and transportation. What are the things that are covered in insurance? The damage to the office items or household during the move Theft or Loss during the transit Coverage of liability for your property as well as our team How do I File a Claim? We are an experienced and trustworthy moving company but in the rare case if the item is lost or damaged, then we make sure that the claim process is hassle free and simple. Here are the things that you need to follow: – 1 Details of Damage Once you notice that items are missing or there are damages, then it is recommended that you connect with our team. 2 Provide the necessary details You need to share in detail regarding the damage, share the photos as well as other important documents. 3 Review and Resolution Once we get information regarding the damage, then claim would be assessed rather quickly and we would work alongside you in order to replace, repair or compensate the item that is missing in lines with the terms of the policy. Safeguarding the Items We try to do our best such that any kind of issues can be easily prevented. Besides this, we also tell all our customers that they insure all the items that are of high value. Likewise, inform us in advance regarding any specialty or fragile items such that it can be handled with proper care. Need Assistance With A Policy or Claim? Speak directly with our claims and compliance department. Contact Our Team Related Services Calgary & Nationwide Moving Residential Moving Overview → Storage Services → Manpower Only → Appliances Moving → Piano Moving → Seniors Moving → Student Moving → Packaging Materials → Insurance & Policy Claims → Fast Response Guaranteed Get a Free Estimate Receive an accurate, transparent moving quote with zero hidden fees. Your Full Name * Phone Number * Service Required Residential Moving Overview Storage Services Manpower Only Appliances Moving Piano Moving Seniors Moving Student Moving Packaging Materials Insurance & Policy Claims Moving From Moving To Preferred Date Request Free Quote Request received! A moving specialist will call you shortly. 100% Privacy Protected • Zero Obligation Need Immediate Help? Speak With A Relocation Expert Direct Line (7 AM - 9 PM) (587) 839-9052",
+      "markdown": "At [All Day Movers](/), one of our top priority is customer satisfaction and thus we make sure that all your belongings are safe during the moving process. In general, the process of moving can be quite stressful and hence safeguarding all your items is part of our duty.\n\n## We are fully licensed and Insured\n\nWe as a moving company is completely insured and licensed. With our insurance coverage, all your possessions would be safeguarded against the damage that might take place during loading, packing, unloading and transportation.\n\n### What are the things that are covered in insurance?\n\n- The damage to the office items or household during the move\n- Theft or Loss during the transit\n- Coverage of liability for your property as well as our team\n\n## How do I File a Claim?\n\nWe are an experienced and trustworthy moving company but in the rare case if the item is lost or damaged, then we make sure that the claim process is hassle free and simple. Here are the things that you need to follow: –\n\n#### 1 Details of Damage\n\nOnce you notice that items are missing or there are damages, then it is recommended that you connect with our team.\n\n#### 2 Provide the necessary details\n\nYou need to share in detail regarding the damage, share the photos as well as other important documents.\n\n#### 3 Review and Resolution\n\nOnce we get information regarding the damage, then claim would be assessed rather quickly and we would work alongside you in order to replace, repair or compensate the item that is missing in lines with the terms of the policy.\n\n## Safeguarding the Items\n\nWe try to do our best such that any kind of issues can be easily prevented. Besides this, we also tell all our customers that they insure all the items that are of high value. Likewise, inform us in advance regarding any specialty or fragile items such that it can be handled with proper care.\n\n#### Need Assistance With A Policy or Claim?\n\nSpeak directly with our claims and compliance department.\n\n  [Contact Our Team](/contact-us/)\n\n### Related Services\n\n Calgary & Nationwide Moving\n\n- [Residential Moving Overview →](/residential-moving/)\n- [Storage Services →](/storage-services/)\n- [Manpower Only →](/manpower-only/)\n- [Appliances Moving →](/appliances-moving/)\n- [Piano Moving →](/piano-moving/)\n- [Seniors Moving →](/seniors-moving/)\n- [Student Moving →](/student-moving/)\n- [Packaging Materials →](/packaging-materials/)\n- [Insurance & Policy Claims →](/insurance-and-policy-claims/)\n\n      Fast Response Guaranteed\n\n### Get a Free Estimate\n\nReceive an accurate, transparent moving quote with zero hidden fees.\n\n   Your Full Name *       Phone Number *       Service Required    Residential Moving Overview   Storage Services   Manpower Only   Appliances Moving   Piano Moving   Seniors Moving   Student Moving   Packaging Materials   Insurance & Policy Claims       Moving From    Moving To     Preferred Date   **Request Free Quote**   Request received! A moving specialist will call you shortly.    100% Privacy Protected • Zero Obligation       Need Immediate Help?\n\n#### Speak With A Relocation Expert\n\n [Direct Line (7 AM - 9 PM) **(587) 839-9052**](tel:5878399052)",
+      "html": "<section class=\"service-content-section\">\n        <div class=\"site-container\">\n            <div class=\"service-page-layout\">\n\n                <article class=\"service-article-wrapper\">\n                    \n                    <p class=\"about-lead-para\">\n                        At <a href=\"/\">All Day Movers</a>, one of our top priority is customer satisfaction and thus we make sure that all your belongings are safe during the moving process. In general, the process of moving can be quite stressful and hence safeguarding all your items is part of our duty.\n                    </p>\n\n                    <h2>We are fully licensed and Insured</h2>\n                    <p>\n                        We as a moving company is completely insured and licensed. With our insurance coverage, all your possessions would be safeguarded against the damage that might take place during loading, packing, unloading and transportation.\n                    </p>\n\n                    <h3>What are the things that are covered in insurance?</h3>\n                    <ul class=\"service-check-list\">\n                        <li>The damage to the office items or household during the move</li>\n                        <li>Theft or Loss during the transit</li>\n                        <li>Coverage of liability for your property as well as our team</li>\n                    </ul>\n\n                    <h2>How do I File a Claim?</h2>\n                    <p>\n                        We are an experienced and trustworthy moving company but in the rare case if the item is lost or damaged, then we make sure that the claim process is hassle free and simple. Here are the things that you need to follow: –\n                    </p>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">1</span> Details of Damage</h4>\n                        <p>Once you notice that items are missing or there are damages, then it is recommended that you connect with our team.</p>\n                    </div>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">2</span> Provide the necessary details</h4>\n                        <p>You need to share in detail regarding the damage, share the photos as well as other important documents.</p>\n                    </div>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">3</span> Review and Resolution</h4>\n                        <p>Once we get information regarding the damage, then claim would be assessed rather quickly and we would work alongside you in order to replace, repair or compensate the item that is missing in lines with the terms of the policy.</p>\n                    </div>\n\n                    <h2>Safeguarding the Items</h2>\n                    <p>\n                        We try to do our best such that any kind of issues can be easily prevented. Besides this, we also tell all our customers that they insure all the items that are of high value. Likewise, inform us in advance regarding any specialty or fragile items such that it can be handled with proper care.\n                    </p>\n\n                    <div class=\"service-cta-box\">\n                        <div>\n                            <h4>Need Assistance With A Policy or Claim?</h4>\n                            <p>Speak directly with our claims and compliance department.</p>\n                        </div>\n                        <a href=\"/contact-us/\" class=\"btn-primary\">\n                            <span>Contact Our Team</span>\n                            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n                        </a>\n                    </div>\n\n                </article>\n\n                <!-- Sticky Sidebar Column -->\n                <aside class=\"service-sidebar-col\">\n                    \n<div class=\"service-sticky-sidebar\">\n\n    <!-- ======================================================================\n         1. RELATED SERVICES NAVIGATION WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-services-widget\">\n        <div class=\"sidebar-widget-header\">\n            <div class=\"sidebar-header-icon\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                    <rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"></rect>\n                </svg>\n            </div>\n            <div>\n                <h3 class=\"sidebar-widget-title\">Related Services</h3>\n                <span class=\"sidebar-widget-subtitle\">Calgary &amp; Nationwide Moving</span>\n            </div>\n        </div>\n\n        <ul class=\"sidebar-services-list\">\n                            <li>\n                    <a href=\"/residential-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Residential Moving Overview</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/storage-services/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Storage Services</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/manpower-only/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Manpower Only</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/appliances-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Appliances Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/piano-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Piano Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/seniors-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Seniors Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/student-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Student Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/packaging-materials/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Packaging Materials</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/insurance-and-policy-claims/\" class=\"sidebar-service-link is-active\">\n                        <span class=\"service-link-title\">Insurance &amp; Policy Claims</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                    </ul>\n    </div>\n\n    <!-- ======================================================================\n         2. FAST QUOTE / ESTIMATE FORM WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-quote-widget\">\n        <div class=\"sidebar-quote-badge\">\n            <span class=\"pulse-dot\"></span>\n            <span>Fast Response Guaranteed</span>\n        </div>\n\n        <h3 class=\"sidebar-quote-title\">Get a Free Estimate</h3>\n        <p class=\"sidebar-quote-desc\">Receive an accurate, transparent moving quote with zero hidden fees.</p>\n\n        <form class=\"sidebar-quote-form\" id=\"sidebarQuoteForm\" onsubmit=\"handleSidebarQuoteSubmit(event)\">\n            <div class=\"form-group-custom\">\n                <label for=\"sbName\">Your Full Name *</label>\n                <div class=\"input-with-icon\">\n                    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle></svg>\n                    <input type=\"text\" id=\"sbName\" name=\"fullName\" placeholder=\"e.g. John Smith\" required=\"\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbPhone\">Phone Number *</label>\n                <div class=\"input-with-icon\">\n                    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                    <input type=\"tel\" id=\"sbPhone\" name=\"phone\" placeholder=\"587-839-9052\" required=\"\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbService\">Service Required</label>\n                <div class=\"input-with-icon select-wrapper\">\n                    <select id=\"sbService\" name=\"service\">\n                                                    <option value=\"Residential Moving Overview\">\n                                Residential Moving Overview                            </option>\n                                                    <option value=\"Storage Services\">\n                                Storage Services                            </option>\n                                                    <option value=\"Manpower Only\">\n                                Manpower Only                            </option>\n                                                    <option value=\"Appliances Moving\">\n                                Appliances Moving                            </option>\n                                                    <option value=\"Piano Moving\">\n                                Piano Moving                            </option>\n                                                    <option value=\"Seniors Moving\">\n                                Seniors Moving                            </option>\n                                                    <option value=\"Student Moving\">\n                                Student Moving                            </option>\n                                                    <option value=\"Packaging Materials\">\n                                Packaging Materials                            </option>\n                                                    <option value=\"Insurance &amp; Policy Claims\" selected=\"\">\n                                Insurance &amp; Policy Claims                            </option>\n                                            </select>\n                </div>\n            </div>\n\n            <div class=\"form-row-custom\">\n                <div class=\"form-group-custom\">\n                    <label for=\"sbFrom\">Moving From</label>\n                    <input type=\"text\" id=\"sbFrom\" name=\"movingFrom\" placeholder=\"City or Postal\">\n                </div>\n                <div class=\"form-group-custom\">\n                    <label for=\"sbTo\">Moving To</label>\n                    <input type=\"text\" id=\"sbTo\" name=\"movingTo\" placeholder=\"City or Postal\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbDate\">Preferred Date</label>\n                <input type=\"date\" id=\"sbDate\" name=\"moveDate\">\n            </div>\n\n            <button type=\"submit\" class=\"sidebar-submit-btn\">\n                <span>Request Free Quote</span>\n                <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n            </button>\n\n            <div class=\"sidebar-form-success\" id=\"sidebarFormSuccess\" style=\"display: none;\">\n                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"2\"><path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"></path><polyline points=\"22 4 12 14.01 9 11.01\"></polyline></svg>\n                <span>Request received! A moving specialist will call you shortly.</span>\n            </div>\n\n            <div class=\"sidebar-security-badge\">\n                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" ry=\"2\"></rect><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"></path></svg>\n                <span>100% Privacy Protected • Zero Obligation</span>\n            </div>\n        </form>\n    </div>\n\n    <!-- ======================================================================\n         3. DIRECT ASSISTANCE / CONTACT CALLOUT WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-help-widget\">\n        <div class=\"help-widget-inner\">\n            <span class=\"help-mini-title\">Need Immediate Help?</span>\n            <h4 class=\"help-main-title\">Speak With A Relocation Expert</h4>\n             \n            <a href=\"tel:5878399052\" class=\"sidebar-call-btn\">\n                <div class=\"call-btn-icon\">\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                </div>\n                <div class=\"call-btn-text\">\n                    <span class=\"call-sub\">Direct Line (7 AM - 9 PM)</span>\n                    <strong class=\"call-number\">(587) 839-9052</strong>\n                </div>\n            </a>\n\n          \n        </div>\n    </div>\n\n</div>\n                </aside>\n\n            </div>\n        </div>\n    </section>"
+    }
+  ],
+  "mainHtml": "<!-- Hero Banner & Breadcrumbs -->\n    <section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Insurance and Policy Claims</span>\n                </nav>\n                <h1 class=\"page-hero-title\">Insurance and Policy Claims</h1>\n            </div>\n        </div>\n    </section>\n\n    <!-- Main Content Body -->\n    <section class=\"service-content-section\">\n        <div class=\"site-container\">\n            <div class=\"service-page-layout\">\n\n                <article class=\"service-article-wrapper\">\n                    \n                    <p class=\"about-lead-para\">\n                        At <a href=\"/\">All Day Movers</a>, one of our top priority is customer satisfaction and thus we make sure that all your belongings are safe during the moving process. In general, the process of moving can be quite stressful and hence safeguarding all your items is part of our duty.\n                    </p>\n\n                    <h2>We are fully licensed and Insured</h2>\n                    <p>\n                        We as a moving company is completely insured and licensed. With our insurance coverage, all your possessions would be safeguarded against the damage that might take place during loading, packing, unloading and transportation.\n                    </p>\n\n                    <h3>What are the things that are covered in insurance?</h3>\n                    <ul class=\"service-check-list\">\n                        <li>The damage to the office items or household during the move</li>\n                        <li>Theft or Loss during the transit</li>\n                        <li>Coverage of liability for your property as well as our team</li>\n                    </ul>\n\n                    <h2>How do I File a Claim?</h2>\n                    <p>\n                        We are an experienced and trustworthy moving company but in the rare case if the item is lost or damaged, then we make sure that the claim process is hassle free and simple. Here are the things that you need to follow: –\n                    </p>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">1</span> Details of Damage</h4>\n                        <p>Once you notice that items are missing or there are damages, then it is recommended that you connect with our team.</p>\n                    </div>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">2</span> Provide the necessary details</h4>\n                        <p>You need to share in detail regarding the damage, share the photos as well as other important documents.</p>\n                    </div>\n\n                    <div class=\"service-step-card\">\n                        <h4><span class=\"service-step-badge\">3</span> Review and Resolution</h4>\n                        <p>Once we get information regarding the damage, then claim would be assessed rather quickly and we would work alongside you in order to replace, repair or compensate the item that is missing in lines with the terms of the policy.</p>\n                    </div>\n\n                    <h2>Safeguarding the Items</h2>\n                    <p>\n                        We try to do our best such that any kind of issues can be easily prevented. Besides this, we also tell all our customers that they insure all the items that are of high value. Likewise, inform us in advance regarding any specialty or fragile items such that it can be handled with proper care.\n                    </p>\n\n                    <div class=\"service-cta-box\">\n                        <div>\n                            <h4>Need Assistance With A Policy or Claim?</h4>\n                            <p>Speak directly with our claims and compliance department.</p>\n                        </div>\n                        <a href=\"/contact-us/\" class=\"btn-primary\">\n                            <span>Contact Our Team</span>\n                            <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n                        </a>\n                    </div>\n\n                </article>\n\n                <!-- Sticky Sidebar Column -->\n                <aside class=\"service-sidebar-col\">\n                    \n<div class=\"service-sticky-sidebar\">\n\n    <!-- ======================================================================\n         1. RELATED SERVICES NAVIGATION WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-services-widget\">\n        <div class=\"sidebar-widget-header\">\n            <div class=\"sidebar-header-icon\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n                    <rect x=\"3\" y=\"3\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"14\" y=\"3\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"14\" y=\"14\" width=\"7\" height=\"7\"></rect>\n                    <rect x=\"3\" y=\"14\" width=\"7\" height=\"7\"></rect>\n                </svg>\n            </div>\n            <div>\n                <h3 class=\"sidebar-widget-title\">Related Services</h3>\n                <span class=\"sidebar-widget-subtitle\">Calgary &amp; Nationwide Moving</span>\n            </div>\n        </div>\n\n        <ul class=\"sidebar-services-list\">\n                            <li>\n                    <a href=\"/residential-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Residential Moving Overview</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/storage-services/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Storage Services</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/manpower-only/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Manpower Only</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/appliances-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Appliances Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/piano-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Piano Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/seniors-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Seniors Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/student-moving/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Student Moving</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/packaging-materials/\" class=\"sidebar-service-link \">\n                        <span class=\"service-link-title\">Packaging Materials</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                            <li>\n                    <a href=\"/insurance-and-policy-claims/\" class=\"sidebar-service-link is-active\">\n                        <span class=\"service-link-title\">Insurance &amp; Policy Claims</span>\n                        <span class=\"service-link-arrow\" aria-hidden=\"true\">→</span>\n                    </a>\n                </li>\n                    </ul>\n    </div>\n\n    <!-- ======================================================================\n         2. FAST QUOTE / ESTIMATE FORM WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-quote-widget\">\n        <div class=\"sidebar-quote-badge\">\n            <span class=\"pulse-dot\"></span>\n            <span>Fast Response Guaranteed</span>\n        </div>\n\n        <h3 class=\"sidebar-quote-title\">Get a Free Estimate</h3>\n        <p class=\"sidebar-quote-desc\">Receive an accurate, transparent moving quote with zero hidden fees.</p>\n\n        <form class=\"sidebar-quote-form\" id=\"sidebarQuoteForm\" onsubmit=\"handleSidebarQuoteSubmit(event)\">\n            <div class=\"form-group-custom\">\n                <label for=\"sbName\">Your Full Name *</label>\n                <div class=\"input-with-icon\">\n                    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2\"></path><circle cx=\"12\" cy=\"7\" r=\"4\"></circle></svg>\n                    <input type=\"text\" id=\"sbName\" name=\"fullName\" placeholder=\"e.g. John Smith\" required=\"\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbPhone\">Phone Number *</label>\n                <div class=\"input-with-icon\">\n                    <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                    <input type=\"tel\" id=\"sbPhone\" name=\"phone\" placeholder=\"587-839-9052\" required=\"\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbService\">Service Required</label>\n                <div class=\"input-with-icon select-wrapper\">\n                    <select id=\"sbService\" name=\"service\">\n                                                    <option value=\"Residential Moving Overview\">\n                                Residential Moving Overview                            </option>\n                                                    <option value=\"Storage Services\">\n                                Storage Services                            </option>\n                                                    <option value=\"Manpower Only\">\n                                Manpower Only                            </option>\n                                                    <option value=\"Appliances Moving\">\n                                Appliances Moving                            </option>\n                                                    <option value=\"Piano Moving\">\n                                Piano Moving                            </option>\n                                                    <option value=\"Seniors Moving\">\n                                Seniors Moving                            </option>\n                                                    <option value=\"Student Moving\">\n                                Student Moving                            </option>\n                                                    <option value=\"Packaging Materials\">\n                                Packaging Materials                            </option>\n                                                    <option value=\"Insurance &amp; Policy Claims\" selected=\"\">\n                                Insurance &amp; Policy Claims                            </option>\n                                            </select>\n                </div>\n            </div>\n\n            <div class=\"form-row-custom\">\n                <div class=\"form-group-custom\">\n                    <label for=\"sbFrom\">Moving From</label>\n                    <input type=\"text\" id=\"sbFrom\" name=\"movingFrom\" placeholder=\"City or Postal\">\n                </div>\n                <div class=\"form-group-custom\">\n                    <label for=\"sbTo\">Moving To</label>\n                    <input type=\"text\" id=\"sbTo\" name=\"movingTo\" placeholder=\"City or Postal\">\n                </div>\n            </div>\n\n            <div class=\"form-group-custom\">\n                <label for=\"sbDate\">Preferred Date</label>\n                <input type=\"date\" id=\"sbDate\" name=\"moveDate\">\n            </div>\n\n            <button type=\"submit\" class=\"sidebar-submit-btn\">\n                <span>Request Free Quote</span>\n                <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n            </button>\n\n            <div class=\"sidebar-form-success\" id=\"sidebarFormSuccess\" style=\"display: none;\">\n                <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#22c55e\" stroke-width=\"2\"><path d=\"M22 11.08V12a10 10 0 1 1-5.93-9.14\"></path><polyline points=\"22 4 12 14.01 9 11.01\"></polyline></svg>\n                <span>Request received! A moving specialist will call you shortly.</span>\n            </div>\n\n            <div class=\"sidebar-security-badge\">\n                <svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"3\" y=\"11\" width=\"18\" height=\"11\" rx=\"2\" ry=\"2\"></rect><path d=\"M7 11V7a5 5 0 0 1 10 0v4\"></path></svg>\n                <span>100% Privacy Protected • Zero Obligation</span>\n            </div>\n        </form>\n    </div>\n\n    <!-- ======================================================================\n         3. DIRECT ASSISTANCE / CONTACT CALLOUT WIDGET\n         ====================================================================== -->\n    <div class=\"sidebar-widget sidebar-help-widget\">\n        <div class=\"help-widget-inner\">\n            <span class=\"help-mini-title\">Need Immediate Help?</span>\n            <h4 class=\"help-main-title\">Speak With A Relocation Expert</h4>\n             \n            <a href=\"tel:5878399052\" class=\"sidebar-call-btn\">\n                <div class=\"call-btn-icon\">\n                    <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z\"></path></svg>\n                </div>\n                <div class=\"call-btn-text\">\n                    <span class=\"call-sub\">Direct Line (7 AM - 9 PM)</span>\n                    <strong class=\"call-number\">(587) 839-9052</strong>\n                </div>\n            </a>\n\n          \n        </div>\n    </div>\n\n</div>\n                </aside>\n\n            </div>\n        </div>\n    </section>",
+  "markdown": "[Home](/) › Insurance and Policy Claims\n\n# Insurance and Policy Claims\n\nAt [All Day Movers](/), one of our top priority is customer satisfaction and thus we make sure that all your belongings are safe during the moving process. In general, the process of moving can be quite stressful and hence safeguarding all your items is part of our duty.\n\n## We are fully licensed and Insured\n\nWe as a moving company is completely insured and licensed. With our insurance coverage, all your possessions would be safeguarded against the damage that might take place during loading, packing, unloading and transportation.\n\n### What are the things that are covered in insurance?\n\n- The damage to the office items or household during the move\n- Theft or Loss during the transit\n- Coverage of liability for your property as well as our team\n\n## How do I File a Claim?\n\nWe are an experienced and trustworthy moving company but in the rare case if the item is lost or damaged, then we make sure that the claim process is hassle free and simple. Here are the things that you need to follow: –\n\n#### 1 Details of Damage\n\nOnce you notice that items are missing or there are damages, then it is recommended that you connect with our team.\n\n#### 2 Provide the necessary details\n\nYou need to share in detail regarding the damage, share the photos as well as other important documents.\n\n#### 3 Review and Resolution\n\nOnce we get information regarding the damage, then claim would be assessed rather quickly and we would work alongside you in order to replace, repair or compensate the item that is missing in lines with the terms of the policy.\n\n## Safeguarding the Items\n\nWe try to do our best such that any kind of issues can be easily prevented. Besides this, we also tell all our customers that they insure all the items that are of high value. Likewise, inform us in advance regarding any specialty or fragile items such that it can be handled with proper care.\n\n#### Need Assistance With A Policy or Claim?\n\nSpeak directly with our claims and compliance department.\n\n  [Contact Our Team](/contact-us/)\n\n### Related Services\n\n Calgary & Nationwide Moving\n\n- [Residential Moving Overview →](/residential-moving/)\n- [Storage Services →](/storage-services/)\n- [Manpower Only →](/manpower-only/)\n- [Appliances Moving →](/appliances-moving/)\n- [Piano Moving →](/piano-moving/)\n- [Seniors Moving →](/seniors-moving/)\n- [Student Moving →](/student-moving/)\n- [Packaging Materials →](/packaging-materials/)\n- [Insurance & Policy Claims →](/insurance-and-policy-claims/)\n\n      Fast Response Guaranteed\n\n### Get a Free Estimate\n\nReceive an accurate, transparent moving quote with zero hidden fees.\n\n   Your Full Name *       Phone Number *       Service Required    Residential Moving Overview   Storage Services   Manpower Only   Appliances Moving   Piano Moving   Seniors Moving   Student Moving   Packaging Materials   Insurance & Policy Claims       Moving From    Moving To     Preferred Date   **Request Free Quote**   Request received! A moving specialist will call you shortly.    100% Privacy Protected • Zero Obligation       Need Immediate Help?\n\n#### Speak With A Relocation Expert\n\n [Direct Line (7 AM - 9 PM) **(587) 839-9052**](tel:5878399052)",
+  "media": {
+    "images": [],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [
+    {
+      "id": "sidebarQuoteForm",
+      "className": "sidebar-quote-form",
+      "action": null,
+      "method": "GET",
+      "fields": [
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "fullName",
+          "id": "sbName",
+          "label": "Your Full Name *",
+          "placeholder": "e.g. John Smith",
+          "required": true
+        },
+        {
+          "tag": "input",
+          "type": "tel",
+          "name": "phone",
+          "id": "sbPhone",
+          "label": "Phone Number *",
+          "placeholder": "587-839-9052",
+          "required": true
+        },
+        {
+          "tag": "select",
+          "type": "select",
+          "name": "service",
+          "id": "sbService",
+          "label": "Service Required",
+          "placeholder": null,
+          "required": false,
+          "options": [
+            {
+              "value": "Residential Moving Overview",
+              "text": "Residential Moving Overview"
+            },
+            {
+              "value": "Storage Services",
+              "text": "Storage Services"
+            },
+            {
+              "value": "Manpower Only",
+              "text": "Manpower Only"
+            },
+            {
+              "value": "Appliances Moving",
+              "text": "Appliances Moving"
+            },
+            {
+              "value": "Piano Moving",
+              "text": "Piano Moving"
+            },
+            {
+              "value": "Seniors Moving",
+              "text": "Seniors Moving"
+            },
+            {
+              "value": "Student Moving",
+              "text": "Student Moving"
+            },
+            {
+              "value": "Packaging Materials",
+              "text": "Packaging Materials"
+            },
+            {
+              "value": "Insurance & Policy Claims",
+              "text": "Insurance & Policy Claims"
+            }
+          ]
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "movingFrom",
+          "id": "sbFrom",
+          "label": "Moving From",
+          "placeholder": "City or Postal",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "text",
+          "name": "movingTo",
+          "id": "sbTo",
+          "label": "Moving To",
+          "placeholder": "City or Postal",
+          "required": false
+        },
+        {
+          "tag": "input",
+          "type": "date",
+          "name": "moveDate",
+          "id": "sbDate",
+          "label": "Preferred Date",
+          "placeholder": null,
+          "required": false
+        },
+        {
+          "tag": "button",
+          "type": "submit",
+          "name": null,
+          "id": null,
+          "label": null,
+          "placeholder": null,
+          "required": false,
+          "text": "Request Free Quote"
+        }
+      ]
+    }
+  ],
+  "links": {
+    "internal": [
+      "https://alldaymovers.ca/",
+      "https://alldaymovers.ca/appliances-moving/",
+      "https://alldaymovers.ca/contact-us/",
+      "https://alldaymovers.ca/insurance-and-policy-claims/",
+      "https://alldaymovers.ca/manpower-only/",
+      "https://alldaymovers.ca/packaging-materials/",
+      "https://alldaymovers.ca/piano-moving/",
+      "https://alldaymovers.ca/residential-moving/",
+      "https://alldaymovers.ca/seniors-moving/",
+      "https://alldaymovers.ca/storage-services/",
+      "https://alldaymovers.ca/student-moving/"
+    ],
+    "external": []
+  }
+}

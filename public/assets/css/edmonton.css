@@ -1,0 +1,711 @@
+
+        :root {
+            --primary-gold: #D4A017;
+            --dark-bg: #171717;
+            --body-text: #555555;
+            --white: #FFFFFF;
+            --off-white: #F8F7F3;
+            --soft-gold: #FBF4DE;
+            --border-color: #E8E5DD;
+            
+            --font-heading: "Cormorant Garamond", serif;
+            --font-body: "Manrope", sans-serif;
+            --font-nav: "DM Sans", sans-serif;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--body-text);
+            background-color: var(--white);
+            line-height: 1.6;
+            font-size: 16px;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        /* Container Helper */
+        .site-container {
+            width: 100%;
+            max-width: 1340px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ==========================================================================
+           2. HERO SECTION
+           ========================================================================== */
+        .page-hero-banner {
+            background: linear-gradient(135deg, #111111 0%, #1e1e1e 60%, #292929 100%);
+            padding: 70px 0 65px;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 3px solid #D4A017;
+        }
+
+        .page-hero-banner::before {
+            content: '';
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: radial-gradient(circle at 85% 20%, rgba(212, 160, 23, 0.15), transparent 45%);
+            pointer-events: none;
+        }
+
+        .page-hero-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-breadcrumb {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 16px;
+            font-family: 'DM Sans', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .page-breadcrumb a {
+            color: #cccccc;
+            text-decoration: none;
+            transition: color 0.2s ease;
+        }
+
+        .page-breadcrumb a:hover {
+            color: #D4A017;
+        }
+
+        .page-breadcrumb .sep {
+            color: #D4A017;
+            font-size: 14px;
+        }
+
+        .page-breadcrumb .current {
+            color: #D4A017;
+        }
+
+        .page-hero-title {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+            font-size: 46px;
+            font-weight: 900;
+            color: #ffffff;
+            line-height: 1.15;
+            margin-bottom: 14px;
+        }
+
+        .page-hero-subtitle {
+            font-family: 'Manrope', sans-serif;
+            font-size: 17px;
+            color: #d1d5db;
+            max-width: 650px;
+            line-height: 1.6;
+            margin: 0;
+        }
+
+        /* ==========================================================================
+           3. INTRO / TRUST SECTION
+           ========================================================================== */
+        .intro-section {
+            padding: 90px 0;
+            background-color: var(--white);
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .intro-image-wrapper {
+            position: relative;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border: 1px solid var(--border-color);
+        }
+
+        .intro-image {
+            width: 100%;
+            height: 480px;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .intro-image-wrapper:hover .intro-image {
+            transform: scale(1.03);
+        }
+
+        .intro-badge {
+            position: absolute;
+            bottom: 24px;
+            left: 24px;
+            background: var(--dark-bg);
+            color: var(--white);
+            padding: 16px 24px;
+            border-radius: 8px;
+            border-left: 4px solid var(--primary-gold);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .intro-badge-icon {
+            color: var(--primary-gold);
+            width: 24px;
+            height: 24px;
+        }
+
+        .section-tag {
+            font-family: var(--font-nav);
+            color: var(--primary-gold);
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .section-heading {
+            font-family: var(--font-heading);
+            font-size: 38px;
+            color: var(--dark-bg);
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .section-desc {
+            color: var(--body-text);
+            margin-bottom: 16px;
+            font-size: 16px;
+        }
+
+        .btn-gold {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background-color: var(--primary-gold);
+            color: var(--dark-bg);
+            font-family: var(--font-nav);
+            font-weight: 700;
+            font-size: 15px;
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 14px rgba(212, 160, 23, 0.25);
+        }
+
+        .btn-gold:hover {
+            background-color: #b88a10;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 160, 23, 0.35);
+        }
+
+        /* ==========================================================================
+           4. PROMISE & SERVICES SECTION
+           ========================================================================== */
+        .promise-section {
+            background-color: var(--off-white);
+            padding: 90px 0;
+            border-top: 1px solid var(--border-color);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .promise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .promise-card {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 10px;
+            border: 1px solid var(--border-color);
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .promise-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            border-color: var(--primary-gold);
+        }
+
+        .card-number {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            font-family: var(--font-heading);
+            font-size: 32px;
+            font-weight: 900;
+            color: rgba(212, 160, 23, 0.3);
+        }
+
+        .card-icon-box {
+            width: 60px;
+            height: 60px;
+            background-color: var(--soft-gold);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+            color: var(--primary-gold);
+        }
+
+        .card-icon-box svg {
+            width: 30px;
+            height: 30px;
+            fill: none;
+            stroke: var(--primary-gold);
+            stroke-width: 2;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .card-title {
+            font-family: var(--font-heading);
+            font-size: 26px;
+            color: var(--dark-bg);
+            margin-bottom: 14px;
+        }
+
+        /* ==========================================================================
+           5. WHY CHOOSE / FEATURES SECTION
+           ========================================================================== */
+        .features-section {
+            padding: 90px 0;
+            background-color: var(--dark-bg);
+            color: var(--white);
+        }
+
+        .features-section .section-heading {
+            color: var(--white);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .feature-item {
+            background-color: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.08);
+            padding: 36px 28px;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            background-color: rgba(255,255,255,0.06);
+            border-color: var(--primary-gold);
+        }
+
+        .feature-icon-wrapper {
+            margin-bottom: 20px;
+            color: var(--primary-gold);
+        }
+
+        .feature-icon-wrapper svg {
+            width: 36px;
+            height: 36px;
+            stroke: var(--primary-gold);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .feature-item h3 {
+            font-family: var(--font-heading);
+            font-size: 24px;
+            margin-bottom: 12px;
+            color: var(--white);
+        }
+
+        .feature-item p {
+            color: #aaaaaa;
+            font-size: 15px;
+        }
+
+        /* ==========================================================================
+           6. CONTENT NARRATIVE SECTION
+           ========================================================================== */
+        .narrative-section {
+            padding: 90px 0;
+            background-color: var(--white);
+        }
+
+        .narrative-wrapper {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* ==========================================================================
+           7. ANTIQUE & ART BANNER
+           ========================================================================== */
+        .antique-banner {
+            padding: 80px 0;
+            background: linear-gradient(rgba(23, 23, 23, 0.88), rgba(23, 23, 23, 0.88)), url('/assets/images/gallery/office-relocation-packers.png') center/cover no-repeat;
+            color: var(--white);
+            text-align: center;
+        }
+
+        .antique-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .antique-content h2 {
+            font-family: var(--font-heading);
+            font-size: 42px;
+            color: var(--white);
+            margin-bottom: 16px;
+        }
+
+        .antique-content p {
+            color: #dddddd;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .email-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--primary-gold);
+            font-family: var(--font-nav);
+            font-weight: 700;
+            font-size: 18px;
+            text-decoration: none;
+            margin-top: 15px;
+            transition: color 0.2s;
+        }
+
+        .email-link:hover {
+            color: var(--white);
+        }
+
+        /* ==========================================================================
+           8. RECENT WORK CAROUSEL SECTION
+           ========================================================================== */
+        .work-section {
+            padding: 90px 0;
+            background-color: var(--off-white);
+            overflow: hidden;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .carousel-container {
+            position: relative;
+            margin-top: 40px;
+            max-width: 1280px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .carousel-track-container {
+            overflow: hidden;
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .carousel-track {
+            display: flex;
+            transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+            gap: 20px;
+        }
+
+        .carousel-slide {
+            flex: 0 0 calc((100% - 20px) / 2);
+            width: calc((100% - 20px) / 2);
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            cursor: pointer;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            border: 1px solid var(--border-color);
+            background-color: var(--dark-bg);
+            aspect-ratio: 16 / 10;
+        }
+
+        .carousel-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+
+        .carousel-slide:hover .carousel-img {
+            transform: scale(1.05);
+        }
+
+        .carousel-controls {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            margin-top: 30px;
+        }
+
+        .carousel-btn {
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background-color: var(--white);
+            border: 2px solid var(--border-color);
+            color: var(--dark-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .carousel-btn:hover {
+            background-color: var(--primary-gold);
+            border-color: var(--primary-gold);
+            color: var(--dark-bg);
+        }
+
+        .carousel-dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: var(--border-color);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-dot.active {
+            background-color: var(--primary-gold);
+            width: 24px;
+            border-radius: 10px;
+        }
+
+        /* Lightbox Modal styling */
+        .lightbox-modal {
+            position: fixed;
+            inset: 0;
+            background-color: rgba(17, 17, 17, 0.95);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            padding: 20px;
+        }
+
+        .lightbox-modal.active {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .lightbox-content {
+            position: relative;
+            max-width: 1100px;
+            max-height: 90vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .lightbox-img {
+            max-width: 100%;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .lightbox-caption {
+            margin-top: 16px;
+            color: var(--white);
+            font-family: var(--font-heading);
+            font-size: 24px;
+            text-align: center;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -50px;
+            right: 0;
+            background: none;
+            border: none;
+            color: var(--white);
+            font-size: 32px;
+            cursor: pointer;
+            transition: color 0.2s;
+        }
+
+        .lightbox-close:hover {
+            color: var(--primary-gold);
+        }
+
+        .lightbox-arrow {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            color: var(--white);
+            width: 48px;
+            height: 48px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+        .lightbox-arrow:hover {
+            background: var(--primary-gold);
+            color: var(--dark-bg);
+            border-color: var(--primary-gold);
+        }
+
+        .lightbox-prev { left: -70px; }
+        .lightbox-next { right: -70px; }
+
+        /* ==========================================================================
+           9. FAQ SECTION
+           ========================================================================== */
+        .faq-section {
+            padding: 90px 0;
+            background-color: var(--white);
+            border-top: 1px solid var(--border-color);
+        }
+
+        .faq-wrapper {
+            max-width: 860px;
+            margin: 40px auto 0;
+        }
+
+        .faq-item {
+            background-color: var(--off-white);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            margin-bottom: 16px;
+            overflow: hidden;
+            transition: border-color 0.2s;
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-gold);
+        }
+
+        .faq-question {
+            padding: 22px 28px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            font-family: var(--font-heading);
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--dark-bg);
+            user-select: none;
+        }
+
+        .faq-icon {
+            width: 20px;
+            height: 20px;
+            color: var(--primary-gold);
+            transition: transform 0.3s ease;
+            flex-shrink: 0;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s cubic-bezier(0, 1, 0, 1);
+            padding: 0 28px;
+            background-color: var(--off-white);
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding: 0 28px 24px 28px;
+            transition: max-height 0.3s ease-in-out;
+        }
+
+        .faq-answer p {
+            color: var(--body-text);
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* ==========================================================================
+           10. RESPONSIVE BREAKPOINTS
+           ========================================================================== */
+        @media (max-width: 1024px) {
+            .lightbox-prev { left: 10px; }
+            .lightbox-next { right: 10px; }
+        }
+
+        @media (max-width: 768px) {
+            .page-hero-banner {
+                padding: 50px 0 45px;
+            }
+            .page-hero-title {
+                font-size: 34px;
+            }
+            .page-hero-subtitle {
+                font-size: 15px;
+            }
+            .intro-grid, .promise-grid, .features-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+            .carousel-slide {
+                flex: 0 0 100%;
+                width: 100%;
+            }
+            .section-heading {
+                font-size: 30px;
+            }
+            .faq-question {
+                font-size: 19px;
+                padding: 18px 20px;
+            }
+        }

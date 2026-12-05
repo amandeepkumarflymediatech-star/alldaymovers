@@ -1,0 +1,406 @@
+{
+  "slug": "movers-in-high-river",
+  "route": "/movers-in-high-river/",
+  "url": "https://alldaymovers.ca/movers-in-high-river/",
+  "finalUrl": "https://alldaymovers.ca/movers-in-high-river/",
+  "pageType": "location",
+  "httpStatus": 200,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/movers-in-high-river/",
+    "lastmod": "2026-09-26",
+    "changefreq": "weekly",
+    "priority": "0.9"
+  },
+  "seo": {
+    "title": "Movers in High River, AB | Residential Moving Services",
+    "description": "Make your High River relocation easier with experienced movers for homes, apartments, offices and long-distance moves throughout Alberta and beyond.",
+    "canonical": "https://alldaymovers.ca/movers-in-high-river/",
+    "robots": null,
+    "keywords": null,
+    "openGraph": {
+      "og:title": "Best Movers in High River | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "og:description": "Looking for the best movers in High River? All Day Movers offers affordable house, commercial, and long-distance moving services with professional packing, safe transport, and reliable on-time delivery.",
+      "og:type": "website",
+      "og:url": "https://alldaymovers.ca/movers-in-high-river/",
+      "og:image": "/assets/images/logo.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Movers in High River | Affordable House, Commercial & Long Distance Moving Services | AllDay Movers",
+      "twitter:description": "Looking for the best movers in High River? All Day Movers offers affordable house, commercial, and long-distance moving services with professional packing, safe transport, and reliable on-time delivery.",
+      "twitter:image": "/assets/images/logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+      }
+    ],
+    "jsonLdTypes": [
+      "MovingCompany",
+      "FAQPage"
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "MovingCompany",
+        "name": "All Day Movers - Movers in High River",
+        "url": "https://alldaymovers.ca/movers-in-high-river/",
+        "telephone": "+1-587-839-9052",
+        "areaServed": {
+          "@type": "AdministrativeArea",
+          "name": "High River"
+        },
+        "provider": {
+          "@type": "MovingCompany",
+          "name": "All Day Movers Inc",
+          "url": "https://alldaymovers.ca/"
+        },
+        "description": "Make your High River relocation easier with experienced movers for homes, apartments, offices and long-distance moves throughout Alberta and beyond."
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How far in advance should I book movers in High River?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do you offer packing services and moving supplies?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are your movers licensed and insured for High River relocations?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can you handle moves from High River to Calgary or other Alberta towns?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "/assets/css/style.css",
+      "/assets/css/highriver.css"
+    ],
+    "scripts": [
+      "/assets/js/main.js"
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "Movers In High River",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Need Dependable Movers in High River?",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Moving Solutions in High River & Regional AB",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Home Moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Apartment & Condo",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Business Relocation",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Packing & Unpacking",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Furniture Moving",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Long-Distance Moving",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Professional Moving Experience in High River",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Recent Antique and Art Moving Work Completed",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Why Customers Choose All Day Movers",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Professional Movers",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Reliable Equipment",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Affordable Pricing",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Organized Coordination",
+      "id": null
+    },
+    {
+      "tag": "h3",
+      "level": 3,
+      "text": "Friendly Service",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "Frequently Asked Questions",
+      "id": null
+    }
+  ],
+  "wordCount": 1443,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "page-hero-banner",
+      "heading": "Movers In High River",
+      "text": "Home › Locations › Movers In High River Movers In High River Local and Long-Distance Moving Solutions in High River, Alberta",
+      "markdown": "[Home](/) › [Locations](/locations/) › Movers In High River\n\n# Movers In High River\n\nLocal and Long-Distance Moving Solutions in High River, Alberta",
+      "html": "<section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <a href=\"/locations/\">Locations</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Movers In High River</span>\n                </nav>\n\n                <h1 class=\"page-hero-title\">Movers In High River</h1>\n                <p class=\"page-hero-subtitle\">Local and Long-Distance Moving Solutions in High River, Alberta</p>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "intro-section",
+      "heading": "Need Dependable Movers in High River?",
+      "text": "Dependable Moving Team High River & Regional Alberta Trusted Relocation Support Need Dependable Movers in High River? All Day Movers provides trusted local and long-distance moving services designed to help families and businesses relocate efficiently across Alberta. Whether you are moving locally within High River or planning a long-distance relocation, our experienced movers are ready to assist. We focus on careful handling and organized transportation to help ensure a smooth moving experience. Request a Free Quote Contact Us",
+      "markdown": "![Moving truck services by All Day Movers in High River](/assets/images/hero-movers.jpg)    **Dependable Moving Team** High River & Regional Alberta     Trusted Relocation Support\n\n## Need Dependable Movers in High River?\n\nAll Day Movers provides trusted local and long-distance moving services designed to help families and businesses relocate efficiently across Alberta.\n\nWhether you are moving locally within High River or planning a long-distance relocation, our experienced movers are ready to assist. We focus on careful handling and organized transportation to help ensure a smooth moving experience.\n\n  [Request a Free Quote](/contact-us/) [Contact Us](/contact-us/)",
+      "html": "<section class=\"intro-section\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/hero-movers.jpg\" alt=\"Moving truck services by All Day Movers in High River\" class=\"intro-image\">\n                    <div class=\"intro-badge\">\n                        <svg class=\"intro-badge-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                        <div>\n                            <strong style=\"display:block; font-size: 14px; font-family: var(--font-nav);\">Dependable Moving Team</strong>\n                            <span style=\"font-size: 12px; color: #aaa;\">High River &amp; Regional Alberta</span>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Trusted Relocation Support</span>\n                    <h2 class=\"section-heading\">Need Dependable Movers in High River?</h2>\n                    <p class=\"section-desc\">All Day Movers provides trusted local and long-distance moving services designed to help families and businesses relocate efficiently across Alberta.</p>\n                    <p class=\"section-desc\">Whether you are moving locally within High River or planning a long-distance relocation, our experienced movers are ready to assist. We focus on careful handling and organized transportation to help ensure a smooth moving experience.</p>\n                    <div style=\"margin-top: 25px; display: flex; gap: 15px; flex-wrap: wrap;\">\n                        <a href=\"/contact-us/\" class=\"btn-gold\">Request a Free Quote</a>\n                        <a href=\"/contact-us/\" class=\"btn-gold\" style=\"background-color: var(--dark-bg); color: var(--white);\">Contact Us</a>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "services-section",
+      "heading": "Moving Solutions in High River & Regional AB",
+      "text": "Comprehensive Services Moving Solutions in High River & Regional AB 01 Home Moving Complete residential moving services customized for single-family homes and estates across High River. 02 Apartment & Condo Streamlined moves designed around elevator reservations, stair access, and tight hallways. 03 Business Relocation Efficient commercial transfers to keep downtime minimal and safeguard important office equipment. 04 Packing & Unpacking Full and partial packing options utilizing high-grade protective materials for safe transit. 05 Furniture Moving Expert disassembly, wrapping, padded transport, and reassembly at your new destination. 06 Long-Distance Moving Reliable regional and provincial transport designed to get your goods across Alberta safely.",
+      "markdown": "Comprehensive Services\n\n## Moving Solutions in High River & Regional AB\n\n    01\n\n### Home Moving\n\nComplete residential moving services customized for single-family homes and estates across High River.\n\n   02\n\n### Apartment & Condo\n\nStreamlined moves designed around elevator reservations, stair access, and tight hallways.\n\n   03\n\n### Business Relocation\n\nEfficient commercial transfers to keep downtime minimal and safeguard important office equipment.\n\n   04\n\n### Packing & Unpacking\n\nFull and partial packing options utilizing high-grade protective materials for safe transit.\n\n   05\n\n### Furniture Moving\n\nExpert disassembly, wrapping, padded transport, and reassembly at your new destination.\n\n   06\n\n### Long-Distance Moving\n\nReliable regional and provincial transport designed to get your goods across Alberta safely.",
+      "html": "<section class=\"services-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Comprehensive Services</span>\n                <h2 class=\"section-heading\">Moving Solutions in High River &amp; Regional AB</h2>\n            </div>\n\n            <div class=\"services-grid\">\n                <div class=\"service-card\">\n                    <span class=\"card-number\">01</span>\n                    <h3 class=\"service-title\">Home Moving</h3>\n                    <p class=\"section-desc\">Complete residential moving services customized for single-family homes and estates across High River.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">02</span>\n                    <h3 class=\"service-title\">Apartment &amp; Condo</h3>\n                    <p class=\"section-desc\">Streamlined moves designed around elevator reservations, stair access, and tight hallways.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">03</span>\n                    <h3 class=\"service-title\">Business Relocation</h3>\n                    <p class=\"section-desc\">Efficient commercial transfers to keep downtime minimal and safeguard important office equipment.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">04</span>\n                    <h3 class=\"service-title\">Packing &amp; Unpacking</h3>\n                    <p class=\"section-desc\">Full and partial packing options utilizing high-grade protective materials for safe transit.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">05</span>\n                    <h3 class=\"service-title\">Furniture Moving</h3>\n                    <p class=\"section-desc\">Expert disassembly, wrapping, padded transport, and reassembly at your new destination.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">06</span>\n                    <h3 class=\"service-title\">Long-Distance Moving</h3>\n                    <p class=\"section-desc\">Reliable regional and provincial transport designed to get your goods across Alberta safely.</p>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 3,
+      "tag": "section",
+      "id": null,
+      "className": "intro-section",
+      "heading": "Professional Moving Experience in High River",
+      "text": "Stress-Free Moves Professional Moving Experience in High River Moving can quickly become stressful without the right support. At All Day Movers, we focus on providing reliable relocation services that help customers move efficiently while protecting their belongings throughout the process. High River residents trust our team because we understand the importance of dependable scheduling, careful handling, and professional customer service. Whether you are moving into a new home, relocating your office, or downsizing to a smaller property, our experienced movers provide organized support designed around your moving needs. We help customers with packing, loading, transportation, unloading, and furniture setup to simplify the moving experience from beginning to end. Our movers use professional moving equipment and organized transportation methods to safely handle everything from delicate items to large furniture pieces.",
+      "markdown": "Stress-Free Moves\n\n## Professional Moving Experience in High River\n\nMoving can quickly become stressful without the right support. At All Day Movers, we focus on providing reliable relocation services that help customers move efficiently while protecting their belongings throughout the process.\n\nHigh River residents trust our team because we understand the importance of dependable scheduling, careful handling, and professional customer service. Whether you are moving into a new home, relocating your office, or downsizing to a smaller property, our experienced movers provide organized support designed around your moving needs.\n\nWe help customers with packing, loading, transportation, unloading, and furniture setup to simplify the moving experience from beginning to end. Our movers use professional moving equipment and organized transportation methods to safely handle everything from delicate items to large furniture pieces.\n\n   ![Commercial moving services in High River](/assets/images/boxes-isolated.jpg)",
+      "html": "<section class=\"intro-section\" style=\"background-color: var(--off-white); border-top: 1px solid var(--border-color);\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Stress-Free Moves</span>\n                    <h2 class=\"section-heading\">Professional Moving Experience in High River</h2>\n                    <p class=\"section-desc\">Moving can quickly become stressful without the right support. At All Day Movers, we focus on providing reliable relocation services that help customers move efficiently while protecting their belongings throughout the process.</p>\n                    <p class=\"section-desc\">High River residents trust our team because we understand the importance of dependable scheduling, careful handling, and professional customer service. Whether you are moving into a new home, relocating your office, or downsizing to a smaller property, our experienced movers provide organized support designed around your moving needs.</p>\n                    <p class=\"section-desc\">We help customers with packing, loading, transportation, unloading, and furniture setup to simplify the moving experience from beginning to end. Our movers use professional moving equipment and organized transportation methods to safely handle everything from delicate items to large furniture pieces.</p>\n                </div>\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/boxes-isolated.jpg\" alt=\"Commercial moving services in High River\" class=\"intro-image\">\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 4,
+      "tag": "section",
+      "id": null,
+      "className": "antique-banner",
+      "heading": "Recent Antique and Art Moving Work Completed",
+      "text": "Recent Antique and Art Moving Work Completed Completed by Trusted Moving Company in High River. We offer specialized care for high-value antiques, fine art, and delicate heirlooms. Request Custom Quote info@alldaymovers.ca",
+      "markdown": "## Recent Antique and Art Moving Work Completed\n\nCompleted by Trusted Moving Company in High River. We offer specialized care for high-value antiques, fine art, and delicate heirlooms.\n\n [Request Custom Quote](/contact-us/)  [info@alldaymovers.ca](/contact-us/)",
+      "html": "<section class=\"antique-banner\">\n        <div class=\"site-container\">\n            <div class=\"antique-content\">\n                <h2>Recent Antique and Art Moving Work Completed</h2>\n                <p>Completed by Trusted Moving Company in High River. We offer specialized care for high-value antiques, fine art, and delicate heirlooms.</p>\n                <a href=\"/contact-us/\" class=\"btn-gold\">Request Custom Quote</a>\n                <div>\n                    <a href=\"/contact-us/\" class=\"email-link\">info@alldaymovers.ca</a>\n                </div>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 5,
+      "tag": "section",
+      "id": null,
+      "className": "why-choose-section",
+      "heading": "Why Customers Choose All Day Movers",
+      "text": "Proven Results Why Customers Choose All Day Movers Contact All Day Movers for reliable moving services in High River. 01 Professional Movers 02 Reliable Equipment 03 Affordable Pricing 04 Organized Coordination 05 Friendly Service Get Your Quote Today",
+      "markdown": "Proven Results\n\n## Why Customers Choose All Day Movers\n\nContact All Day Movers for reliable moving services in High River.\n\n    01\n\n### Professional Movers\n\n   02\n\n### Reliable Equipment\n\n   03\n\n### Affordable Pricing\n\n   04\n\n### Organized Coordination\n\n   05\n\n### Friendly Service\n\n    [Get Your Quote Today](/contact-us/)",
+      "html": "<section class=\"why-choose-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Proven Results</span>\n                <h2 class=\"section-heading\">Why Customers Choose All Day Movers</h2>\n                <p style=\"color: #aaaaaa;\">Contact All Day Movers for reliable moving services in High River.</p>\n            </div>\n\n            <div class=\"why-choose-grid\">\n                <div class=\"why-card\">\n                    <span class=\"why-number\">01</span>\n                    <h3>Professional Movers</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">02</span>\n                    <h3>Reliable Equipment</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">03</span>\n                    <h3>Affordable Pricing</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">04</span>\n                    <h3>Organized Coordination</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">05</span>\n                    <h3>Friendly Service</h3>\n                </div>\n            </div>\n            \n            <div class=\"text-center\" style=\"margin-top: 50px;\">\n                <a href=\"/contact-us/\" class=\"btn-gold\">Get Your Quote Today</a>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 6,
+      "tag": "section",
+      "id": null,
+      "className": "faq-section",
+      "heading": "Frequently Asked Questions",
+      "text": "Common Inquiries Frequently Asked Questions Got questions about your upcoming High River move? Here are common answers. How far in advance should I book movers in High River? + We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends. Do you offer packing services and moving supplies? + Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques. Are your movers licensed and insured for High River relocations? + Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit. Can you handle moves from High River to Calgary or other Alberta towns? + Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling.",
+      "markdown": "Common Inquiries\n\n## Frequently Asked Questions\n\nGot questions about your upcoming High River move? Here are common answers.\n\n    **How far in advance should I book movers in High River? +**  We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends.    **Do you offer packing services and moving supplies? +**  Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques.    **Are your movers licensed and insured for High River relocations? +**  Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit.    **Can you handle moves from High River to Calgary or other Alberta towns? +**  Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling.",
+      "html": "<section class=\"faq-section\" style=\"padding: 70px 0; background: #ffffff;\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto 40px;\">\n                <span class=\"section-tag\">Common Inquiries</span>\n                <h2 class=\"section-heading\">Frequently Asked Questions</h2>\n                <p class=\"section-desc\">Got questions about your upcoming High River move? Here are common answers.</p>\n            </div>\n\n            <div class=\"faqs-accordion-wrapper\" style=\"max-width: 800px; margin: 0 auto;\">\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>How far in advance should I book movers in High River?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Do you offer packing services and moving supplies?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Are your movers licensed and insured for High River relocations?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Can you handle moves from High River to Calgary or other Alberta towns?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling.\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>"
+    }
+  ],
+  "mainHtml": "<!-- 1. Hero Section -->\n    <section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <a href=\"/locations/\">Locations</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">Movers In High River</span>\n                </nav>\n\n                <h1 class=\"page-hero-title\">Movers In High River</h1>\n                <p class=\"page-hero-subtitle\">Local and Long-Distance Moving Solutions in High River, Alberta</p>\n            </div>\n        </div>\n    </section>\n\n    <!-- 2. Intro Section -->\n    <section class=\"intro-section\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/hero-movers.jpg\" alt=\"Moving truck services by All Day Movers in High River\" class=\"intro-image\">\n                    <div class=\"intro-badge\">\n                        <svg class=\"intro-badge-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"></path></svg>\n                        <div>\n                            <strong style=\"display:block; font-size: 14px; font-family: var(--font-nav);\">Dependable Moving Team</strong>\n                            <span style=\"font-size: 12px; color: #aaa;\">High River &amp; Regional Alberta</span>\n                        </div>\n                    </div>\n                </div>\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Trusted Relocation Support</span>\n                    <h2 class=\"section-heading\">Need Dependable Movers in High River?</h2>\n                    <p class=\"section-desc\">All Day Movers provides trusted local and long-distance moving services designed to help families and businesses relocate efficiently across Alberta.</p>\n                    <p class=\"section-desc\">Whether you are moving locally within High River or planning a long-distance relocation, our experienced movers are ready to assist. We focus on careful handling and organized transportation to help ensure a smooth moving experience.</p>\n                    <div style=\"margin-top: 25px; display: flex; gap: 15px; flex-wrap: wrap;\">\n                        <a href=\"/contact-us/\" class=\"btn-gold\">Request a Free Quote</a>\n                        <a href=\"/contact-us/\" class=\"btn-gold\" style=\"background-color: var(--dark-bg); color: var(--white);\">Contact Us</a>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n \n    <!-- 4. Services Offered Grid -->\n    <section class=\"services-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Comprehensive Services</span>\n                <h2 class=\"section-heading\">Moving Solutions in High River &amp; Regional AB</h2>\n            </div>\n\n            <div class=\"services-grid\">\n                <div class=\"service-card\">\n                    <span class=\"card-number\">01</span>\n                    <h3 class=\"service-title\">Home Moving</h3>\n                    <p class=\"section-desc\">Complete residential moving services customized for single-family homes and estates across High River.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">02</span>\n                    <h3 class=\"service-title\">Apartment &amp; Condo</h3>\n                    <p class=\"section-desc\">Streamlined moves designed around elevator reservations, stair access, and tight hallways.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">03</span>\n                    <h3 class=\"service-title\">Business Relocation</h3>\n                    <p class=\"section-desc\">Efficient commercial transfers to keep downtime minimal and safeguard important office equipment.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">04</span>\n                    <h3 class=\"service-title\">Packing &amp; Unpacking</h3>\n                    <p class=\"section-desc\">Full and partial packing options utilizing high-grade protective materials for safe transit.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">05</span>\n                    <h3 class=\"service-title\">Furniture Moving</h3>\n                    <p class=\"section-desc\">Expert disassembly, wrapping, padded transport, and reassembly at your new destination.</p>\n                </div>\n\n                <div class=\"service-card\">\n                    <span class=\"card-number\">06</span>\n                    <h3 class=\"service-title\">Long-Distance Moving</h3>\n                    <p class=\"section-desc\">Reliable regional and provincial transport designed to get your goods across Alberta safely.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 5. Professional Experience & Narrative Section -->\n    <section class=\"intro-section\" style=\"background-color: var(--off-white); border-top: 1px solid var(--border-color);\">\n        <div class=\"site-container\">\n            <div class=\"intro-grid\">\n                <div class=\"intro-text\">\n                    <span class=\"section-tag\">Stress-Free Moves</span>\n                    <h2 class=\"section-heading\">Professional Moving Experience in High River</h2>\n                    <p class=\"section-desc\">Moving can quickly become stressful without the right support. At All Day Movers, we focus on providing reliable relocation services that help customers move efficiently while protecting their belongings throughout the process.</p>\n                    <p class=\"section-desc\">High River residents trust our team because we understand the importance of dependable scheduling, careful handling, and professional customer service. Whether you are moving into a new home, relocating your office, or downsizing to a smaller property, our experienced movers provide organized support designed around your moving needs.</p>\n                    <p class=\"section-desc\">We help customers with packing, loading, transportation, unloading, and furniture setup to simplify the moving experience from beginning to end. Our movers use professional moving equipment and organized transportation methods to safely handle everything from delicate items to large furniture pieces.</p>\n                </div>\n                <div class=\"intro-image-wrapper\">\n                    <img src=\"/assets/images/boxes-isolated.jpg\" alt=\"Commercial moving services in High River\" class=\"intro-image\">\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 6. Specialty Banner -->\n    <section class=\"antique-banner\">\n        <div class=\"site-container\">\n            <div class=\"antique-content\">\n                <h2>Recent Antique and Art Moving Work Completed</h2>\n                <p>Completed by Trusted Moving Company in High River. We offer specialized care for high-value antiques, fine art, and delicate heirlooms.</p>\n                <a href=\"/contact-us/\" class=\"btn-gold\">Request Custom Quote</a>\n                <div>\n                    <a href=\"/contact-us/\" class=\"email-link\">info@alldaymovers.ca</a>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <!-- 7. Image Slider Component -->\n    \n<div class=\"service-gallery-slider-widget\" id=\"serviceGallerySliderWidget\">\n    <div class=\"gallery-slider-top-bar\">\n        <div class=\"gallery-slider-controls\">\n            <button type=\"button\" class=\"gallery-nav-btn prev-btn\" id=\"galleryPrevBtn\" aria-label=\"Previous Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n            </button>\n            <button type=\"button\" class=\"gallery-nav-btn next-btn\" id=\"galleryNextBtn\" aria-label=\"Next Slide\">\n                <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n            </button>\n        </div>\n    </div>\n\n    <!-- 1 Row x 3 Columns Slider Track (Images ONLY) -->\n    <div class=\"gallery-track-viewport\">\n        <div class=\"gallery-track-inner\" id=\"galleryTrackInner\">\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"0\" onclick=\"openGalleryLightbox(0)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/moving-truck-fleet.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"1\" onclick=\"openGalleryLightbox(1)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/office-relocation-packers.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"2\" onclick=\"openGalleryLightbox(2)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/truck-loading-boxes.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"3\" onclick=\"openGalleryLightbox(3)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/storage-packing-supplies.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"4\" onclick=\"openGalleryLightbox(4)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/equipment-appliance-moving.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                            <div class=\"gallery-slide-card\" data-gallery-index=\"5\" onclick=\"openGalleryLightbox(5)\">\n                    <div class=\"gallery-card-thumb\">\n                        <img src=\"/assets/images/gallery/floor-carpet-protection.png\" alt=\"All Day Movers Work Photo\" loading=\"lazy\">\n                        <div class=\"gallery-card-overlay\">\n                            <span class=\"gallery-zoom-icon\">\n                                <svg width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#ffffff\" stroke-width=\"2.5\"><circle cx=\"11\" cy=\"11\" r=\"8\"></circle><line x1=\"21\" y1=\"21\" x2=\"16.65\" y2=\"16.65\"></line><line x1=\"11\" y1=\"8\" x2=\"11\" y2=\"14\"></line><line x1=\"8\" y1=\"11\" x2=\"14\" y2=\"11\"></line></svg>\n                            </span>\n                        </div>\n                    </div>\n                </div>\n                    </div>\n    </div>\n\n    <!-- Progress Indicator Dots -->\n    <div class=\"gallery-dots-row\" id=\"galleryDotsRow\"></div>\n</div>\n\n<!-- Full-Size Lightbox Modal (Images ONLY) -->\n<div class=\"gallery-lightbox-modal\" id=\"galleryLightboxModal\" aria-hidden=\"true\" onclick=\"handleLightboxBackdropClick(event)\">\n    <div class=\"lightbox-dialog\">\n        <button type=\"button\" class=\"lightbox-close-btn\" onclick=\"closeGalleryLightbox()\" aria-label=\"Close Lightbox\">\n            <svg width=\"24\" height=\"24\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><line x1=\"18\" y1=\"6\" x2=\"6\" y2=\"18\"></line><line x1=\"6\" y1=\"6\" x2=\"18\" y2=\"18\"></line></svg>\n        </button>\n\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-prev-btn\" onclick=\"changeLightboxSlide(-1)\" aria-label=\"Previous Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"15 18 9 12 15 6\"></polyline></svg>\n        </button>\n        <button type=\"button\" class=\"lightbox-arrow-btn lightbox-next-btn\" onclick=\"changeLightboxSlide(1)\" aria-label=\"Next Image\">\n            <svg width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\"><polyline points=\"9 18 15 12 9 6\"></polyline></svg>\n        </button>\n\n        <div class=\"lightbox-img-wrapper\">\n            <img src=\"\" alt=\"All Day Movers Work Photo\" id=\"lightboxCurrentImg\" class=\"lightbox-full-img\">\n        </div>\n    </div>\n</div>\n\n<style>\n/* Pure Image Gallery Slider */\n.service-gallery-slider-widget {\n    margin: 35px 0;\n    padding: 20px;\n    background: #ffffff;\n    border-radius: 14px;\n    border: 1px solid var(--border);\n    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);\n}\n\n.gallery-slider-top-bar {\n    display: flex;\n    justify-content: flex-end;\n    margin-bottom: 14px;\n}\n\n.gallery-slider-controls {\n    display: flex;\n    gap: 10px;\n}\n\n.gallery-nav-btn {\n    width: 40px;\n    height: 40px;\n    border-radius: 50%;\n    background: var(--off-white);\n    border: 1px solid var(--border);\n    color: var(--dark);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-nav-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n    color: #ffffff;\n    transform: translateY(-2px);\n    box-shadow: 0 6px 14px rgba(212, 160, 23, 0.3);\n}\n\n.gallery-track-viewport {\n    overflow: hidden;\n    position: relative;\n    border-radius: 10px;\n}\n\n.gallery-track-inner {\n    display: flex;\n    gap: 16px;\n    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);\n    will-change: transform;\n}\n\n/* 1 row 3 columns (Pure image cards) */\n.gallery-slide-card {\n    flex: 0 0 calc((100% - 32px) / 3);\n    max-width: calc((100% - 32px) / 3);\n    border-radius: 10px;\n    overflow: hidden;\n    cursor: pointer;\n    border: 1px solid var(--border);\n    background: #111111;\n    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;\n}\n\n.gallery-slide-card:hover {\n    transform: translateY(-4px);\n    border-color: var(--primary);\n    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);\n}\n\n.gallery-card-thumb {\n    position: relative;\n    width: 100%;\n    height: 240px;\n    overflow: hidden;\n}\n\n.gallery-card-thumb img {\n    width: 100%;\n    height: 100%;\n    object-fit: cover;\n    display: block;\n    transition: transform 0.35s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-thumb img {\n    transform: scale(1.05);\n}\n\n.gallery-card-overlay {\n    position: absolute;\n    inset: 0;\n    background: rgba(23, 23, 23, 0.4);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-card-overlay {\n    opacity: 1;\n}\n\n.gallery-zoom-icon {\n    width: 48px;\n    height: 48px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    border: 1px solid rgba(255, 255, 255, 0.3);\n    transform: scale(0.85);\n    transition: transform 0.2s ease;\n}\n\n.gallery-slide-card:hover .gallery-zoom-icon {\n    transform: scale(1);\n}\n\n.gallery-dots-row {\n    display: flex;\n    justify-content: center;\n    gap: 8px;\n    margin-top: 16px;\n}\n\n.gallery-dot {\n    width: 8px;\n    height: 8px;\n    border-radius: 50%;\n    background: var(--border);\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.gallery-dot.active {\n    background: var(--primary);\n    width: 20px;\n    border-radius: 9999px;\n}\n\n/* Lightbox Modal */\n.gallery-lightbox-modal {\n    position: fixed;\n    inset: 0;\n    z-index: 999999;\n    background: rgba(10, 10, 10, 0.94);\n    backdrop-filter: blur(6px);\n    display: none;\n    align-items: center;\n    justify-content: center;\n    padding: 24px;\n    opacity: 0;\n    transition: opacity 0.2s ease;\n}\n\n.gallery-lightbox-modal.is-open {\n    display: flex;\n    opacity: 1;\n}\n\n.lightbox-dialog {\n    position: relative;\n    max-width: 960px;\n    width: 100%;\n    border-radius: 12px;\n    overflow: hidden;\n    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.7);\n    display: flex;\n    justify-content: center;\n    align-items: center;\n}\n\n.lightbox-close-btn {\n    position: absolute;\n    top: 16px;\n    right: 16px;\n    z-index: 10;\n    width: 42px;\n    height: 42px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-close-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-arrow-btn {\n    position: absolute;\n    top: 50%;\n    transform: translateY(-50%);\n    z-index: 10;\n    width: 44px;\n    height: 44px;\n    border-radius: 50%;\n    background: rgba(0, 0, 0, 0.65);\n    color: #ffffff;\n    border: 1px solid rgba(255, 255, 255, 0.25);\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    cursor: pointer;\n    transition: all 0.2s ease;\n}\n\n.lightbox-prev-btn { left: 16px; }\n.lightbox-next-btn { right: 16px; }\n\n.lightbox-arrow-btn:hover {\n    background: var(--primary);\n    border-color: var(--primary);\n}\n\n.lightbox-img-wrapper {\n    width: 100%;\n    max-height: 82vh;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n}\n\n.lightbox-full-img {\n    max-width: 100%;\n    max-height: 82vh;\n    object-fit: contain;\n    border-radius: 8px;\n    display: block;\n}\n\n/* Responsive */\n@media (max-width: 991px) {\n    .gallery-slide-card {\n        flex: 0 0 calc((100% - 16px) / 2);\n        max-width: calc((100% - 16px) / 2);\n    }\n}\n\n@media (max-width: 640px) {\n    .service-gallery-slider-widget {\n        padding: 14px;\n    }\n    .gallery-slide-card {\n        flex: 0 0 100%;\n        max-width: 100%;\n    }\n    .gallery-card-thumb {\n        height: 210px;\n    }\n}\n</style>\n\n<script>\n(function() {\n    const images = [\"\\/assets\\/images\\/gallery\\/moving-truck-fleet.png\",\"\\/assets\\/images\\/gallery\\/office-relocation-packers.png\",\"\\/assets\\/images\\/gallery\\/truck-loading-boxes.png\",\"\\/assets\\/images\\/gallery\\/storage-packing-supplies.png\",\"\\/assets\\/images\\/gallery\\/equipment-appliance-moving.png\",\"\\/assets\\/images\\/gallery\\/floor-carpet-protection.png\"];\n    let currentIndex = 0;\n    let activeLightboxIndex = 0;\n\n    const track = document.getElementById('galleryTrackInner');\n    const prevBtn = document.getElementById('galleryPrevBtn');\n    const nextBtn = document.getElementById('galleryNextBtn');\n    const dotsContainer = document.getElementById('galleryDotsRow');\n\n    function getVisibleCards() {\n        if (window.innerWidth <= 640) return 1;\n        if (window.innerWidth <= 991) return 2;\n        return 3;\n    }\n\n    function getMaxIndex() {\n        return Math.max(0, images.length - getVisibleCards());\n    }\n\n    function updateSlider() {\n        const maxIndex = getMaxIndex();\n        if (currentIndex > maxIndex) currentIndex = maxIndex;\n        if (currentIndex < 0) currentIndex = 0;\n\n        const slide = track ? track.children[0] : null;\n        if (slide && track) {\n            const slideWidth = slide.getBoundingClientRect().width;\n            const gap = 16;\n            const offset = currentIndex * (slideWidth + gap);\n            track.style.transform = `translateX(-${offset}px)`;\n        }\n\n        if (dotsContainer) {\n            dotsContainer.innerHTML = '';\n            const totalDots = maxIndex + 1;\n            for (let i = 0; i < totalDots; i++) {\n                const dot = document.createElement('span');\n                dot.className = 'gallery-dot' + (i === currentIndex ? ' active' : '');\n                dot.onclick = () => { currentIndex = i; updateSlider(); };\n                dotsContainer.appendChild(dot);\n            }\n        }\n    }\n\n    if (prevBtn) {\n        prevBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex > 0) ? currentIndex - 1 : getMaxIndex();\n            updateSlider();\n        });\n    }\n\n    if (nextBtn) {\n        nextBtn.addEventListener('click', () => {\n            currentIndex = (currentIndex < getMaxIndex()) ? currentIndex + 1 : 0;\n            updateSlider();\n        });\n    }\n\n    window.addEventListener('resize', updateSlider);\n    setTimeout(updateSlider, 100);\n\n    // Lightbox\n    window.openGalleryLightbox = function(index) {\n        activeLightboxIndex = index;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.add('is-open');\n            document.body.style.overflow = 'hidden';\n        }\n    };\n\n    window.closeGalleryLightbox = function() {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (modal) {\n            modal.classList.remove('is-open');\n            document.body.style.overflow = '';\n        }\n    };\n\n    window.changeLightboxSlide = function(dir) {\n        activeLightboxIndex = (activeLightboxIndex + dir + images.length) % images.length;\n        const img = document.getElementById('lightboxCurrentImg');\n        if (img) img.src = images[activeLightboxIndex];\n    };\n\n    window.handleLightboxBackdropClick = function(e) {\n        if (e.target.id === 'galleryLightboxModal' || e.target.classList.contains('lightbox-img-wrapper')) {\n            closeGalleryLightbox();\n        }\n    };\n\n    document.addEventListener('keydown', function(e) {\n        const modal = document.getElementById('galleryLightboxModal');\n        if (!modal || !modal.classList.contains('is-open')) return;\n        if (e.key === 'Escape') closeGalleryLightbox();\n        if (e.key === 'ArrowLeft') changeLightboxSlide(-1);\n        if (e.key === 'ArrowRight') changeLightboxSlide(1);\n    });\n})();\n</script>\n\n    <!-- 8. Why Customers Choose Us Section -->\n    <section class=\"why-choose-section\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto;\">\n                <span class=\"section-tag\">Proven Results</span>\n                <h2 class=\"section-heading\">Why Customers Choose All Day Movers</h2>\n                <p style=\"color: #aaaaaa;\">Contact All Day Movers for reliable moving services in High River.</p>\n            </div>\n\n            <div class=\"why-choose-grid\">\n                <div class=\"why-card\">\n                    <span class=\"why-number\">01</span>\n                    <h3>Professional Movers</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">02</span>\n                    <h3>Reliable Equipment</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">03</span>\n                    <h3>Affordable Pricing</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">04</span>\n                    <h3>Organized Coordination</h3>\n                </div>\n                <div class=\"why-card\">\n                    <span class=\"why-number\">05</span>\n                    <h3>Friendly Service</h3>\n                </div>\n            </div>\n            \n            <div class=\"text-center\" style=\"margin-top: 50px;\">\n                <a href=\"/contact-us/\" class=\"btn-gold\">Get Your Quote Today</a>\n            </div>\n        </div>\n    </section>\n\n    <!-- 9. Frequently Asked Questions -->\n    <section class=\"faq-section\" style=\"padding: 70px 0; background: #ffffff;\">\n        <div class=\"site-container\">\n            <div class=\"text-center\" style=\"max-width: 700px; margin: 0 auto 40px;\">\n                <span class=\"section-tag\">Common Inquiries</span>\n                <h2 class=\"section-heading\">Frequently Asked Questions</h2>\n                <p class=\"section-desc\">Got questions about your upcoming High River move? Here are common answers.</p>\n            </div>\n\n            <div class=\"faqs-accordion-wrapper\" style=\"max-width: 800px; margin: 0 auto;\">\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>How far in advance should I book movers in High River?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Do you offer packing services and moving supplies?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Are your movers licensed and insured for High River relocations?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit.\n                    </div>\n                </div>\n\n                <div class=\"faq-item\">\n                    <button type=\"button\" class=\"faq-question-btn\">\n                        <span>Can you handle moves from High River to Calgary or other Alberta towns?</span>\n                        <span class=\"faq-indicator\">+</span>\n                    </button>\n                    <div class=\"faq-answer-content\">\n                        Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling.\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+  "markdown": "[Home](/) › [Locations](/locations/) › Movers In High River\n\n# Movers In High River\n\nLocal and Long-Distance Moving Solutions in High River, Alberta\n\n![Moving truck services by All Day Movers in High River](/assets/images/hero-movers.jpg)    **Dependable Moving Team** High River & Regional Alberta     Trusted Relocation Support\n\n## Need Dependable Movers in High River?\n\nAll Day Movers provides trusted local and long-distance moving services designed to help families and businesses relocate efficiently across Alberta.\n\nWhether you are moving locally within High River or planning a long-distance relocation, our experienced movers are ready to assist. We focus on careful handling and organized transportation to help ensure a smooth moving experience.\n\n  [Request a Free Quote](/contact-us/) [Contact Us](/contact-us/)\n\nComprehensive Services\n\n## Moving Solutions in High River & Regional AB\n\n    01\n\n### Home Moving\n\nComplete residential moving services customized for single-family homes and estates across High River.\n\n   02\n\n### Apartment & Condo\n\nStreamlined moves designed around elevator reservations, stair access, and tight hallways.\n\n   03\n\n### Business Relocation\n\nEfficient commercial transfers to keep downtime minimal and safeguard important office equipment.\n\n   04\n\n### Packing & Unpacking\n\nFull and partial packing options utilizing high-grade protective materials for safe transit.\n\n   05\n\n### Furniture Moving\n\nExpert disassembly, wrapping, padded transport, and reassembly at your new destination.\n\n   06\n\n### Long-Distance Moving\n\nReliable regional and provincial transport designed to get your goods across Alberta safely.\n\nStress-Free Moves\n\n## Professional Moving Experience in High River\n\nMoving can quickly become stressful without the right support. At All Day Movers, we focus on providing reliable relocation services that help customers move efficiently while protecting their belongings throughout the process.\n\nHigh River residents trust our team because we understand the importance of dependable scheduling, careful handling, and professional customer service. Whether you are moving into a new home, relocating your office, or downsizing to a smaller property, our experienced movers provide organized support designed around your moving needs.\n\nWe help customers with packing, loading, transportation, unloading, and furniture setup to simplify the moving experience from beginning to end. Our movers use professional moving equipment and organized transportation methods to safely handle everything from delicate items to large furniture pieces.\n\n   ![Commercial moving services in High River](/assets/images/boxes-isolated.jpg)\n\n## Recent Antique and Art Moving Work Completed\n\nCompleted by Trusted Moving Company in High River. We offer specialized care for high-value antiques, fine art, and delicate heirlooms.\n\n [Request Custom Quote](/contact-us/)  [info@alldaymovers.ca](/contact-us/)\n\n              ![All Day Movers Work Photo](/assets/images/gallery/moving-truck-fleet.png)          ![All Day Movers Work Photo](/assets/images/gallery/office-relocation-packers.png)          ![All Day Movers Work Photo](/assets/images/gallery/truck-loading-boxes.png)          ![All Day Movers Work Photo](/assets/images/gallery/storage-packing-supplies.png)          ![All Day Movers Work Photo](/assets/images/gallery/equipment-appliance-moving.png)          ![All Day Movers Work Photo](/assets/images/gallery/floor-carpet-protection.png)\n\nProven Results\n\n## Why Customers Choose All Day Movers\n\nContact All Day Movers for reliable moving services in High River.\n\n    01\n\n### Professional Movers\n\n   02\n\n### Reliable Equipment\n\n   03\n\n### Affordable Pricing\n\n   04\n\n### Organized Coordination\n\n   05\n\n### Friendly Service\n\n    [Get Your Quote Today](/contact-us/)\n\nCommon Inquiries\n\n## Frequently Asked Questions\n\nGot questions about your upcoming High River move? Here are common answers.\n\n    **How far in advance should I book movers in High River? +**  We recommend booking 2 to 3 weeks ahead for local moves, particularly if you are planning to relocate during month-end or on weekends.    **Do you offer packing services and moving supplies? +**  Yes, we offer complete packing supplies, customized boxing, bubble wrapping, and specialized handling for fragile items, electronics, and antiques.    **Are your movers licensed and insured for High River relocations? +**  Yes, All Day Movers is fully licensed and insured across Alberta. Our teams are professionally trained to safeguard all your belongings throughout transit.    **Can you handle moves from High River to Calgary or other Alberta towns? +**  Absolutely. We regularly handle moves between High River, Okotoks, Calgary, Edmonton, and all surrounding areas with punctual scheduling.",
+  "media": {
+    "images": [
+      {
+        "src": "/assets/images/hero-movers.jpg",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/hero-movers.jpg",
+        "publicPath": "/assets/images/hero-movers.jpg",
+        "alt": "Moving truck services by All Day Movers in High River",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      },
+      {
+        "src": "/assets/images/boxes-isolated.jpg",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/boxes-isolated.jpg",
+        "publicPath": "/assets/images/boxes-isolated.jpg",
+        "alt": "Commercial moving services in High River",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      },
+      {
+        "src": "/assets/images/gallery/moving-truck-fleet.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/moving-truck-fleet.png",
+        "publicPath": "/assets/images/gallery/moving-truck-fleet.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/office-relocation-packers.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/office-relocation-packers.png",
+        "publicPath": "/assets/images/gallery/office-relocation-packers.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/truck-loading-boxes.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/truck-loading-boxes.png",
+        "publicPath": "/assets/images/gallery/truck-loading-boxes.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/storage-packing-supplies.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/storage-packing-supplies.png",
+        "publicPath": "/assets/images/gallery/storage-packing-supplies.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/equipment-appliance-moving.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/equipment-appliance-moving.png",
+        "publicPath": "/assets/images/gallery/equipment-appliance-moving.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "/assets/images/gallery/floor-carpet-protection.png",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/gallery/floor-carpet-protection.png",
+        "publicPath": "/assets/images/gallery/floor-carpet-protection.png",
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": "lazy"
+      },
+      {
+        "src": "",
+        "resolvedUrl": null,
+        "publicPath": null,
+        "alt": "All Day Movers Work Photo",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      }
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [],
+  "links": {
+    "internal": [
+      "https://alldaymovers.ca/",
+      "https://alldaymovers.ca/contact-us/",
+      "https://alldaymovers.ca/locations/"
+    ],
+    "external": []
+  }
+}

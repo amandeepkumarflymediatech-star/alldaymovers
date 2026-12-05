@@ -1,0 +1,160 @@
+{
+  "slug": "about-us",
+  "route": "/about-us/",
+  "url": "https://alldaymovers.ca/about-us/",
+  "finalUrl": "https://alldaymovers.ca/about-us/",
+  "pageType": "core",
+  "httpStatus": 200,
+  "inSitemap": true,
+  "sitemap": {
+    "loc": "https://alldaymovers.ca/about-us/",
+    "lastmod": "2026-09-26",
+    "changefreq": "weekly",
+    "priority": "0.8"
+  },
+  "seo": {
+    "title": "Best Movers in Canada | Trusted Moving Services Canada",
+    "description": "All Day Movers, a trusted moving company in Canada. We offer professional, reliable, and efficient moving services for both residential and commercial needs.",
+    "canonical": "https://alldaymovers.ca/about-us/",
+    "robots": null,
+    "keywords": null,
+    "openGraph": {
+      "og:title": "Best Movers in Canada | Trusted Moving Services Canada | AllDay Movers",
+      "og:description": "Learn more about All Day Movers, a trusted moving company in Canada. We offer professional, reliable, and efficient moving services for both residential and commercial needs.",
+      "og:type": "website",
+      "og:url": "https://alldaymovers.ca/about-us/",
+      "og:image": "/assets/images/logo.png"
+    },
+    "twitter": {
+      "twitter:card": "summary_large_image",
+      "twitter:title": "Best Movers in Canada | Trusted Moving Services Canada | AllDay Movers",
+      "twitter:description": "Learn more about All Day Movers, a trusted moving company in Canada. We offer professional, reliable, and efficient moving services for both residential and commercial needs.",
+      "twitter:image": "/assets/images/logo.png"
+    },
+    "otherMeta": [
+      {
+        "name": "viewport",
+        "content": "width=device-width, initial-scale=1.0"
+      },
+      {
+        "name": "google-site-verification",
+        "content": "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c"
+      }
+    ],
+    "jsonLdTypes": [
+      "Service"
+    ],
+    "jsonLd": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "serviceType": "About Us",
+        "name": "Best Movers in Canada | Trusted Moving Services Canada",
+        "description": "All Day Movers, a trusted moving company in Canada. We offer professional, reliable, and efficient moving services for both residential and commercial needs.",
+        "url": "https://alldaymovers.ca/about-us/",
+        "provider": {
+          "@type": "MovingCompany",
+          "name": "All Day Movers Calgary",
+          "telephone": "+1-587-839-9052",
+          "url": "https://alldaymovers.ca/",
+          "image": "https://alldaymovers.ca/assets/images/logo.png"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Calgary"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Alberta"
+          },
+          {
+            "@type": "Country",
+            "name": "Canada"
+          }
+        ]
+      }
+    ]
+  },
+  "pageAssets": {
+    "stylesheets": [
+      "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap",
+      "/assets/css/style.css"
+    ],
+    "scripts": [
+      "/assets/js/main.js"
+    ]
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "level": 1,
+      "text": "About Us",
+      "id": null
+    },
+    {
+      "tag": "h2",
+      "level": 2,
+      "text": "At Trust Moving Company, we’re more than just movers",
+      "id": null
+    }
+  ],
+  "wordCount": 133,
+  "sections": [
+    {
+      "index": 0,
+      "tag": "section",
+      "id": null,
+      "className": "page-hero-banner",
+      "heading": "About Us",
+      "text": "Home › About Us About Us",
+      "markdown": "[Home](/) › About Us\n\n# About Us",
+      "html": "<section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">About Us</span>\n                </nav>\n                <h1 class=\"page-hero-title\">About Us</h1>\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 1,
+      "tag": "section",
+      "id": null,
+      "className": "about-story-section",
+      "heading": "At Trust Moving Company, we’re more than just movers",
+      "text": "At Trust Moving Company, we’re more than just movers Based in Calgary, we proudly serve families, individuals, and businesses across Alberta with dependable, affordable, and personalized moving services. Whether you’re moving across the street or across the province, our experienced team is dedicated to handling your belongings with the utmost care and respect. Founded on the principles of trust, reliability, and customer satisfaction, we believe that every move deserves the highest level of service. From packing and loading to safe transport and unloading, we treat your possessions as if they were our own. Let us take the weight off your shoulders — because at Trust Moving Company, your move is in trusted hands.",
+      "markdown": "## At Trust Moving Company, we’re more than just movers\n\nBased in Calgary, we proudly serve families, individuals, and businesses across Alberta with dependable, affordable, and personalized moving services. Whether you’re moving across the street or across the province, our experienced team is dedicated to handling your belongings with the utmost care and respect.\n\nFounded on the principles of trust, reliability, and customer satisfaction, we believe that every move deserves the highest level of service. From packing and loading to safe transport and unloading, we treat your possessions as if they were our own.\n\nLet us take the weight off your shoulders — because at Trust Moving Company, your move is in trusted hands.\n\n     ![All Day Movers Calgary Team](/assets/images/img/imgi_2_all-day-movers-work.jpg)",
+      "html": "<section class=\"about-story-section\">\n        <div class=\"site-container\">\n            <div class=\"about-story-grid\">\n                \n                <!-- Main Narrative Text -->\n                <div class=\"about-story-text\">\n                    <h2>At Trust Moving Company, we’re more than just movers</h2>\n\n                    <p class=\"about-lead-para\">\n                        Based in Calgary, we proudly serve families, individuals, and businesses across Alberta with dependable, affordable, and personalized moving services. Whether you’re moving across the street or across the province, our experienced team is dedicated to handling your belongings with the utmost care and respect.\n                    </p>\n\n                    <p class=\"about-body-para\">\n                        Founded on the principles of trust, reliability, and customer satisfaction, we believe that every move deserves the highest level of service. From packing and loading to safe transport and unloading, we treat your possessions as if they were our own.\n                    </p>\n\n                    <div class=\"about-badge-callout\">\n                        <p>\n                            Let us take the weight off your shoulders — because at Trust Moving Company, your move is in trusted hands.\n                        </p>\n                    </div>\n                </div>\n\n                <!-- Authentic Team Image -->\n                <div class=\"about-img-composition\">\n                    <img src=\"/assets/images/img/imgi_2_all-day-movers-work.jpg\" alt=\"All Day Movers Calgary Team\" class=\"about-main-photo\">\n                </div>\n\n            </div>\n        </div>\n    </section>"
+    },
+    {
+      "index": 2,
+      "tag": "section",
+      "id": null,
+      "className": "about-stats-strip",
+      "heading": null,
+      "text": "50+ Over 50 Fully Equipped Trucks 100+ Professional Truck Driver 4.9★ Google Review Avg.",
+      "markdown": "50+  Over 50 Fully Equipped Trucks     100+  Professional Truck Driver     4.9★  Google Review Avg.",
+      "html": "<section class=\"about-stats-strip\" style=\"margin-bottom: 60px;\">\n        <div class=\"site-container\">\n            <div class=\"about-stats-grid\">\n                \n                <!-- Over 50 Fully Equipped Trucks: 50+ -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        50<span class=\"plus\">+</span>\n                    </div>\n                    <div class=\"about-stat-title\">Over 50 Fully Equipped Trucks</div>\n                </div>\n\n                <!-- Professional Truck Driver: 100+ -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        100<span class=\"plus\">+</span>\n                    </div>\n                    <div class=\"about-stat-title\">Professional Truck Driver</div>\n                </div>\n\n                <!-- Google Review Avg. -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        4.9<span class=\"plus\">★</span>\n                    </div>\n                    <div class=\"about-stat-title\">Google Review Avg.</div>\n                </div>\n\n            </div>\n        </div>\n    </section>"
+    }
+  ],
+  "mainHtml": "<!-- Hero Banner & Breadcrumbs -->\n    <section class=\"page-hero-banner\">\n        <div class=\"site-container\">\n            <div class=\"page-hero-content\">\n                <nav class=\"page-breadcrumb\" aria-label=\"Breadcrumb\">\n                    <a href=\"/\">Home</a>\n                    <span class=\"sep\">›</span>\n                    <span class=\"current\">About Us</span>\n                </nav>\n                <h1 class=\"page-hero-title\">About Us</h1>\n            </div>\n        </div>\n    </section>\n\n    <!-- Core About Us Content (Exact Client Copy) -->\n    <section class=\"about-story-section\">\n        <div class=\"site-container\">\n            <div class=\"about-story-grid\">\n                \n                <!-- Main Narrative Text -->\n                <div class=\"about-story-text\">\n                    <h2>At Trust Moving Company, we’re more than just movers</h2>\n\n                    <p class=\"about-lead-para\">\n                        Based in Calgary, we proudly serve families, individuals, and businesses across Alberta with dependable, affordable, and personalized moving services. Whether you’re moving across the street or across the province, our experienced team is dedicated to handling your belongings with the utmost care and respect.\n                    </p>\n\n                    <p class=\"about-body-para\">\n                        Founded on the principles of trust, reliability, and customer satisfaction, we believe that every move deserves the highest level of service. From packing and loading to safe transport and unloading, we treat your possessions as if they were our own.\n                    </p>\n\n                    <div class=\"about-badge-callout\">\n                        <p>\n                            Let us take the weight off your shoulders — because at Trust Moving Company, your move is in trusted hands.\n                        </p>\n                    </div>\n                </div>\n\n                <!-- Authentic Team Image -->\n                <div class=\"about-img-composition\">\n                    <img src=\"/assets/images/img/imgi_2_all-day-movers-work.jpg\" alt=\"All Day Movers Calgary Team\" class=\"about-main-photo\">\n                </div>\n\n            </div>\n        </div>\n    </section>\n\n    <!-- Metrics Provided by Client -->\n    <section class=\"about-stats-strip\" style=\"margin-bottom: 60px;\">\n        <div class=\"site-container\">\n            <div class=\"about-stats-grid\">\n                \n                <!-- Over 50 Fully Equipped Trucks: 50+ -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        50<span class=\"plus\">+</span>\n                    </div>\n                    <div class=\"about-stat-title\">Over 50 Fully Equipped Trucks</div>\n                </div>\n\n                <!-- Professional Truck Driver: 100+ -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        100<span class=\"plus\">+</span>\n                    </div>\n                    <div class=\"about-stat-title\">Professional Truck Driver</div>\n                </div>\n\n                <!-- Google Review Avg. -->\n                <div class=\"about-stat-box\">\n                    <div class=\"about-stat-value\">\n                        4.9<span class=\"plus\">★</span>\n                    </div>\n                    <div class=\"about-stat-title\">Google Review Avg.</div>\n                </div>\n\n            </div>\n        </div>\n    </section>",
+  "markdown": "[Home](/) › About Us\n\n# About Us\n\n## At Trust Moving Company, we’re more than just movers\n\nBased in Calgary, we proudly serve families, individuals, and businesses across Alberta with dependable, affordable, and personalized moving services. Whether you’re moving across the street or across the province, our experienced team is dedicated to handling your belongings with the utmost care and respect.\n\nFounded on the principles of trust, reliability, and customer satisfaction, we believe that every move deserves the highest level of service. From packing and loading to safe transport and unloading, we treat your possessions as if they were our own.\n\nLet us take the weight off your shoulders — because at Trust Moving Company, your move is in trusted hands.\n\n     ![All Day Movers Calgary Team](/assets/images/img/imgi_2_all-day-movers-work.jpg)\n\n50+  Over 50 Fully Equipped Trucks     100+  Professional Truck Driver     4.9★  Google Review Avg.",
+  "media": {
+    "images": [
+      {
+        "src": "/assets/images/img/imgi_2_all-day-movers-work.jpg",
+        "resolvedUrl": "https://alldaymovers.ca/assets/images/img/imgi_2_all-day-movers-work.jpg",
+        "publicPath": "/assets/images/img/imgi_2_all-day-movers-work.jpg",
+        "alt": "All Day Movers Calgary Team",
+        "title": null,
+        "width": null,
+        "height": null,
+        "loading": null
+      }
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "forms": [],
+  "links": {
+    "internal": [
+      "https://alldaymovers.ca/"
+    ],
+    "external": []
+  }
+}
