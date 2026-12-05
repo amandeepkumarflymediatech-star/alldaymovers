@@ -23,6 +23,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>;
 }): Promise<Metadata> {
   const { slug } = await params;
+  if (slug.includes(".")) return {};
   const page = await getPageDataAsync(slug);
   if (!page) return {};
   return buildNextMetadata(page);
@@ -34,6 +35,9 @@ export default async function DynamicSitePage({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug.includes(".")) {
+    notFound();
+  }
   const page = await getPageDataAsync(slug);
 
   if (!page) {

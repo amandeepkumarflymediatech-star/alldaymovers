@@ -3,6 +3,11 @@
 import React, { useEffect, useRef } from "react";
 import { useRouter } from "next/navigation";
 import type { PageData } from "@/types/site";
+import {
+  showErrorAlert,
+  showSuccessAlert,
+  showSuccessToast,
+} from "@/lib/swal";
 
 declare global {
   interface Window {
@@ -80,6 +85,7 @@ export function PageContentRenderer({ page }: { page: PageData }) {
             btnText.textContent = old;
           }, 2000);
         }
+        void showSuccessToast("Link copied to clipboard!");
       });
     };
 
@@ -109,10 +115,16 @@ export function PageContentRenderer({ page }: { page: PageData }) {
               statusDiv.style.background = "#dcfce7";
               statusDiv.innerHTML = "<strong>Request Sent!</strong> A moving coordinator will contact you shortly.";
               form.reset();
+              void showSuccessAlert(
+                "Request Sent!",
+                "A moving coordinator will contact you shortly."
+              );
             } else {
               statusDiv.style.color = "#991b1b";
               statusDiv.style.background = "#fee2e2";
-              statusDiv.textContent = data.message || "Error sending request. Please call us directly.";
+              const msg = data.message || "Error sending request. Please call us directly.";
+              statusDiv.textContent = msg;
+              void showErrorAlert("Unable to Send", msg);
             }
           }
         })
@@ -122,6 +134,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
             statusDiv.style.color = "#991b1b";
             statusDiv.textContent = "Connection error. Please call (587) 839-9052.";
           }
+          void showErrorAlert(
+            "Connection Error",
+            "Please call us directly at (587) 839-9052."
+          );
         })
         .finally(() => {
           if (btn) {
@@ -168,8 +184,15 @@ export function PageContentRenderer({ page }: { page: PageData }) {
           if (data?.success) {
             if (submitBtn) submitBtn.style.display = "none";
             if (successMsg) successMsg.style.display = "flex";
+            void showSuccessAlert(
+              "Inquiry Received!",
+              "Thank you! Our Calgary dispatch team will contact you shortly."
+            );
           } else {
-            alert(data?.message || "Unable to send inquiry. Please call 587-839-9052.");
+            void showErrorAlert(
+              "Submission Failed",
+              data?.message || "Unable to send inquiry. Please call 587-839-9052."
+            );
             if (submitBtn) {
               submitBtn.innerHTML = originalBtnHtml;
               submitBtn.disabled = false;
@@ -177,7 +200,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
           }
         })
         .catch(() => {
-          alert("Connection error. Please call us directly at 587-839-9052.");
+          void showErrorAlert(
+            "Connection Error",
+            "Please call us directly at 587-839-9052."
+          );
           if (submitBtn) {
             submitBtn.innerHTML = originalBtnHtml;
             submitBtn.disabled = false;
@@ -311,8 +337,15 @@ export function PageContentRenderer({ page }: { page: PageData }) {
                   <a href="tel:5878399052" style="display: inline-block; background: #D4A017; color: #171717; font-weight: 700; padding: 9px 20px; border-radius: 6px; font-size: 13px; text-decoration: none;">Call Now: 587-839-9052</a>
                 </div>
               `;
+              void showSuccessAlert(
+                "Free Quote Request Sent!",
+                "Our Calgary dispatcher will call you shortly with your all-inclusive estimate."
+              );
             } else {
-              alert(data?.message || "Please check your phone number and try again.");
+              void showErrorAlert(
+                "Check Your Details",
+                data?.message || "Please check your phone number and try again."
+              );
               if (submitBtn) {
                 submitBtn.innerHTML = originalBtnHtml;
                 submitBtn.disabled = false;
@@ -320,7 +353,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
             }
           })
           .catch(() => {
-            alert("Connection error. Please call us directly at 587-839-9052.");
+            void showErrorAlert(
+              "Connection Error",
+              "Please call us directly at 587-839-9052."
+            );
             if (submitBtn) {
               submitBtn.innerHTML = originalBtnHtml;
               submitBtn.disabled = false;
@@ -361,8 +397,15 @@ export function PageContentRenderer({ page }: { page: PageData }) {
                   <a href="tel:5878399052" style="display: inline-block; background: #f3ae0f; color: #0b192c; font-weight: 800; padding: 10px 22px; border-radius: 8px; font-size: 14px; text-decoration: none;">Call Now: 587-839-9052</a>
                 </div>
               `;
+              void showSuccessAlert(
+                "Quote Request Sent!",
+                "Our dispatch team has received your inquiry and will call you shortly."
+              );
             } else {
-              alert(data?.message || "Error sending request. Please call 587-839-9052.");
+              void showErrorAlert(
+                "Submission Failed",
+                data?.message || "Error sending request. Please call 587-839-9052."
+              );
               if (submitBtn) {
                 submitBtn.innerHTML = originalText;
                 submitBtn.disabled = false;
@@ -370,7 +413,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
             }
           })
           .catch(() => {
-            alert("Something went wrong. Please call us directly at 587-839-9052.");
+            void showErrorAlert(
+              "Connection Error",
+              "Something went wrong. Please call us directly at 587-839-9052."
+            );
             if (submitBtn) {
               submitBtn.innerHTML = originalText;
               submitBtn.disabled = false;

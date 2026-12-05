@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { useQuoteModal } from "./QuoteModalContext";
+import { showErrorAlert, showSuccessAlert } from "@/lib/swal";
 
 export function QuoteModal() {
   const { isOpen, closeQuoteModal } = useQuoteModal();
@@ -47,12 +48,20 @@ export function QuoteModal() {
       });
       const data = (await res.json()) as { success?: boolean; message?: string };
       if (!res.ok || !data.success) {
-        setErrorMsg(data.message || "Submission failed. Please call 587-839-9052.");
+        const msg = data.message || "Submission failed. Please call 587-839-9052.";
+        setErrorMsg(msg);
+        void showErrorAlert("Submission Failed", msg);
       } else {
         setSubmitted(true);
+        void showSuccessAlert(
+          "Quote Request Received!",
+          "Our Calgary dispatch team will contact you shortly with your estimate."
+        );
       }
     } catch {
-      setErrorMsg("Submission failed. Please call 587-839-9052.");
+      const msg = "Submission failed. Please call 587-839-9052.";
+      setErrorMsg(msg);
+      void showErrorAlert("Connection Error", msg);
     } finally {
       setSubmitting(false);
     }

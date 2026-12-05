@@ -16,11 +16,14 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
   }
 
   return (
-    <QuoteModalProvider>
-      <SiteHeader />
-      <QuoteModal />
-      {children}
-      <SiteFooter />
-    </QuoteModalProvider>
+    <>
+      <link rel="stylesheet" href="/assets/css/style.css" precedence="default" />
+      <QuoteModalProvider>
+        <SiteHeader />
+        <QuoteModal />
+        {children}
+        <SiteFooter />
+      </QuoteModalProvider>
+    </>
   );
 }
