@@ -104,9 +104,28 @@ export function PageContentRenderer({ page }: { page: PageData }) {
       });
     }
 
-    // 1. Enforce min=today on date pickers
+    // 1. Enforce min=today on date pickers and fix YouTube/Map iframe referrerPolicy
     root.querySelectorAll<HTMLInputElement>('input[type="date"]').forEach((el) => {
       el.min = todayStr;
+    });
+
+    root.querySelectorAll<HTMLIFrameElement>("iframe").forEach((iframe) => {
+      const src = iframe.getAttribute("src") || "";
+      if (
+        src.includes("youtube.com") ||
+        src.includes("youtube-nocookie.com") ||
+        src.includes("google.com/maps")
+      ) {
+        if (iframe.getAttribute("loading") === "lazy") {
+          iframe.setAttribute("loading", "eager");
+        }
+        if (iframe.getAttribute("referrerpolicy") !== "strict-origin-when-cross-origin") {
+          iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
+          iframe.referrerPolicy = "strict-origin-when-cross-origin";
+          // Reload embed once with strict-origin-when-cross-origin referrer
+          iframe.src = src;
+        }
+      }
     });
 
     // 2. Global helpers expected by inline onclick/onsubmit attributes in migrated HTML
