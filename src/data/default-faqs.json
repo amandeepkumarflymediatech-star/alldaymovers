@@ -1,0 +1,155 @@
+[
+  {
+    "question": "What is the recommended time to schedule a move?",
+    "answer": "To book your preferred date, it’s best to book 2-3 weeks ahead, especially in busy seasons like Summer. But, don’t worry, we always have space for last-minute requests.",
+    "category": "General",
+    "sortOrder": 1,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Can I get a free estimate online?",
+    "answer": "Yes, you can fill the online form to request for a free quote. We will analyze your requirements and provide you with a clear and affordable quote within 24 hours.",
+    "category": "General",
+    "sortOrder": 2,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Do you offer long-distance or inter-state moves?",
+    "answer": "Yes, we do! Whether you are moving to the next city or across state lines, we offer reliable moving services. We use modern logistics so you can track your transport throughout the process.",
+    "category": "General",
+    "sortOrder": 3,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "What is the average duration of the move?",
+    "answer": "The time required for the move depends upon different factors like distance, number of items, size of home or if any special service is taken. Local moves may take a few hours and Long-distance moves can take a day or more. You will get the time estimation with a free quote.",
+    "category": "General",
+    "sortOrder": 4,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Can I get help after my move is completed?",
+    "answer": "Yes, we provide after move support. If you have any queries or need any help like in unpacking, furniture placement etc. Feel free to contact us.",
+    "category": "General",
+    "sortOrder": 5,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Why should I hire a professional mover in Calgary rather than moving on my own?",
+    "answer": "If you hire a professional mover in Calgary, you can ensure the safety of your belongings in many ways, including packaging, transportation and unloading. It is ensured through trained staff and proper equipment.",
+    "category": "General",
+    "sortOrder": 6,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "How early should I book the service?",
+    "answer": "Well, for the best availability, it is recommended to book at least 2-4 weeks in advance. However, we also try to manage urgent or fast-minute moving requests whenever possible.",
+    "category": "General",
+    "sortOrder": 7,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Do you provide local services for short-distance movers?",
+    "answer": "Yes, our local mover services are available. It is designed to help you with relocation, whether within the city or in nearby areas.",
+    "category": "General",
+    "sortOrder": 8,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "How can I ensure safety in long-distance moving?",
+    "answer": "We ensure safety across all moving services. It becomes possible with GPS tracking. Professional packaging is key to success in long-distance moving.",
+    "category": "General",
+    "sortOrder": 9,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Can you help with packing and unpacking services during the move?",
+    "answer": "Absolutely, we provide high-quality material for professional packing, labelling and organised unpacking. It makes your move easier and faster to your destination.",
+    "category": "General",
+    "sortOrder": 10,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Is it possible to schedule office relocation services on weekends?",
+    "answer": "Yes, our office relocation services can be scheduled during weekends or after working hours. It avoids any disruption to your business operations.",
+    "category": "General",
+    "sortOrder": 11,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "What facilities are provided in storage services?",
+    "answer": "Our diverse storage facilities include climate control, surveillance systems, secure locks, and easy access units to keep your belongings safe and secure.",
+    "category": "General",
+    "sortOrder": 12,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Can you help in moving fragile items with extra safety?",
+    "answer": "Yes, our speciality moving services are designed for this. We specialise in moving fragile and valuable items. It includes artworks, antiques and electronics moved with extra safety.",
+    "category": "General",
+    "sortOrder": 13,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "How do moving services in Calgary calculate the service cost?",
+    "answer": "Affordable moving services in Calgary usually calculate the moving cost on the basis of distance, number of movers required and volume of the items. Additionally, it includes packing or storage.",
+    "category": "General",
+    "sortOrder": 14,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "Do you offer free moving quotes in Calgary?",
+    "answer": "Yes, we do provide free moving quotes, so that you can estimate the cost of the service. A free moving quote includes packing, transport, and labour costs. It is based on these factors. This includes distance, move date, and home size. It allows you to plan your move before the actual booking.",
+    "category": "General",
+    "sortOrder": 15,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "What is different in your eco-friendly moving services?",
+    "answer": "Our eco-friendly moving services contribute to reducing the carbon footprint. It is done by using recyclable packing material, reusable moving boxes and fuel-saving transportation. That’s how we generate less waste and help the environment.",
+    "category": "General",
+    "sortOrder": 16,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  },
+  {
+    "question": "What should I look for when choosing the best moving services in Calgary?",
+    "answer": "Customers should always check the experience of the company first, their licensing, transparent pricing, reviews and the wide range of services they provide. This will help you figure out the best moving company in Calgary.",
+    "category": "General",
+    "sortOrder": 17,
+    "showOnHome": true,
+    "showOnFaqPage": true,
+    "isActive": true
+  }
+]

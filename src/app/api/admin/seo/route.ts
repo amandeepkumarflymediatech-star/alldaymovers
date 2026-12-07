@@ -3,7 +3,11 @@ import { revalidatePath } from "next/cache";
 import type { RowDataPacket } from "mysql2";
 import { isAdminAuthenticated } from "@/lib/admin-auth";
 import { DatabaseConfigError, getPool, isDatabaseConfigured } from "@/lib/db";
-import { updatePageSeoInDb } from "@/lib/admin-content-db";
+import {
+  createPageSeoInDb,
+  deletePageFromDb,
+  updatePageSeoInDb,
+} from "@/lib/admin-content-db";
 import { getAllRoutes, getPageData, getPageDataAsync } from "@/lib/site-data";
 import type { PageSeo } from "@/types/site";
 
@@ -13,8 +17,6 @@ interface DbSeoRow extends RowDataPacket {
   page_type: string;
   title: string;
   description: string | null;
-  canonical: string | null;
-  seo_json: PageSeo | string;
 }
 
 export async function GET(request: NextRequest) {
@@ -40,7 +42,17 @@ export async function GET(request: NextRequest) {
   }
 
   const routes = getAllRoutes();
-  const bySlug = new Map(
+  const bySlug = new Map<
+    string,
+    {
+      slug: string;
+      route: string;
+      pageType: string;
+      title: string;
+      description: string;
+      source: "mysql" | "json";
+    }
+  >(
     routes.map((r) => [
       r.slug,
       {
@@ -49,6 +61,7 @@ export async function GET(request: NextRequest) {
         pageType: r.pageType,
         title: r.title,
         description: r.description,
+        source: "json" as const,
       },
     ])
   );
@@ -66,6 +79,7 @@ export async function GET(request: NextRequest) {
           pageType: r.page_type,
           title: r.title,
           description: r.description || "",
+          source: "mysql",
         });
       }
     } catch {
@@ -75,6 +89,61 @@ export async function GET(request: NextRequest) {
 
   const pages = [...bySlug.values()].sort((a, b) => a.route.localeCompare(b.route));
   return NextResponse.json({ success: true, pages });
+}
+
+export async function POST(request: NextRequest) {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ success: false, message: "Unauthorized" }, { status: 401 });
+  }
+
+  try {
+    const body = (await request.json()) as {
+      slug?: string;
+      route?: string;
+      pageType?: string;
+      seo?: PageSeo;
+    };
+
+    const slug = (body.slug || "").trim();
+    if (!slug || !body.seo || !body.seo.title?.trim()) {
+      return NextResponse.json(
+        { success: false, message: "Slug and Meta Title are required." },
+        { status: 400 }
+      );
+    }
+
+    const created = await createPageSeoInDb({
+      slug,
+      route: body.route || `/${slug}/`,
+      pageType: body.pageType || "core",
+      seo: body.seo,
+    });
+
+    revalidatePath(created.route);
+    revalidatePath("/sitemap.xml");
+
+    return NextResponse.json({
+      success: true,
+      slug: created.slug,
+      route: created.route,
+    });
+  } catch (error) {
+    console.error("[POST /api/admin/seo]", error);
+    if (error instanceof DatabaseConfigError) {
+      return NextResponse.json(
+        { success: false, message: error.message },
+        { status: 500 }
+      );
+    }
+    return NextResponse.json(
+      {
+        success: false,
+        message:
+          error instanceof Error ? error.message : "Failed to create SEO entry.",
+      },
+      { status: 400 }
+    );
+  }
 }
 
 export async function PUT(request: NextRequest) {
@@ -139,6 +208,48 @@ export async function PUT(request: NextRequest) {
     }
     return NextResponse.json(
       { success: false, message: "Failed to save SEO data." },
+      { status: 500 }
+    );
+  }
+}
+
+export async function DELETE(request: NextRequest) {
+  if (!(await isAdminAuthenticated())) {
+    return NextResponse.json({ success: false, message: "Unauthorized" }, { status: 401 });
+  }
+
+  try {
+    const slug = (request.nextUrl.searchParams.get("slug") || "").trim();
+    if (!slug) {
+      return NextResponse.json(
+        { success: false, message: "slug query parameter is required." },
+        { status: 400 }
+      );
+    }
+
+    const affected = await deletePageFromDb(slug);
+    if (affected === 0) {
+      return NextResponse.json(
+        { success: false, message: `No MySQL SEO record found for "${slug}".` },
+        { status: 404 }
+      );
+    }
+
+    const routeToRevalidate = slug === "index" ? "/" : `/${slug}/`;
+    revalidatePath(routeToRevalidate);
+    revalidatePath("/sitemap.xml");
+
+    return NextResponse.json({ success: true, slug });
+  } catch (error) {
+    console.error("[DELETE /api/admin/seo]", error);
+    if (error instanceof DatabaseConfigError) {
+      return NextResponse.json(
+        { success: false, message: error.message },
+        { status: 500 }
+      );
+    }
+    return NextResponse.json(
+      { success: false, message: "Failed to delete SEO entry." },
       { status: 500 }
     );
   }

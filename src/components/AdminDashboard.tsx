@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import dynamic from "next/dynamic";
 import type { PageSeo } from "@/types/site";
 import { Pagination } from "./Pagination";
 import {
@@ -10,7 +11,28 @@ import {
   showSuccessToast,
 } from "@/lib/swal";
 
-type TabKey = "blogs" | "seo" | "scripts" | "inquiries";
+const BlogCkEditor = dynamic(
+  () => import("./BlogCkEditor").then((m) => m.BlogCkEditor),
+  {
+    ssr: false,
+    loading: () => (
+      <div
+        style={{
+          padding: 20,
+          border: "1px solid #cbd5e1",
+          borderRadius: 8,
+          background: "#f8fafc",
+          color: "#64748b",
+          fontSize: 13.5,
+        }}
+      >
+        Loading rich text editor...
+      </div>
+    ),
+  }
+);
+
+type TabKey = "blogs" | "seo" | "faqs" | "scripts" | "inquiries";
 
 interface SessionState {
   loading: boolean;
@@ -39,6 +61,18 @@ interface SeoPageItem {
   pageType: string;
   title: string;
   description: string;
+  source?: "mysql" | "json";
+}
+
+interface FaqItemRow {
+  id: number;
+  question: string;
+  answer: string;
+  category: string;
+  sortOrder: number;
+  showOnHome: boolean;
+  showOnFaqPage: boolean;
+  isActive: boolean;
 }
 
 interface InquiryRow {
@@ -140,7 +174,11 @@ const TAB_META: Record<TabKey, { title: string; subtitle: string }> = {
   },
   seo: {
     title: "SEO Manager",
-    subtitle: "Edit meta tags, Open Graph, Twitter cards & JSON-LD across all pages",
+    subtitle: "Create, edit & manage meta tags, Open Graph, Twitter cards & JSON-LD",
+  },
+  faqs: {
+    title: "FAQs Manager",
+    subtitle: "Manage dynamic FAQ accordions for the Homepage and /faqs/ page",
   },
   scripts: {
     title: "Global Header & Footer Scripts",
@@ -195,7 +233,6 @@ export function AdminDashboard() {
   const [blogJsonLdText, setBlogJsonLdText] = useState("");
   const [savingBlog, setSavingBlog] = useState(false);
   const [uploadingImg, setUploadingImg] = useState(false);
-  const contentTextareaRef = useRef<HTMLTextAreaElement | null>(null);
 
   // SEO Manager state + pagination
   const [seoPages, setSeoPages] = useState<SeoPageItem[]>([]);
@@ -204,10 +241,30 @@ export function AdminDashboard() {
   const [seoPage, setSeoPage] = useState(1);
   const [seoPageSize, setSeoPageSize] = useState(10);
   const [selectedSeoSlug, setSelectedSeoSlug] = useState<string | null>(null);
+  const [seoCreateMode, setSeoCreateMode] = useState(false);
+  const [newSeoSlug, setNewSeoSlug] = useState("");
+  const [newSeoRoute, setNewSeoRoute] = useState("");
+  const [newSeoPageType, setNewSeoPageType] = useState("core");
   const [seoDraft, setSeoDraft] = useState<PageSeo | null>(null);
   const [seoJsonLdText, setSeoJsonLdText] = useState("[]");
   const [savingSeo, setSavingSeo] = useState(false);
   const seoEditorRef = useRef<HTMLDivElement | null>(null);
+
+  // FAQs state + pagination
+  const [faqs, setFaqs] = useState<FaqItemRow[]>([]);
+  const [faqSearch, setFaqSearch] = useState("");
+  const [faqPage, setFaqPage] = useState(1);
+  const [faqPageSize, setFaqPageSize] = useState(10);
+  const [showFaqEditor, setShowFaqEditor] = useState(false);
+  const [editingFaqId, setEditingFaqId] = useState<number | null>(null);
+  const [faqQuestion, setFaqQuestion] = useState("");
+  const [faqAnswer, setFaqAnswer] = useState("");
+  const [faqCategory, setFaqCategory] = useState("General");
+  const [faqSortOrder, setFaqSortOrder] = useState(0);
+  const [faqShowOnHome, setFaqShowOnHome] = useState(true);
+  const [faqShowOnFaqPage, setFaqShowOnFaqPage] = useState(true);
+  const [faqIsActive, setFaqIsActive] = useState(true);
+  const [savingFaq, setSavingFaq] = useState(false);
 
   // Global Scripts state + preset pagination
   const [globalHeadScripts, setGlobalHeadScripts] = useState("");
@@ -224,9 +281,10 @@ export function AdminDashboard() {
   const [inqPageSize, setInqPageSize] = useState(10);
 
   const loadAllData = useCallback(async () => {
-    const [blogsRes, seoRes, scriptsRes, inqRes] = await Promise.all([
+    const [blogsRes, seoRes, faqsRes, scriptsRes, inqRes] = await Promise.all([
       fetch("/api/admin/blogs/"),
       fetch("/api/admin/seo/"),
+      fetch("/api/admin/faqs/"),
       fetch("/api/admin/scripts/"),
       fetch("/api/admin/inquiries/"),
     ]);
@@ -238,6 +296,10 @@ export function AdminDashboard() {
     if (seoRes.ok) {
       const s = (await seoRes.json()) as { pages?: SeoPageItem[] };
       setSeoPages(s.pages || []);
+    }
+    if (faqsRes.ok) {
+      const f = (await faqsRes.json()) as { faqs?: FaqItemRow[] };
+      setFaqs(f.faqs || []);
     }
     if (scriptsRes.ok) {
       const sc = (await scriptsRes.json()) as {
@@ -414,19 +476,6 @@ export function AdminDashboard() {
     setShowBlogEditor(true);
   };
 
-  const insertHtmlTag = (snippet: string) => {
-    const ta = contentTextareaRef.current;
-    if (!ta) {
-      setBlogContentHtml((prev) => prev + "\n" + snippet);
-      return;
-    }
-    const start = ta.selectionStart;
-    const end = ta.selectionEnd;
-    setBlogContentHtml(
-      blogContentHtml.slice(0, start) + snippet + blogContentHtml.slice(end)
-    );
-  };
-
   const handleImageUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -545,6 +594,38 @@ export function AdminDashboard() {
   };
 
   // SEO Manager Actions
+  const openNewSeo = () => {
+    setSeoCreateMode(true);
+    setSelectedSeoSlug("__new__");
+    setNewSeoSlug("");
+    setNewSeoRoute("/");
+    setNewSeoPageType("core");
+    setSeoDraft({
+      title: "",
+      description: "",
+      canonical: "https://alldaymovers.ca/",
+      robots: "index, follow",
+      keywords: "",
+      openGraph: {
+        "og:title": "",
+        "og:description": "",
+        "og:image": "https://alldaymovers.ca/assets/images/logo.png",
+        "og:type": "website",
+      },
+      twitter: {
+        "twitter:card": "summary_large_image",
+        "twitter:image": "https://alldaymovers.ca/assets/images/logo.png",
+      },
+      jsonLd: [],
+    });
+    setSeoJsonLdText("[]");
+    if (window.innerWidth <= 1100) {
+      setTimeout(() => {
+        seoEditorRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 60);
+    }
+  };
+
   const openSeoEditor = async (slug: string) => {
     const res = await fetch(`/api/admin/seo/?slug=${encodeURIComponent(slug)}`);
     if (!res.ok) {
@@ -552,6 +633,7 @@ export function AdminDashboard() {
       return;
     }
     const data = (await res.json()) as { page: { slug: string; seo: PageSeo } };
+    setSeoCreateMode(false);
     setSelectedSeoSlug(slug);
     setSeoDraft(data.page.seo);
     setSeoJsonLdText(JSON.stringify(data.page.seo.jsonLd || [], null, 2));
@@ -586,13 +668,28 @@ export function AdminDashboard() {
         ...seoDraft,
         jsonLd: parsedJsonLd,
       };
+      const cleanSlug = seoCreateMode ? slugify(newSeoSlug) : selectedSeoSlug;
+      if (!cleanSlug) {
+        await showErrorAlert("Slug Required", "Please enter a valid URL slug.");
+        return;
+      }
       const res = await fetch("/api/admin/seo/", {
-        method: "PUT",
+        method: seoCreateMode ? "POST" : "PUT",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ slug: selectedSeoSlug, seo: updatedSeo }),
+        body: JSON.stringify(
+          seoCreateMode
+            ? {
+                slug: cleanSlug,
+                route: newSeoRoute.trim() || `/${cleanSlug}/`,
+                pageType: newSeoPageType,
+                seo: updatedSeo,
+              }
+            : { slug: cleanSlug, seo: updatedSeo }
+        ),
       });
       const data = (await res.json()) as {
         success?: boolean;
+        slug?: string;
         route?: string;
         message?: string;
       };
@@ -601,9 +698,122 @@ export function AdminDashboard() {
         return;
       }
       await loadAllData();
-      await showSuccessAlert("SEO Saved!", `Updated SEO metadata for ${data.route}`);
+      setSeoCreateMode(false);
+      setSelectedSeoSlug(data.slug || cleanSlug);
+      await showSuccessAlert(
+        seoCreateMode ? "SEO Entry Created!" : "SEO Saved!",
+        `Saved SEO metadata for ${data.route}`
+      );
     } finally {
       setSavingSeo(false);
+    }
+  };
+
+  const handleDeleteSeo = async (slug: string, route: string) => {
+    const confirmed = await showConfirmDialog({
+      title: `Delete SEO entry "${route}"?`,
+      text: "This removes the MySQL SEO record for this page (Seed JSON routes will revert to their built-in defaults).",
+      confirmText: "Yes, Delete",
+    });
+    if (!confirmed) return;
+
+    const res = await fetch(
+      `/api/admin/seo/?slug=${encodeURIComponent(slug)}`,
+      { method: "DELETE" }
+    );
+    const data = (await res.json()) as { success?: boolean; message?: string };
+    if (res.ok && data.success) {
+      if (selectedSeoSlug === slug) {
+        setSelectedSeoSlug(null);
+        setSeoDraft(null);
+      }
+      await loadAllData();
+      void showSuccessToast("SEO entry deleted", route);
+    } else {
+      await showErrorAlert(
+        "Delete Failed",
+        data.message || "Unable to delete SEO record."
+      );
+    }
+  };
+
+  // FAQs Actions
+  const openNewFaq = () => {
+    setEditingFaqId(null);
+    setFaqQuestion("");
+    setFaqAnswer("");
+    setFaqCategory("General");
+    setFaqSortOrder(faqs.length + 1);
+    setFaqShowOnHome(true);
+    setFaqShowOnFaqPage(true);
+    setFaqIsActive(true);
+    setShowFaqEditor(true);
+  };
+
+  const openEditFaq = (faq: FaqItemRow) => {
+    setEditingFaqId(faq.id);
+    setFaqQuestion(faq.question);
+    setFaqAnswer(faq.answer);
+    setFaqCategory(faq.category || "General");
+    setFaqSortOrder(faq.sortOrder ?? 0);
+    setFaqShowOnHome(faq.showOnHome);
+    setFaqShowOnFaqPage(faq.showOnFaqPage);
+    setFaqIsActive(faq.isActive);
+    setShowFaqEditor(true);
+  };
+
+  const handleSaveFaq = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSavingFaq(true);
+    try {
+      const payload = {
+        id: editingFaqId ?? undefined,
+        question: faqQuestion,
+        answer: faqAnswer,
+        category: faqCategory,
+        sortOrder: Number(faqSortOrder) || 0,
+        showOnHome: faqShowOnHome,
+        showOnFaqPage: faqShowOnFaqPage,
+        isActive: faqIsActive,
+      };
+      const res = await fetch("/api/admin/faqs/", {
+        method: editingFaqId !== null ? "PUT" : "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = (await res.json()) as { success?: boolean; message?: string };
+      if (!res.ok || !data.success) {
+        await showErrorAlert("Save Failed", data.message || "Failed to save FAQ.");
+        return;
+      }
+      await loadAllData();
+      setShowFaqEditor(false);
+      await showSuccessAlert(
+        editingFaqId !== null ? "FAQ Updated!" : "FAQ Created!",
+        "Changes are now live on the website."
+      );
+    } finally {
+      setSavingFaq(false);
+    }
+  };
+
+  const handleDeleteFaq = async (faq: FaqItemRow) => {
+    const confirmed = await showConfirmDialog({
+      title: "Delete this FAQ?",
+      text: faq.question,
+      confirmText: "Yes, Delete",
+    });
+    if (!confirmed) return;
+
+    const res = await fetch(`/api/admin/faqs/?id=${faq.id}`, {
+      method: "DELETE",
+    });
+    const data = (await res.json()) as { success?: boolean; message?: string };
+    if (res.ok && data.success) {
+      await loadAllData();
+      void showSuccessToast("FAQ deleted", `Removed FAQ #${faq.id}`);
+    } else {
+      await showErrorAlert("Delete Failed", data.message || "Unable to delete FAQ.");
     }
   };
 
@@ -696,6 +906,22 @@ export function AdminDashboard() {
     const start = (seoPage - 1) * seoPageSize;
     return filteredSeoPages.slice(start, start + seoPageSize);
   }, [filteredSeoPages, seoPage, seoPageSize]);
+
+  const filteredFaqs = useMemo(() => {
+    const q = faqSearch.toLowerCase().trim();
+    if (!q) return faqs;
+    return faqs.filter(
+      (f) =>
+        f.question.toLowerCase().includes(q) ||
+        f.answer.toLowerCase().includes(q) ||
+        (f.category || "").toLowerCase().includes(q)
+    );
+  }, [faqs, faqSearch]);
+
+  const paginatedFaqs = useMemo(() => {
+    const start = (faqPage - 1) * faqPageSize;
+    return filteredFaqs.slice(start, start + faqPageSize);
+  }, [filteredFaqs, faqPage, faqPageSize]);
 
   const paginatedPresets = useMemo(() => {
     const start = (scriptPresetPage - 1) * scriptPresetPageSize;
@@ -853,6 +1079,22 @@ export function AdminDashboard() {
 
             <button
               type="button"
+              className={`adm-nav-item${activeTab === "faqs" ? " active" : ""}`}
+              onClick={() => switchTab("faqs")}
+            >
+              <span className="adm-nav-item-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+                  <circle cx="12" cy="12" r="10" />
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+                  <line x1="12" y1="17" x2="12.01" y2="17" />
+                </svg>
+                <span>FAQs</span>
+              </span>
+              <span className="adm-nav-count">{faqs.length}</span>
+            </button>
+
+            <button
+              type="button"
               className={`adm-nav-item${activeTab === "scripts" ? " active" : ""}`}
               onClick={() => switchTab("scripts")}
             >
@@ -937,6 +1179,24 @@ export function AdminDashboard() {
                 onClick={openNewBlog}
               >
                 + New Blog
+              </button>
+            )}
+            {activeTab === "seo" && (
+              <button
+                type="button"
+                className="adm-btn adm-btn-primary adm-hide-sm"
+                onClick={openNewSeo}
+              >
+                + Add SEO Entry
+              </button>
+            )}
+            {activeTab === "faqs" && !showFaqEditor && (
+              <button
+                type="button"
+                className="adm-btn adm-btn-primary adm-hide-sm"
+                onClick={openNewFaq}
+              >
+                + Add FAQ
               </button>
             )}
             <a
@@ -1237,60 +1497,10 @@ export function AdminDashboard() {
                     </div>
 
                     {!blogPreviewMode ? (
-                      <>
-                        <div className="adm-toolbar">
-                          <button
-                            type="button"
-                            onClick={() => insertHtmlTag("<h2>Section Heading</h2>\n")}
-                          >
-                            + H2
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => insertHtmlTag("<h3>Subheading</h3>\n")}
-                          >
-                            + H3
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => insertHtmlTag("<p>Paragraph text</p>\n")}
-                          >
-                            + Paragraph
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() => insertHtmlTag("<strong>Bold text</strong>")}
-                          >
-                            + Bold
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() =>
-                              insertHtmlTag(
-                                "<ul>\n  <li>Item 1</li>\n  <li>Item 2</li>\n</ul>\n"
-                              )
-                            }
-                          >
-                            + List
-                          </button>
-                          <button
-                            type="button"
-                            onClick={() =>
-                              insertHtmlTag('<a href="/contact-us/">Get a Free Quote</a>')
-                            }
-                          >
-                            + Link
-                          </button>
-                        </div>
-                        <textarea
-                          ref={contentTextareaRef}
-                          rows={12}
-                          className="code"
-                          value={blogContentHtml}
-                          onChange={(e) => setBlogContentHtml(e.target.value)}
-                          required
-                        />
-                      </>
+                      <BlogCkEditor
+                        value={blogContentHtml}
+                        onChange={setBlogContentHtml}
+                      />
                     ) : (
                       <div
                         className="adm-preview-box"
@@ -1457,6 +1667,15 @@ export function AdminDashboard() {
                     <option value="location">Locations</option>
                     <option value="blog-post">Blog Posts</option>
                   </select>
+                  <div className="adm-filter-actions">
+                    <button
+                      type="button"
+                      className="adm-btn adm-btn-primary"
+                      onClick={openNewSeo}
+                    >
+                      + Add SEO Entry
+                    </button>
+                  </div>
                 </div>
 
                 <div className="adm-table-wrap">
@@ -1491,9 +1710,20 @@ export function AdminDashboard() {
                               </div>
                             </td>
                             <td data-label="Type">
-                              <span className="adm-badge adm-badge-blue">
-                                {p.pageType}
-                              </span>
+                              <div style={{ display: "flex", gap: 6, flexWrap: "wrap" }}>
+                                <span className="adm-badge adm-badge-blue">
+                                  {p.pageType}
+                                </span>
+                                <span
+                                  className={`adm-badge ${
+                                    p.source === "mysql"
+                                      ? "adm-badge-green"
+                                      : "adm-badge-gray"
+                                  }`}
+                                >
+                                  {p.source === "mysql" ? "MySQL" : "Seed JSON"}
+                                </span>
+                              </div>
                             </td>
                             <td data-label="Actions">
                               <div className="adm-action-group">
@@ -1522,6 +1752,22 @@ export function AdminDashboard() {
                                     <circle cx="12" cy="12" r="3" />
                                   </svg>
                                 </a>
+                                {p.source === "mysql" && (
+                                  <button
+                                    type="button"
+                                    className="adm-icon-btn adm-icon-delete"
+                                    title="Delete MySQL SEO Entry"
+                                    aria-label={`Delete SEO for ${p.route}`}
+                                    onClick={() => void handleDeleteSeo(p.slug, p.route)}
+                                  >
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                                      <polyline points="3 6 5 6 21 6" />
+                                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                                      <line x1="10" y1="11" x2="10" y2="17" />
+                                      <line x1="14" y1="11" x2="14" y2="17" />
+                                    </svg>
+                                  </button>
+                                )}
                               </div>
                             </td>
                           </tr>
@@ -1558,9 +1804,80 @@ export function AdminDashboard() {
                   </div>
                 ) : (
                   <form onSubmit={handleSaveSeo}>
-                    <h3 style={{ margin: "0 0 14px", fontSize: 18 }}>
-                      SEO Settings: <code>{selectedSeoSlug}</code>
-                    </h3>
+                    <div
+                      style={{
+                        display: "flex",
+                        justifyContent: "space-between",
+                        alignItems: "center",
+                        gap: 10,
+                        flexWrap: "wrap",
+                        marginBottom: 14,
+                      }}
+                    >
+                      <h3 style={{ margin: 0, fontSize: 18 }}>
+                        {seoCreateMode ? (
+                          "Create New Page SEO Entry"
+                        ) : (
+                          <>
+                            SEO Settings: <code>{selectedSeoSlug}</code>
+                          </>
+                        )}
+                      </h3>
+                      <button
+                        type="button"
+                        className="adm-btn adm-btn-secondary"
+                        style={{ padding: "5px 12px", fontSize: 12.5 }}
+                        onClick={() => {
+                          setSeoCreateMode(false);
+                          setSelectedSeoSlug(null);
+                          setSeoDraft(null);
+                        }}
+                      >
+                        Close
+                      </button>
+                    </div>
+
+                    {seoCreateMode && (
+                      <div className="adm-grid-2">
+                        <div className="adm-field">
+                          <label>URL Slug *</label>
+                          <input
+                            type="text"
+                            value={newSeoSlug}
+                            onChange={(e) => {
+                              const raw = e.target.value;
+                              setNewSeoSlug(raw);
+                              const clean = slugify(raw);
+                              if (clean) {
+                                setNewSeoRoute(`/${clean}/`);
+                                setSeoDraft((prev) =>
+                                  prev
+                                    ? {
+                                        ...prev,
+                                        canonical: `https://alldaymovers.ca/${clean}/`,
+                                      }
+                                    : prev
+                                );
+                              }
+                            }}
+                            placeholder="e.g. moving-in-calgary"
+                            required
+                          />
+                        </div>
+                        <div className="adm-field">
+                          <label>Page Type</label>
+                          <select
+                            value={newSeoPageType}
+                            onChange={(e) => setNewSeoPageType(e.target.value)}
+                          >
+                            <option value="core">Core</option>
+                            <option value="service">Service</option>
+                            <option value="location">Location</option>
+                            <option value="blog-post">Blog Post</option>
+                          </select>
+                        </div>
+                      </div>
+                    )}
 
                     <div className="adm-field">
                       <label>Meta Title ({seoDraft.title.length} chars)</label>
@@ -1729,13 +2046,35 @@ export function AdminDashboard() {
                       />
                     </div>
 
-                    <button
-                      type="submit"
-                      className="adm-btn adm-btn-primary"
-                      disabled={savingSeo}
-                    >
-                      {savingSeo ? "Saving SEO..." : "Save SEO Metadata to MySQL"}
-                    </button>
+                    <div className="adm-btn-group">
+                      <button
+                        type="submit"
+                        className="adm-btn adm-btn-primary"
+                        disabled={savingSeo}
+                      >
+                        {savingSeo
+                          ? "Saving SEO..."
+                          : seoCreateMode
+                            ? "Create SEO Entry in MySQL"
+                            : "Save SEO Metadata to MySQL"}
+                      </button>
+                      {!seoCreateMode &&
+                        seoPages.find((p) => p.slug === selectedSeoSlug)?.source ===
+                          "mysql" && (
+                          <button
+                            type="button"
+                            className="adm-btn adm-btn-danger"
+                            onClick={() => {
+                              const row = seoPages.find(
+                                (p) => p.slug === selectedSeoSlug
+                              );
+                              if (row) void handleDeleteSeo(row.slug, row.route);
+                            }}
+                          >
+                            Delete MySQL Record
+                          </button>
+                        )}
+                    </div>
                   </form>
                 )}
               </div>
@@ -2020,6 +2359,337 @@ export function AdminDashboard() {
                   setInqPage(1);
                 }}
               />
+            </div>
+          )}
+
+          {/* ============================================================
+              TAB 5: FAQs MANAGER (CRUD + PAGINATION)
+              ============================================================ */}
+          {activeTab === "faqs" && (
+            <div className="adm-card">
+              {!showFaqEditor ? (
+                <>
+                  <div className="adm-filter-bar">
+                    <input
+                      type="search"
+                      className="adm-filter-input"
+                      placeholder="Search FAQs by question, answer, or category..."
+                      value={faqSearch}
+                      onChange={(e) => {
+                        setFaqSearch(e.target.value);
+                        setFaqPage(1);
+                      }}
+                    />
+                    <div className="adm-filter-actions">
+                      <button
+                        type="button"
+                        className="adm-btn adm-btn-primary"
+                        onClick={openNewFaq}
+                      >
+                        + Add FAQ
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="adm-table-wrap">
+                    <table className="adm-table">
+                      <thead>
+                        <tr>
+                          <th>Order</th>
+                          <th>Question &amp; Answer</th>
+                          <th>Category</th>
+                          <th>Visibility</th>
+                          <th>Actions</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {paginatedFaqs.length === 0 ? (
+                          <tr>
+                            <td
+                              colSpan={5}
+                              className="adm-empty-cell"
+                              style={{
+                                textAlign: "center",
+                                color: "#64748b",
+                                padding: 28,
+                              }}
+                            >
+                              No matching FAQs found.
+                            </td>
+                          </tr>
+                        ) : (
+                          paginatedFaqs.map((faq) => (
+                            <tr key={faq.id}>
+                              <td data-label="Order">
+                                <span className="adm-badge adm-badge-gray">
+                                  #{faq.sortOrder}
+                                </span>
+                              </td>
+                              <td data-label="Question">
+                                <div style={{ fontWeight: 700, marginBottom: 4 }}>
+                                  {faq.question}
+                                </div>
+                                <div
+                                  style={{
+                                    fontSize: 12.5,
+                                    color: "#475569",
+                                    maxWidth: 520,
+                                  }}
+                                >
+                                  {faq.answer.length > 150
+                                    ? `${faq.answer.slice(0, 150)}...`
+                                    : faq.answer}
+                                </div>
+                              </td>
+                              <td data-label="Category">
+                                <span className="adm-badge adm-badge-gold">
+                                  {faq.category}
+                                </span>
+                              </td>
+                              <td data-label="Visibility">
+                                <div
+                                  style={{
+                                    display: "flex",
+                                    gap: 6,
+                                    flexWrap: "wrap",
+                                  }}
+                                >
+                                  <span
+                                    className={`adm-badge ${
+                                      faq.isActive
+                                        ? "adm-badge-green"
+                                        : "adm-badge-gray"
+                                    }`}
+                                  >
+                                    {faq.isActive ? "Active" : "Hidden"}
+                                  </span>
+                                  {faq.showOnHome && (
+                                    <span className="adm-badge adm-badge-blue">
+                                      Home
+                                    </span>
+                                  )}
+                                  {faq.showOnFaqPage && (
+                                    <span className="adm-badge adm-badge-blue">
+                                      /faqs/
+                                    </span>
+                                  )}
+                                </div>
+                              </td>
+                              <td data-label="Actions">
+                                <div className="adm-action-group">
+                                  <button
+                                    type="button"
+                                    className="adm-icon-btn adm-icon-edit"
+                                    title="Edit FAQ"
+                                    aria-label={`Edit FAQ ${faq.id}`}
+                                    onClick={() => openEditFaq(faq)}
+                                  >
+                                    <svg
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      strokeWidth="2"
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
+                                    >
+                                      <path d="M12 20h9" />
+                                      <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+                                    </svg>
+                                  </button>
+                                  <button
+                                    type="button"
+                                    className="adm-icon-btn adm-icon-delete"
+                                    title="Delete FAQ"
+                                    aria-label={`Delete FAQ ${faq.id}`}
+                                    onClick={() => void handleDeleteFaq(faq)}
+                                  >
+                                    <svg
+                                      viewBox="0 0 24 24"
+                                      fill="none"
+                                      stroke="currentColor"
+                                      strokeWidth="2"
+                                      strokeLinecap="round"
+                                      strokeLinejoin="round"
+                                    >
+                                      <polyline points="3 6 5 6 21 6" />
+                                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                                      <line x1="10" y1="11" x2="10" y2="17" />
+                                      <line x1="14" y1="11" x2="14" y2="17" />
+                                    </svg>
+                                  </button>
+                                </div>
+                              </td>
+                            </tr>
+                          ))
+                        )}
+                      </tbody>
+                    </table>
+                  </div>
+
+                  <Pagination
+                    currentPage={faqPage}
+                    totalItems={filteredFaqs.length}
+                    pageSize={faqPageSize}
+                    onPageChange={setFaqPage}
+                    onPageSizeChange={(size) => {
+                      setFaqPageSize(size);
+                      setFaqPage(1);
+                    }}
+                  />
+                </>
+              ) : (
+                <form onSubmit={handleSaveFaq}>
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      marginBottom: 18,
+                      flexWrap: "wrap",
+                      gap: 10,
+                    }}
+                  >
+                    <h3 style={{ margin: 0, fontSize: 19 }}>
+                      {editingFaqId !== null
+                        ? `Edit FAQ #${editingFaqId}`
+                        : "Create New FAQ"}
+                    </h3>
+                    <button
+                      type="button"
+                      className="adm-btn adm-btn-secondary"
+                      onClick={() => setShowFaqEditor(false)}
+                    >
+                      &larr; Back to FAQs List
+                    </button>
+                  </div>
+
+                  <div className="adm-field">
+                    <label>Question *</label>
+                    <input
+                      type="text"
+                      value={faqQuestion}
+                      onChange={(e) => setFaqQuestion(e.target.value)}
+                      placeholder="e.g. How far in advance should I book movers in Calgary?"
+                      required
+                    />
+                  </div>
+
+                  <div className="adm-field">
+                    <label>Answer *</label>
+                    <textarea
+                      rows={5}
+                      value={faqAnswer}
+                      onChange={(e) => setFaqAnswer(e.target.value)}
+                      placeholder="Write a clear, helpful answer..."
+                      required
+                    />
+                  </div>
+
+                  <div className="adm-grid-2">
+                    <div className="adm-field">
+                      <label>Category</label>
+                      <input
+                        type="text"
+                        value={faqCategory}
+                        onChange={(e) => setFaqCategory(e.target.value)}
+                        placeholder="General, Pricing, Packing, Booking..."
+                      />
+                    </div>
+                    <div className="adm-field">
+                      <label>Display Sort Order</label>
+                      <input
+                        type="number"
+                        value={faqSortOrder}
+                        onChange={(e) =>
+                          setFaqSortOrder(Number(e.target.value) || 0)
+                        }
+                      />
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      display: "flex",
+                      gap: 20,
+                      flexWrap: "wrap",
+                      marginBottom: 18,
+                    }}
+                  >
+                    <label
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 8,
+                        fontSize: 13.5,
+                        fontWeight: 600,
+                        cursor: "pointer",
+                      }}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={faqIsActive}
+                        onChange={(e) => setFaqIsActive(e.target.checked)}
+                      />
+                      Active (Visible on Site)
+                    </label>
+                    <label
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 8,
+                        fontSize: 13.5,
+                        fontWeight: 600,
+                        cursor: "pointer",
+                      }}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={faqShowOnHome}
+                        onChange={(e) => setFaqShowOnHome(e.target.checked)}
+                      />
+                      Show on Homepage (#faqs)
+                    </label>
+                    <label
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 8,
+                        fontSize: 13.5,
+                        fontWeight: 600,
+                        cursor: "pointer",
+                      }}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={faqShowOnFaqPage}
+                        onChange={(e) => setFaqShowOnFaqPage(e.target.checked)}
+                      />
+                      Show on /faqs/ Page
+                    </label>
+                  </div>
+
+                  <div className="adm-btn-group">
+                    <button
+                      type="submit"
+                      className="adm-btn adm-btn-primary"
+                      disabled={savingFaq}
+                    >
+                      {savingFaq
+                        ? "Saving to MySQL..."
+                        : editingFaqId !== null
+                          ? "Save FAQ Changes"
+                          : "Create FAQ in MySQL"}
+                    </button>
+                    <button
+                      type="button"
+                      className="adm-btn adm-btn-secondary"
+                      onClick={() => setShowFaqEditor(false)}
+                    >
+                      Cancel
+                    </button>
+                  </div>
+                </form>
+              )}
             </div>
           )}
         </div>

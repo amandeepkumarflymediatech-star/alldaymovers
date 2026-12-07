@@ -538,3 +538,75 @@ export async function updatePageSeoInDb(
     throw new Error(`Page "${slug}" not found in database.`);
   }
 }
+
+export async function createPageSeoInDb(input: {
+  slug: string;
+  route: string;
+  pageType: string;
+  seo: PageSeo;
+}): Promise<{ slug: string; route: string }> {
+  await ensureContentTables();
+  const pool = getPool();
+
+  const cleanSlug =
+    input.slug
+      .toLowerCase()
+      .trim()
+      .replace(/^\/+|\/+$/g, "")
+      .replace(/[^a-z0-9-]+/g, "-")
+      .replace(/-{2,}/g, "-") || "index";
+
+  const cleanRoute =
+    input.route.trim() ||
+    (cleanSlug === "index" ? "/" : `/${cleanSlug}/`);
+  const normalizedRoute = cleanRoute.startsWith("/")
+    ? cleanRoute
+    : `/${cleanRoute}`;
+  const url = `https://alldaymovers.ca${normalizedRoute}`;
+  const pageType = input.pageType?.trim() || "core";
+
+  const [existing] = await pool.execute<RowDataPacket[]>(
+    `SELECT slug FROM pages WHERE slug = ? LIMIT 1`,
+    [cleanSlug]
+  );
+  if (existing.length > 0) {
+    throw new Error(`A page with slug "${cleanSlug}" already exists. Use Edit instead.`);
+  }
+
+  await pool.execute(
+    `INSERT INTO pages (
+      slug, route, url, page_type, title, description, canonical, h1,
+      main_id, main_class, is_main_wrapper,
+      seo_json, stylesheets_json, scripts_json, inline_styles_json, inline_scripts_json,
+      body_html, lastmod, priority, changefreq
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'mainContent', NULL, 1, ?, '[]', '[]', '[]', '[]', ?, ?, 0.80, 'weekly')`,
+    [
+      cleanSlug,
+      normalizedRoute,
+      url,
+      pageType,
+      input.seo.title,
+      input.seo.description || null,
+      input.seo.canonical || url,
+      input.seo.title,
+      JSON.stringify({
+        ...input.seo,
+        canonical: input.seo.canonical || url,
+      }),
+      `<section style="padding: 80px 0;"><div class="site-container"><h1>${escapeHtml(input.seo.title)}</h1><p>${escapeHtml(input.seo.description || "")}</p></div></section>`,
+      new Date().toISOString().split("T")[0],
+    ]
+  );
+
+  return { slug: cleanSlug, route: normalizedRoute };
+}
+
+export async function deletePageFromDb(slug: string): Promise<number> {
+  await ensureContentTables();
+  const pool = getPool();
+  const [res] = await pool.execute<RowDataPacket[] & { affectedRows?: number }>(
+    `DELETE FROM pages WHERE slug = ?`,
+    [slug]
+  );
+  return Number((res as unknown as { affectedRows?: number }).affectedRows || 0);
+}

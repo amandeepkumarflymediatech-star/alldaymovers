@@ -195,9 +195,34 @@ async function main() {
     );
   }
 
+  let faqsSeeded = 0;
+  const defaultFaqsPath = path.join(dataRoot, "default-faqs.json");
+  if (fs.existsSync(defaultFaqsPath)) {
+    const [cntRows] = await conn.query("SELECT COUNT(*) AS cnt FROM faqs");
+    if (Number(cntRows[0]?.cnt || 0) === 0) {
+      const defaultFaqs = JSON.parse(fs.readFileSync(defaultFaqsPath, "utf8"));
+      for (const f of defaultFaqs) {
+        await conn.execute(
+          `INSERT INTO faqs (question, answer, category, sort_order, show_on_home, show_on_faq_page, is_active)
+           VALUES (?, ?, ?, ?, ?, ?, ?)`,
+          [
+            f.question,
+            f.answer,
+            f.category || "General",
+            f.sortOrder ?? 0,
+            f.showOnHome === false ? 0 : 1,
+            f.showOnFaqPage === false ? 0 : 1,
+            f.isActive === false ? 0 : 1,
+          ]
+        );
+        faqsSeeded++;
+      }
+    }
+  }
+
   await conn.end();
   console.log(
-    `Seeded MySQL successfully: ${pagesCount} pages, ${locations.length} locations, ${blogPosts.length} blog posts.`
+    `Seeded MySQL successfully: ${pagesCount} pages, ${locations.length} locations, ${blogPosts.length} blog posts, ${faqsSeeded} new FAQs.`
   );
 }
 

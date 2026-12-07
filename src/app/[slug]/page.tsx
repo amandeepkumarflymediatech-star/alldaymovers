@@ -6,8 +6,11 @@ import {
   getAllRoutes,
   getPageDataAsync,
 } from "@/lib/site-data";
+import { applyDynamicFaqsToPage } from "@/lib/faqs-db";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
 import { JsonLd } from "@/components/JsonLd";
+
+export const dynamic = "force-dynamic";
 
 const DEDICATED_SLUGS = new Set(["index", "blog", "locations"]);
 
@@ -38,11 +41,14 @@ export default async function DynamicSitePage({
   if (slug.includes(".")) {
     notFound();
   }
-  const page = await getPageDataAsync(slug);
+  const rawPage = await getPageDataAsync(slug);
 
-  if (!page) {
+  if (!rawPage) {
     notFound();
   }
+
+  const page =
+    slug === "faqs" ? await applyDynamicFaqsToPage(rawPage, "faqs") : rawPage;
 
   return (
     <>
