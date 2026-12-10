@@ -22,6 +22,8 @@ declare global {
     selectChestType?: (el: HTMLElement, moveType: string) => void;
     selectLangdonType?: (el: HTMLElement, moveType: string) => void;
     selectStrathType?: (el: HTMLElement, moveType: string) => void;
+    __bootLongDistance?: () => void;
+    __bootLocationPages?: () => void;
     turnstile?: {
       render: (
         container: HTMLElement,
@@ -554,10 +556,17 @@ export function PageContentRenderer({ page }: { page: PageData }) {
     root.addEventListener("click", onLinkClick);
     cleanups.push(() => root.removeEventListener("click", onLinkClick));
 
-    // 8. Execute page-specific external scripts (location-pages.js, long-distance-landing.js) and gallery IIFE inline scripts
+    // 8. Guarantee reveal visibility & execute page-specific external scripts + gallery IIFE inline scripts
+    const forceRevealAll = () => {
+      root.querySelectorAll(".adm-reveal").forEach((el) => el.classList.add("adm-active"));
+      root.querySelectorAll(".loc-reveal").forEach((el) => el.classList.add("loc-active"));
+    };
+    forceRevealAll();
+
     const injectedNodes: HTMLElement[] = [];
 
     const runInlineWidgets = () => {
+      forceRevealAll();
       for (const code of page.inlineScripts || []) {
         // Only run self-contained IIFE widget scripts (like the service gallery slider);
         // blog TOC/progress and location select*Type functions are already handled cleanly above.
@@ -573,20 +582,63 @@ export function PageContentRenderer({ page }: { page: PageData }) {
       }
     };
 
-    if (page.scripts && page.scripts.length > 0) {
-      let loaded = 0;
-      for (const src of page.scripts) {
-        const s = document.createElement("script");
-        s.src = `${src}?v=${encodeURIComponent(page.slug)}`;
-        s.async = false;
-        s.onload = () => {
-          loaded++;
-          if (loaded === page.scripts.length) {
-            runInlineWidgets();
+    const triggerLoadedScriptBoot = (src: string) => {
+      if (src.includes("long-distance-landing.js") && window.__bootLongDistance) {
+        window.__bootLongDistance();
+      } else if (src.includes("location-pages.js") && window.__bootLocationPages) {
+        window.__bootLocationPages();
+      }
+    };
+
+    const scripts = page.scripts || [];
+    if (scripts.length > 0) {
+      let pending = 0;
+      const onReady = () => {
+        pending--;
+        if (pending <= 0) {
+          runInlineWidgets();
+        }
+      };
+
+      for (const src of scripts) {
+        const existing = document.querySelector<HTMLScriptElement>(
+          `script[data-adm-page-script="${src}"]`
+        );
+        if (existing) {
+          if (existing.getAttribute("data-loaded") === "true") {
+            triggerLoadedScriptBoot(src);
+          } else {
+            pending++;
+            const onExistingLoad = () => {
+              triggerLoadedScriptBoot(src);
+              onReady();
+            };
+            existing.addEventListener("load", onExistingLoad, { once: true });
+            existing.addEventListener("error", onReady, { once: true });
           }
-        };
+          continue;
+        }
+
+        pending++;
+        const s = document.createElement("script");
+        s.src = src;
+        s.async = false;
+        s.setAttribute("data-adm-page-script", src);
+        s.addEventListener(
+          "load",
+          () => {
+            s.setAttribute("data-loaded", "true");
+            triggerLoadedScriptBoot(src);
+            onReady();
+          },
+          { once: true }
+        );
+        s.addEventListener("error", onReady, { once: true });
         document.body.appendChild(s);
-        injectedNodes.push(s);
+      }
+
+      if (pending === 0) {
+        runInlineWidgets();
       }
     } else {
       runInlineWidgets();
@@ -605,10 +657,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
       ))}
 
       {page.inlineStyles.map((css, idx) => (
-        <style key={idx} dangerouslySetInnerHTML={{ __html: css }} />
+        <style key={`${page.slug}-${idx}`} dangerouslySetInnerHTML={{ __html: css }} />
       ))}
 
-      <div ref={containerRef}>
+      <div ref={containerRef} key={page.slug}>
         {page.isMainWrapper ? (
           <main
             id={page.mainId || undefined}

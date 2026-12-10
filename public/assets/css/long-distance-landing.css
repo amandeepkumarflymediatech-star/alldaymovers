@@ -816,9 +816,9 @@
 }
 
 .adm-reveal {
-    opacity: 0;
-    transform: translateY(24px);
-    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.45s ease-out, transform 0.45s ease-out;
 }
 
 .adm-reveal.adm-active {
@@ -931,5 +931,123 @@
     cursor: pointer;
     transition: all 0.3s ease;
     padding: 0;
+}
+
+/* ==========================================
+   All-Device Responsive Hardening (Tablet & Mobile)
+   ========================================== */
+.adm-hero-grid > *,
+.adm-offer-grid > *,
+.adm-two-col-grid > *,
+.adm-two-col-unequal > * {
+    min-width: 0;
+}
+
+@media (max-width: 991px) {
+    .adm-hero-bg {
+        padding: 48px 0 56px;
+    }
+
+    .adm-section-light,
+    .adm-section-slate,
+    .adm-section-dark,
+    .adm-carousel-section {
+        padding: 54px 0;
+    }
+
+    .adm-glass-card {
+        padding: 24px 20px;
+        border-radius: 18px;
+    }
+
+    .adm-carousel-outer {
+        padding: 0 42px;
+    }
+}
+
+@media (max-width: 640px) {
+    .adm-hero-bg {
+        padding: 36px 0 44px;
+    }
+
+    .adm-hero-title {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .adm-hero-lead {
+        font-size: 15.5px;
+    }
+
+    .adm-hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .adm-btn-gold,
+    .adm-btn-ghost {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .adm-section-light,
+    .adm-section-slate,
+    .adm-section-dark,
+    .adm-carousel-section {
+        padding: 42px 0;
+    }
+
+    .adm-section-h2 {
+        font-size: 28px;
+    }
+
+    .adm-glass-card {
+        padding: 20px 16px;
+    }
+
+    .adm-carousel-outer {
+        padding: 0 34px;
+    }
+
+    .adm-carousel-box {
+        padding: 10px;
+        border-radius: 16px;
+    }
+
+    .adm-carousel-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .adm-carousel-slide img {
+        height: 220px;
+    }
+
+    .adm-cta-banner {
+        padding: 48px 16px;
+    }
+
+    .adm-cta-title {
+        font-size: 28px;
+    }
+
+    .adm-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .adm-cta-buttons a,
+    .adm-cta-buttons button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 440px) {
+    .adm-move-types-grid {
+        grid-template-columns: 1fr;
+    }
 }
 

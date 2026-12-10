@@ -65,6 +65,8 @@
 html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 body {
@@ -75,7 +77,8 @@ body {
     background-color: var(--off-white);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    overflow-x: hidden;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -658,6 +661,7 @@ button, input, select, textarea {
     top: 100%;
     left: 0;
     width: 760px;
+    max-width: calc(100vw - 32px);
     background-color: var(--white);
     border-radius: 0 0 var(--radius-lg) var(--radius-lg);
     box-shadow: var(--shadow-lg);
@@ -4226,6 +4230,168 @@ button, input, select, textarea {
 @media (max-width: 640px) {
     #footerMapSection .footer-map-frame iframe {
         height: 220px;
+    }
+}
+
+/* ==========================================================================
+   GLOBAL ALL-DEVICE RESPONSIVE HARDENING (MOBILE, TABLET, LAPTOP)
+   ========================================================================== */
+.hero-grid > *,
+.contact-page-grid > *,
+.service-page-layout > *,
+.footer-grid > * {
+    min-width: 0;
+}
+
+@media (max-width: 1180px) and (min-width: 992px) {
+    .nav-link {
+        padding: 16px 12px;
+        font-size: 13px;
+    }
+
+    .nav-link::after {
+        left: 12px;
+        right: 12px;
+    }
+
+    .nav-call-banner {
+        padding: 6px 10px;
+        font-size: 12px;
+    }
+
+    .service-page-layout {
+        grid-template-columns: minmax(0, 1fr) 310px;
+        gap: 32px;
+    }
+
+    .service-page-layout.layout-sidebar-left {
+        grid-template-columns: 310px minmax(0, 1fr);
+    }
+}
+
+@media (max-width: 991px) {
+    .hero-showcase {
+        padding: 42px 0 56px;
+    }
+
+    .service-content-section {
+        padding: 50px 0 60px;
+    }
+
+    .page-hero-banner {
+        padding: 48px 0 46px;
+    }
+
+    .pre-footer-banner {
+        padding: 36px 0;
+    }
+
+    .pre-footer-content h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 640px) {
+    .site-container {
+        padding: 0 16px;
+    }
+
+    .hero-showcase {
+        padding: 32px 0 44px;
+    }
+
+    .hero-cta-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-cta-group .btn-primary,
+    .hero-cta-group .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .pre-footer-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .pre-footer-actions .btn-footer-call,
+    .pre-footer-actions .btn-primary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .service-cta-box {
+        padding: 24px 18px;
+    }
+
+    .service-cta-box .btn-primary {
+        width: 100%;
+        justify-content: center;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .service-article-wrapper h2 {
+        font-size: 25px;
+    }
+
+    .service-article-wrapper h3 {
+        font-size: 19px;
+    }
+
+    .service-article-wrapper table,
+    .post-content table {
+        display: block;
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .form-row-custom {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-modal-card {
+        max-height: 92vh;
+        overflow-y: auto;
+    }
+
+    .quote-modal-card .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Inline location & service grid safeguards on small screens */
+    .atha-pillars-grid,
+    .banff-pillars-grid,
+    .chest-services-grid,
+    .langdon-services-grid,
+    .west-service-cards,
+    .weta-cards-grid,
+    .white-cards-grid,
+    .white-diff-grid {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-bar-right {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .middle-header-inner {
+        gap: 12px;
+    }
+
+    [class*="-types-grid"] {
+        grid-template-columns: 1fr !important;
+    }
+
+    .faq-question-btn h3 {
+        font-size: 14.5px;
     }
 }
 

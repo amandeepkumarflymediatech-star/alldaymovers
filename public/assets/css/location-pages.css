@@ -844,9 +844,9 @@
 
 /* Scroll Reveal */
 .loc-reveal {
-    opacity: 0;
-    transform: translateY(22px);
-    transition: opacity 0.55s ease-out, transform 0.55s ease-out;
+    opacity: 1;
+    transform: none;
+    transition: opacity 0.45s ease-out, transform 0.45s ease-out;
 }
 
 .loc-reveal.loc-active {
@@ -877,4 +877,116 @@
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
+}
+
+/* All-Device Responsive Hardening (Tablet & Mobile) */
+.loc-hero-grid > *,
+.loc-offer-grid > *,
+.loc-two-col-grid > *,
+.loc-two-col-unequal > * {
+    min-width: 0;
+}
+
+@media (max-width: 991px) {
+    .loc-hero-bg {
+        padding: 48px 0 56px;
+    }
+
+    .loc-section-light,
+    .loc-section-slate,
+    .loc-section-dark,
+    .loc-carousel-section {
+        padding: 54px 0;
+    }
+
+    .loc-glass-card {
+        padding: 24px 20px;
+        border-radius: 18px;
+    }
+
+    .loc-carousel-outer {
+        padding: 0 42px;
+    }
+}
+
+@media (max-width: 640px) {
+    .loc-hero-bg {
+        padding: 36px 0 44px;
+    }
+
+    .loc-hero-title {
+        font-size: 32px;
+        line-height: 1.15;
+    }
+
+    .loc-hero-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .loc-btn-gold,
+    .loc-btn-ghost {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .loc-section-light,
+    .loc-section-slate,
+    .loc-section-dark,
+    .loc-carousel-section {
+        padding: 42px 0;
+    }
+
+    .loc-section-h2 {
+        font-size: 28px;
+    }
+
+    .loc-glass-card {
+        padding: 20px 16px;
+    }
+
+    .loc-carousel-outer {
+        padding: 0 34px;
+    }
+
+    .loc-carousel-box {
+        padding: 10px;
+        border-radius: 16px;
+    }
+
+    .loc-carousel-arrow {
+        width: 36px;
+        height: 36px;
+        font-size: 13px;
+    }
+
+    .loc-carousel-slide img {
+        height: 220px;
+    }
+
+    .loc-cta-banner {
+        padding: 48px 16px;
+    }
+
+    .loc-cta-title {
+        font-size: 28px;
+    }
+
+    .loc-cta-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .loc-cta-buttons a,
+    .loc-cta-buttons button {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 440px) {
+    .loc-move-types-grid {
+        grid-template-columns: 1fr;
+    }
 }
