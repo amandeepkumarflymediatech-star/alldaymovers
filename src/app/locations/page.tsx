@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   title: "Moving Locations & Service Areas Across Alberta | All Day Movers",
   description:
     "All Day Movers provides residential, commercial, and long-distance moving services across Calgary, Edmonton, Red Deer, Airdrie, Cochrane, Okotoks, Banff, Canmore, and 25+ Alberta communities.",
+  keywords:
+    "Alberta moving locations, Calgary movers service areas, Edmonton movers, Red Deer movers, Airdrie movers, Banff movers, All Day Movers",
   alternates: {
     canonical: "https://alldaymovers.ca/locations/",
   },

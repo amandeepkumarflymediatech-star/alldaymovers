@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   },
   description:
     "All Day Movers is a family-owned moving company in Calgary. Our team of professional packers and movers specializes in commercial and residential moves.",
+  keywords:
+    "Calgary movers, moving company Calgary, residential movers Calgary, commercial movers Alberta, long distance movers Canada, All Day Movers",
   verification: {
     google: "cfreGm_02ZN4y8BkbtDjRMseIVmUDT7NqXV1KAls00c",
   },

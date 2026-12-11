@@ -300,7 +300,9 @@ export async function upsertBlogPostInDb(input: UpsertBlogInput): Promise<{
     description: seoDesc,
     canonical,
     robots: input.seo?.robots || null,
-    keywords: input.seo?.keywords || null,
+    keywords:
+      input.seo?.keywords?.trim() ||
+      `${input.title}, Calgary moving tips, ${category}, All Day Movers`,
     openGraph: {
       "og:title": input.seo?.ogTitle?.trim() || seoTitle,
       "og:description": input.seo?.ogDescription?.trim() || seoDesc,
