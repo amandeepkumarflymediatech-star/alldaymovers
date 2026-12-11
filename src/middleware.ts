@@ -3,6 +3,7 @@ import {
   URL_GUARD_CONFIG,
   isBypassedUrlPath,
   isMalformedUrlPath,
+  isMalformedUrlQuery,
 } from "@/config/url-guard";
 
 export function middleware(request: NextRequest) {
@@ -19,7 +20,10 @@ export function middleware(request: NextRequest) {
   const originalUrl = request.headers.get("x-original-url");
   if (
     isMalformedUrlPath(request.url, pathname) ||
-    (originalUrl && isMalformedUrlPath(originalUrl, pathname))
+    isMalformedUrlQuery(request.url) ||
+    (originalUrl &&
+      (isMalformedUrlPath(originalUrl, pathname) ||
+        isMalformedUrlQuery(originalUrl)))
   ) {
     return NextResponse.redirect(
       new URL(URL_GUARD_CONFIG.notFoundPath, request.url)

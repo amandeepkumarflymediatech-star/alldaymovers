@@ -7,6 +7,7 @@ export const URL_GUARD_CONFIG = {
   notFoundPath: "/404/",
   allowedPathRegex: /^\/(?:[a-zA-Z0-9_-]+(?:\/[a-zA-Z0-9_-]+)*\/?)?$/,
   allowedHashRegex: /^#[a-zA-Z0-9_-]+$/,
+  disallowedQueryCharRegex: /["'{}\[\]<>()*!$^|;:\\`?@#]/,
   bypassExactPaths: [
     "/favicon.ico",
     "/favicon.png",
@@ -54,6 +55,28 @@ export function isMalformedUrlPath(rawUrl: string, pathname: string): boolean {
   }
 
   return false;
+}
+
+export function isMalformedUrlQuery(rawUrl: string): boolean {
+  const withoutHash = rawUrl.split("#")[0] || "";
+  const qIdx = withoutHash.indexOf("?");
+  if (qIdx === -1) return false;
+
+  const rawQuery = withoutHash.slice(qIdx + 1);
+  if (!rawQuery) return true;
+
+  if (URL_GUARD_CONFIG.disallowedQueryCharRegex.test(rawQuery)) {
+    return true;
+  }
+
+  let decodedQuery: string;
+  try {
+    decodedQuery = decodeURIComponent(rawQuery);
+  } catch {
+    return true;
+  }
+
+  return URL_GUARD_CONFIG.disallowedQueryCharRegex.test(decodedQuery);
 }
 
 export function isMalformedUrlHash(hash: string, fullHref: string): boolean {

@@ -7,6 +7,7 @@ import {
   isBypassedUrlPath,
   isMalformedUrlHash,
   isMalformedUrlPath,
+  isMalformedUrlQuery,
 } from "@/config/url-guard";
 import { QuoteModalProvider } from "./QuoteModalContext";
 import { SiteHeader } from "./SiteHeader";
@@ -29,7 +30,11 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
         return;
       }
 
-      if (isMalformedUrlPath(href, locPath) || isMalformedUrlHash(hash, href)) {
+      if (
+        isMalformedUrlPath(href, locPath) ||
+        isMalformedUrlQuery(href) ||
+        isMalformedUrlHash(hash, href)
+      ) {
         router.replace(URL_GUARD_CONFIG.notFoundPath);
       }
     };
