@@ -16,7 +16,11 @@ export function middleware(request: NextRequest) {
     return NextResponse.next();
   }
 
-  if (isMalformedUrlPath(request.url, pathname)) {
+  const originalUrl = request.headers.get("x-original-url");
+  if (
+    isMalformedUrlPath(request.url, pathname) ||
+    (originalUrl && isMalformedUrlPath(originalUrl, pathname))
+  ) {
     return NextResponse.redirect(
       new URL(URL_GUARD_CONFIG.notFoundPath, request.url)
     );

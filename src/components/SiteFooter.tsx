@@ -236,6 +236,17 @@ export function SiteFooter() {
               Registered &amp; Insured in Alberta, Canada.
             </div>
             <div className="footer-bottom-links">
+              <span className="footer-credit-text">
+                Designed &amp; Developed by{" "}
+                <a
+                  href="https://flymediatech.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  style={{ color: "#D4A017", fontWeight: 600 }}
+                >
+                  Flymedia Technology
+                </a>
+              </span>
               <button
                 type="button"
                 className="btn-back-to-top"
