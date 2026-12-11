@@ -574,7 +574,7 @@ export function PageContentRenderer({ page }: { page: PageData }) {
         try {
           const s = document.createElement("script");
           s.text = code;
-          document.body.appendChild(s);
+          document.head.appendChild(s);
           injectedNodes.push(s);
         } catch (err) {
           console.error("Inline widget script error:", err);
@@ -634,7 +634,7 @@ export function PageContentRenderer({ page }: { page: PageData }) {
           { once: true }
         );
         s.addEventListener("error", onReady, { once: true });
-        document.body.appendChild(s);
+        document.head.appendChild(s);
       }
 
       if (pending === 0) {
@@ -657,7 +657,13 @@ export function PageContentRenderer({ page }: { page: PageData }) {
       ))}
 
       {page.inlineStyles.map((css, idx) => (
-        <style key={`${page.slug}-${idx}`} dangerouslySetInnerHTML={{ __html: css }} />
+        <style
+          key={`${page.slug}-${idx}`}
+          href={`adm-inline-${page.slug}-${idx}`}
+          precedence="medium"
+        >
+          {css}
+        </style>
       ))}
 
       <div ref={containerRef} key={page.slug}>

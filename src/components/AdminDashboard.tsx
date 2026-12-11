@@ -72,8 +72,12 @@ interface FaqItemRow {
   sortOrder: number;
   showOnHome: boolean;
   showOnFaqPage: boolean;
+  showOnOtherPages?: boolean;
   isActive: boolean;
 }
+
+type FaqPositionSetting = "top" | "bottom";
+type FaqScopeSetting = "missing_faq_pages" | "all_pages" | "home_and_faqs";
 
 interface InquiryRow {
   id: number;
@@ -178,7 +182,7 @@ const TAB_META: Record<TabKey, { title: string; subtitle: string }> = {
   },
   faqs: {
     title: "FAQs Manager",
-    subtitle: "Manage dynamic FAQ accordions for the Homepage and /faqs/ page",
+    subtitle: "Manage dynamic FAQ accordions, FAQPage schema, and Top/Bottom page position",
   },
   scripts: {
     title: "Global Header & Footer Scripts",
@@ -263,8 +267,19 @@ export function AdminDashboard() {
   const [faqSortOrder, setFaqSortOrder] = useState(0);
   const [faqShowOnHome, setFaqShowOnHome] = useState(true);
   const [faqShowOnFaqPage, setFaqShowOnFaqPage] = useState(true);
+  const [faqShowOnOtherPages, setFaqShowOnOtherPages] = useState(true);
   const [faqIsActive, setFaqIsActive] = useState(true);
   const [savingFaq, setSavingFaq] = useState(false);
+
+  // FAQ Display Position & Scope Settings
+  const [faqPosition, setFaqPosition] = useState<FaqPositionSetting>("bottom");
+  const [faqScope, setFaqScope] = useState<FaqScopeSetting>("missing_faq_pages");
+  const [faqSectionSubtitle, setFaqSectionSubtitle] = useState("Frequently Asked Questions");
+  const [faqSectionTitle, setFaqSectionTitle] = useState("Complete FAQs");
+  const [faqSectionDescription, setFaqSectionDescription] = useState(
+    "Find immediate answers to all common questions regarding pricing, booking, packing, and long-distance moving."
+  );
+  const [savingFaqSettings, setSavingFaqSettings] = useState(false);
 
   // Global Scripts state + preset pagination
   const [globalHeadScripts, setGlobalHeadScripts] = useState("");
@@ -298,8 +313,34 @@ export function AdminDashboard() {
       setSeoPages(s.pages || []);
     }
     if (faqsRes.ok) {
-      const f = (await faqsRes.json()) as { faqs?: FaqItemRow[] };
+      const f = (await faqsRes.json()) as {
+        faqs?: FaqItemRow[];
+        settings?: {
+          position?: FaqPositionSetting;
+          scope?: FaqScopeSetting;
+          sectionSubtitle?: string;
+          sectionTitle?: string;
+          sectionDescription?: string;
+        };
+      };
       setFaqs(f.faqs || []);
+      if (f.settings) {
+        setFaqPosition(f.settings.position === "top" ? "top" : "bottom");
+        setFaqScope(
+          f.settings.scope === "all_pages" || f.settings.scope === "home_and_faqs"
+            ? f.settings.scope
+            : "missing_faq_pages"
+        );
+        if (f.settings.sectionSubtitle) {
+          setFaqSectionSubtitle(f.settings.sectionSubtitle);
+        }
+        if (f.settings.sectionTitle) {
+          setFaqSectionTitle(f.settings.sectionTitle);
+        }
+        if (f.settings.sectionDescription) {
+          setFaqSectionDescription(f.settings.sectionDescription);
+        }
+      }
     }
     if (scriptsRes.ok) {
       const sc = (await scriptsRes.json()) as {
@@ -746,6 +787,7 @@ export function AdminDashboard() {
     setFaqSortOrder(faqs.length + 1);
     setFaqShowOnHome(true);
     setFaqShowOnFaqPage(true);
+    setFaqShowOnOtherPages(true);
     setFaqIsActive(true);
     setShowFaqEditor(true);
   };
@@ -758,6 +800,7 @@ export function AdminDashboard() {
     setFaqSortOrder(faq.sortOrder ?? 0);
     setFaqShowOnHome(faq.showOnHome);
     setFaqShowOnFaqPage(faq.showOnFaqPage);
+    setFaqShowOnOtherPages(faq.showOnOtherPages !== false);
     setFaqIsActive(faq.isActive);
     setShowFaqEditor(true);
   };
@@ -774,6 +817,7 @@ export function AdminDashboard() {
         sortOrder: Number(faqSortOrder) || 0,
         showOnHome: faqShowOnHome,
         showOnFaqPage: faqShowOnFaqPage,
+        showOnOtherPages: faqShowOnOtherPages,
         isActive: faqIsActive,
       };
       const res = await fetch("/api/admin/faqs/", {
@@ -790,10 +834,44 @@ export function AdminDashboard() {
       setShowFaqEditor(false);
       await showSuccessAlert(
         editingFaqId !== null ? "FAQ Updated!" : "FAQ Created!",
-        "Changes are now live on the website."
+        "Changes and FAQPage schema are now live on the website."
       );
     } finally {
       setSavingFaq(false);
+    }
+  };
+
+  const handleSaveFaqSettings = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSavingFaqSettings(true);
+    try {
+      const res = await fetch("/api/admin/faqs/", {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          action: "saveSettings",
+          position: faqPosition,
+          scope: faqScope,
+          sectionSubtitle: faqSectionSubtitle,
+          sectionTitle: faqSectionTitle,
+          sectionDescription: faqSectionDescription,
+        }),
+      });
+      const data = (await res.json()) as { success?: boolean; message?: string };
+      if (!res.ok || !data.success) {
+        await showErrorAlert(
+          "Save Failed",
+          data.message || "Failed to save FAQ placement settings."
+        );
+        return;
+      }
+      await loadAllData();
+      await showSuccessAlert(
+        "FAQ Placement Saved!",
+        `Dynamic FAQs are now positioned at the ${faqPosition.toUpperCase()} of pages with FAQPage schema in <head>.`
+      );
+    } finally {
+      setSavingFaqSettings(false);
     }
   };
 
@@ -2112,7 +2190,10 @@ export function AdminDashboard() {
 
                   <div className="adm-field">
                     <label>
-                      Global Footer Scripts (Injected before <code>&lt;/body&gt;</code>)
+                      Global Footer Scripts (<code>&lt;script&gt;</code> tags are
+                      automatically injected into <code>&lt;head&gt;</code>;{" "}
+                      <code>&lt;noscript&gt;</code> fallbacks stay in{" "}
+                      <code>&lt;body&gt;</code>)
                     </label>
                     <textarea
                       rows={9}
@@ -2366,8 +2447,107 @@ export function AdminDashboard() {
               TAB 5: FAQs MANAGER (CRUD + PAGINATION)
               ============================================================ */}
           {activeTab === "faqs" && (
-            <div className="adm-card">
-              {!showFaqEditor ? (
+            <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
+              {!showFaqEditor && (
+                <div className="adm-card">
+                  <h3 style={{ margin: "0 0 6px", fontSize: 18 }}>
+                    Dynamic FAQ Placement &amp; Schema Settings
+                  </h3>
+                  <p style={{ margin: "0 0 16px", color: "#475569", fontSize: 13.5 }}>
+                    Choose whether the dynamic FAQ section appears at the{" "}
+                    <strong>Top</strong> (right below the hero banner) or{" "}
+                    <strong>Bottom</strong> (above the footer) of pages.{" "}
+                    <code>FAQPage</code> JSON-LD schema is automatically generated
+                    and placed inside <code>&lt;head&gt;</code>.
+                  </p>
+
+                  <form onSubmit={handleSaveFaqSettings}>
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label>FAQ Section Position</label>
+                        <select
+                          value={faqPosition}
+                          onChange={(e) =>
+                            setFaqPosition(
+                              e.target.value === "top" ? "top" : "bottom"
+                            )
+                          }
+                        >
+                          <option value="bottom">
+                            Bottom of Page (Above Footer)
+                          </option>
+                          <option value="top">
+                            Top of Page (Below Hero Banner)
+                          </option>
+                        </select>
+                      </div>
+                      <div className="adm-field">
+                        <label>Where to Show Dynamic FAQs</label>
+                        <select
+                          value={faqScope}
+                          onChange={(e) =>
+                            setFaqScope(e.target.value as FaqScopeSetting)
+                          }
+                        >
+                          <option value="missing_faq_pages">
+                            Homepage, /faqs/ &amp; Pages Without Static FAQs
+                          </option>
+                          <option value="all_pages">
+                            All Public Pages (Override Static FAQs Too)
+                          </option>
+                          <option value="home_and_faqs">
+                            Homepage &amp; /faqs/ Only
+                          </option>
+                        </select>
+                      </div>
+                    </div>
+
+                    <div className="adm-grid-2">
+                      <div className="adm-field">
+                        <label>Section Subtitle</label>
+                        <input
+                          type="text"
+                          value={faqSectionSubtitle}
+                          onChange={(e) => setFaqSectionSubtitle(e.target.value)}
+                          placeholder="Frequently Asked Questions"
+                        />
+                      </div>
+                      <div className="adm-field">
+                        <label>Section Title</label>
+                        <input
+                          type="text"
+                          value={faqSectionTitle}
+                          onChange={(e) => setFaqSectionTitle(e.target.value)}
+                          placeholder="Complete FAQs"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="adm-field">
+                      <label>Section Description</label>
+                      <input
+                        type="text"
+                        value={faqSectionDescription}
+                        onChange={(e) => setFaqSectionDescription(e.target.value)}
+                        placeholder="Find immediate answers to all common questions..."
+                      />
+                    </div>
+
+                    <button
+                      type="submit"
+                      className="adm-btn adm-btn-primary"
+                      disabled={savingFaqSettings}
+                    >
+                      {savingFaqSettings
+                        ? "Saving Settings..."
+                        : "Save FAQ Position & Display Settings"}
+                    </button>
+                  </form>
+                </div>
+              )}
+
+              <div className="adm-card">
+                {!showFaqEditor ? (
                 <>
                   <div className="adm-filter-bar">
                     <input
@@ -2471,6 +2651,11 @@ export function AdminDashboard() {
                                   {faq.showOnFaqPage && (
                                     <span className="adm-badge adm-badge-blue">
                                       /faqs/
+                                    </span>
+                                  )}
+                                  {faq.showOnOtherPages !== false && (
+                                    <span className="adm-badge adm-badge-blue">
+                                      Other Pages
                                     </span>
                                   )}
                                 </div>
@@ -2666,6 +2851,23 @@ export function AdminDashboard() {
                       />
                       Show on /faqs/ Page
                     </label>
+                    <label
+                      style={{
+                        display: "flex",
+                        alignItems: "center",
+                        gap: 8,
+                        fontSize: 13.5,
+                        fontWeight: 600,
+                        cursor: "pointer",
+                      }}
+                    >
+                      <input
+                        type="checkbox"
+                        checked={faqShowOnOtherPages}
+                        onChange={(e) => setFaqShowOnOtherPages(e.target.checked)}
+                      />
+                      Show on Service / Location / Other Pages
+                    </label>
                   </div>
 
                   <div className="adm-btn-group">
@@ -2690,6 +2892,7 @@ export function AdminDashboard() {
                   </div>
                 </form>
               )}
+              </div>
             </div>
           )}
         </div>

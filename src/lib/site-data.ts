@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { cache } from "react";
 import type { Metadata } from "next";
 import type { RowDataPacket } from "mysql2";
 import { getPool, isDatabaseConfigured } from "./db";
@@ -59,7 +60,9 @@ function parseJsonField<T>(val: T | string): T {
   return typeof val === "string" ? (JSON.parse(val) as T) : val;
 }
 
-export async function getPageDataAsync(slug: string): Promise<PageData | null> {
+export const getPageDataAsync = cache(async function getPageDataAsync(
+  slug: string
+): Promise<PageData | null> {
   if (isDatabaseConfigured()) {
     try {
       const pool = getPool();
@@ -92,7 +95,7 @@ export async function getPageDataAsync(slug: string): Promise<PageData | null> {
     }
   }
   return getPageData(slug);
-}
+});
 
 interface LocationRow extends RowDataPacket {
   slug: string;

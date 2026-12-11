@@ -9,8 +9,14 @@ import {
   getPageDataAsync,
 } from "@/lib/site-data";
 import { listBlogPostsFromDb } from "@/lib/admin-content-db";
+import {
+  applyDynamicFaqsToPage,
+  getFaqDisplaySettings,
+  listFaqs,
+} from "@/lib/faqs-db";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
-import { JsonLd } from "@/components/JsonLd";
+import { HeadJsonLdSync } from "@/components/HeadJsonLdSync";
+import { DynamicFaqSection } from "@/components/DynamicFaqSection";
 
 export const dynamic = "force-dynamic";
 
@@ -41,7 +47,20 @@ export default async function BlogPage({
   // If MySQL has blog posts (seeded or created via Admin Panel), render dynamically
   if (dbPosts.length > 0) {
     const allPosts = await getMergedBlogPostsAsync();
-    const basePage = await getPageDataAsync("blog");
+    const [rawBlogPage, faqSettings] = await Promise.all([
+      getPageDataAsync("blog"),
+      getFaqDisplaySettings(),
+    ]);
+    const showDynamicFaqs = faqSettings.scope === "all_pages";
+    const blogFaqs = showDynamicFaqs
+      ? await listFaqs({ activeOnly: true, otherPagesOnly: true })
+      : [];
+    const blogPageWithFaqs = rawBlogPage
+      ? await applyDynamicFaqsToPage(rawBlogPage, "other", {
+          slug: rawBlogPage.slug,
+          pageType: rawBlogPage.pageType,
+        })
+      : null;
     const categories = Array.from(
       new Set(allPosts.map((p) => p.category || "Moving Guides"))
     );
@@ -65,7 +84,9 @@ export default async function BlogPage({
 
     return (
       <>
-        {basePage && <JsonLd schemas={basePage.seo.jsonLd} />}
+        {blogPageWithFaqs && (
+          <HeadJsonLdSync schemas={blogPageWithFaqs.seo.jsonLd} />
+        )}
         <link rel="stylesheet" href="/assets/css/blog.css" precedence="medium" />
 
         <section className="blog-hero">
@@ -94,6 +115,10 @@ export default async function BlogPage({
             </div>
           </div>
         </section>
+
+        {showDynamicFaqs && blogFaqs.length > 0 && faqSettings.position === "top" && (
+          <DynamicFaqSection faqs={blogFaqs} settings={faqSettings} />
+        )}
 
         <section className="blog-section">
           <div className="site-container">
@@ -174,22 +199,33 @@ export default async function BlogPage({
             )}
           </div>
         </section>
+
+        {showDynamicFaqs &&
+          blogFaqs.length > 0 &&
+          faqSettings.position === "bottom" && (
+            <DynamicFaqSection faqs={blogFaqs} settings={faqSettings} />
+          )}
       </>
     );
   }
 
   // Fallback to pre-extracted blog index HTML when MySQL has no blog rows yet
   const slug = getBlogIndexSlug(resolved.cat, resolved.page);
-  const page =
+  const rawPage =
     (await getPageDataAsync(slug)) || (await getPageDataAsync("blog"));
 
-  if (!page) {
+  if (!rawPage) {
     notFound();
   }
 
+  const page = await applyDynamicFaqsToPage(rawPage, "other", {
+    slug: rawPage.slug,
+    pageType: rawPage.pageType,
+  });
+
   return (
     <>
-      <JsonLd schemas={page.seo.jsonLd} />
+      <HeadJsonLdSync schemas={page.seo.jsonLd} />
       <PageContentRenderer page={page} />
     </>
   );

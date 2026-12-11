@@ -2,8 +2,17 @@ import React from "react";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { getAllLocationsAsync } from "@/lib/site-data";
-import { JsonLd } from "@/components/JsonLd";
+import {
+  getFaqDisplaySettings,
+  listFaqs,
+  upsertFaqPageSchema,
+} from "@/lib/faqs-db";
+import { LOCATIONS_BASE_SCHEMA } from "@/lib/head-seo";
+import { HeadJsonLdSync } from "@/components/HeadJsonLdSync";
+import { DynamicFaqSection } from "@/components/DynamicFaqSection";
 import { OpenQuoteButton } from "@/components/OpenQuoteButton";
+
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
   title: "Moving Locations & Service Areas Across Alberta | All Day Movers",
@@ -23,22 +32,22 @@ export const metadata: Metadata = {
 };
 
 export default async function LocationsPage() {
-  const locations = await getAllLocationsAsync();
+  const [locations, faqSettings] = await Promise.all([
+    getAllLocationsAsync(),
+    getFaqDisplaySettings(),
+  ]);
 
-  const schema = [
-    {
-      "@context": "https://schema.org",
-      "@type": "CollectionPage",
-      name: "Moving Locations & Service Areas Across Alberta",
-      url: "https://alldaymovers.ca/locations/",
-      description:
-        "All Day Movers service areas across Calgary, Alberta, and Canada.",
-    },
-  ];
+  const showDynamicFaqs = faqSettings.scope !== "home_and_faqs";
+  const faqs = showDynamicFaqs
+    ? await listFaqs({ activeOnly: true, otherPagesOnly: true })
+    : [];
+  const schema = showDynamicFaqs
+    ? upsertFaqPageSchema(LOCATIONS_BASE_SCHEMA, faqs)
+    : LOCATIONS_BASE_SCHEMA;
 
   return (
     <>
-      <JsonLd schemas={schema} />
+      <HeadJsonLdSync schemas={schema} />
       <main id="mainContent">
         <section
           className="hero-showcase"
@@ -69,6 +78,10 @@ export default async function LocationsPage() {
             </div>
           </div>
         </section>
+
+        {showDynamicFaqs && faqs.length > 0 && faqSettings.position === "top" && (
+          <DynamicFaqSection faqs={faqs} settings={faqSettings} />
+        )}
 
         <section style={{ padding: "64px 0", background: "#f8fafc" }}>
           <div className="site-container">
@@ -157,6 +170,12 @@ export default async function LocationsPage() {
             </div>
           </div>
         </section>
+
+        {showDynamicFaqs &&
+          faqs.length > 0 &&
+          faqSettings.position === "bottom" && (
+            <DynamicFaqSection faqs={faqs} settings={faqSettings} />
+          )}
       </main>
     </>
   );

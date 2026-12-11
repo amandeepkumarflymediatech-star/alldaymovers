@@ -9,6 +9,7 @@ export function JsonLd({ schemas }: { schemas: Array<Record<string, unknown>> })
         <script
           key={idx}
           type="application/ld+json"
+          data-adm-jsonld="ssr"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
         />
       ))}
