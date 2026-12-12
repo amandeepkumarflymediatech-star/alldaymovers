@@ -1,6 +1,17 @@
 import React from "react";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { OpenQuoteButton } from "@/components/OpenQuoteButton";
+
+export const metadata: Metadata = {
+  title: "404 — Page Not Found | AllDay Movers",
+  description:
+    "The page you requested could not be found. Explore AllDay Movers Calgary services or request a free moving quote.",
+  robots: {
+    index: false,
+    follow: false,
+  },
+};
 
 export default function NotFound() {
   return (

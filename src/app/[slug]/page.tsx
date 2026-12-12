@@ -8,7 +8,7 @@ import {
 } from "@/lib/site-data";
 import { applyDynamicFaqsToPage } from "@/lib/faqs-db";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
-import { JsonLd } from "@/components/JsonLd";
+import { HeadJsonLdSync } from "@/components/HeadJsonLdSync";
 
 export const dynamic = "force-dynamic";
 
@@ -47,12 +47,15 @@ export default async function DynamicSitePage({
     notFound();
   }
 
-  const page =
-    slug === "faqs" ? await applyDynamicFaqsToPage(rawPage, "faqs") : rawPage;
+  const page = await applyDynamicFaqsToPage(
+    rawPage,
+    slug === "faqs" ? "faqs" : "other",
+    { slug, pageType: rawPage.pageType }
+  );
 
   return (
     <>
-      <JsonLd schemas={page.seo.jsonLd} />
+      <HeadJsonLdSync schemas={page.seo.jsonLd} />
       <PageContentRenderer page={page} />
     </>
   );

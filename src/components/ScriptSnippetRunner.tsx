@@ -29,7 +29,7 @@ export function ScriptSnippetRunner({
       const s = document.createElement("script");
       s.setAttribute("data-adm-global-script", target);
       s.text = trimmed;
-      mountTarget.appendChild(s);
+      document.head.appendChild(s);
       inserted.push(s);
     } else {
       const tpl = document.createElement("template");
@@ -48,7 +48,7 @@ export function ScriptSnippetRunner({
             if (!el.getAttribute("src") && el.textContent) {
               s.text = el.textContent;
             }
-            mountTarget.appendChild(s);
+            document.head.appendChild(s);
             inserted.push(s);
           } else {
             const clone = el.cloneNode(true) as HTMLElement;

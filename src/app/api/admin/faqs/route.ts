@@ -5,8 +5,12 @@ import { DatabaseConfigError } from "@/lib/db";
 import {
   createFaqInDb,
   deleteFaqFromDb,
+  getFaqDisplaySettings,
   listFaqs,
+  saveFaqDisplaySettings,
   updateFaqInDb,
+  type FaqDisplayScope,
+  type FaqPosition,
 } from "@/lib/faqs-db";
 
 export async function GET() {
@@ -15,8 +19,11 @@ export async function GET() {
   }
 
   try {
-    const faqs = await listFaqs();
-    return NextResponse.json({ success: true, faqs });
+    const [faqs, settings] = await Promise.all([
+      listFaqs(),
+      getFaqDisplaySettings(),
+    ]);
+    return NextResponse.json({ success: true, faqs, settings });
   } catch (error) {
     console.error("[GET /api/admin/faqs]", error);
     return NextResponse.json(
@@ -39,6 +46,7 @@ export async function POST(request: NextRequest) {
       sortOrder?: number;
       showOnHome?: boolean;
       showOnFaqPage?: boolean;
+      showOnOtherPages?: boolean;
       isActive?: boolean;
     };
 
@@ -56,10 +64,11 @@ export async function POST(request: NextRequest) {
       sortOrder: body.sortOrder,
       showOnHome: body.showOnHome,
       showOnFaqPage: body.showOnFaqPage,
+      showOnOtherPages: body.showOnOtherPages,
       isActive: body.isActive,
     });
 
-    revalidatePath("/");
+    revalidatePath("/", "layout");
     revalidatePath("/faqs/");
 
     return NextResponse.json({ success: true, id });
@@ -85,6 +94,7 @@ export async function PUT(request: NextRequest) {
 
   try {
     const body = (await request.json()) as {
+      action?: string;
       id?: number;
       question?: string;
       answer?: string;
@@ -92,8 +102,30 @@ export async function PUT(request: NextRequest) {
       sortOrder?: number;
       showOnHome?: boolean;
       showOnFaqPage?: boolean;
+      showOnOtherPages?: boolean;
       isActive?: boolean;
+      position?: FaqPosition;
+      scope?: FaqDisplayScope;
+      sectionSubtitle?: string;
+      sectionTitle?: string;
+      sectionDescription?: string;
     };
+
+    if (body.action === "saveSettings") {
+      const settings = await saveFaqDisplaySettings({
+        position: body.position,
+        scope: body.scope,
+        sectionSubtitle: body.sectionSubtitle,
+        sectionTitle: body.sectionTitle,
+        sectionDescription: body.sectionDescription,
+      });
+
+      revalidatePath("/", "layout");
+      revalidatePath("/faqs/");
+      revalidatePath("/locations/");
+
+      return NextResponse.json({ success: true, settings });
+    }
 
     const id = Number(body.id);
     if (!Number.isFinite(id) || id <= 0 || !body.question?.trim() || !body.answer?.trim()) {
@@ -110,10 +142,11 @@ export async function PUT(request: NextRequest) {
       sortOrder: body.sortOrder,
       showOnHome: body.showOnHome,
       showOnFaqPage: body.showOnFaqPage,
+      showOnOtherPages: body.showOnOtherPages,
       isActive: body.isActive,
     });
 
-    revalidatePath("/");
+    revalidatePath("/", "layout");
     revalidatePath("/faqs/");
 
     return NextResponse.json({ success: true, id });
@@ -147,7 +180,7 @@ export async function DELETE(request: NextRequest) {
     }
 
     await deleteFaqFromDb(id);
-    revalidatePath("/");
+    revalidatePath("/", "layout");
     revalidatePath("/faqs/");
 
     return NextResponse.json({ success: true, id });

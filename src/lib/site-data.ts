@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { cache } from "react";
 import type { Metadata } from "next";
 import type { RowDataPacket } from "mysql2";
 import { getPool, isDatabaseConfigured } from "./db";
@@ -59,7 +60,9 @@ function parseJsonField<T>(val: T | string): T {
   return typeof val === "string" ? (JSON.parse(val) as T) : val;
 }
 
-export async function getPageDataAsync(slug: string): Promise<PageData | null> {
+export const getPageDataAsync = cache(async function getPageDataAsync(
+  slug: string
+): Promise<PageData | null> {
   if (isDatabaseConfigured()) {
     try {
       const pool = getPool();
@@ -92,7 +95,7 @@ export async function getPageDataAsync(slug: string): Promise<PageData | null> {
     }
   }
   return getPageData(slug);
-}
+});
 
 interface LocationRow extends RowDataPacket {
   slug: string;
@@ -165,16 +168,62 @@ export function getBlogIndexSlug(cat?: string, page?: string): string {
   return "blog";
 }
 
+function titleCaseFromSlug(slug: string): string {
+  return slug
+    .replace(/^movers-in-/, "")
+    .replace(/-ab$/, "")
+    .split("-")
+    .filter(Boolean)
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
+    .join(" ");
+}
+
+export function buildDefaultKeywords(page: {
+  slug: string;
+  pageType?: string;
+  seo?: { title?: string };
+}): string {
+  const { slug, pageType } = page;
+  const rawTitle = (page.seo?.title || "").split("|")[0]?.trim() || "";
+
+  if (slug === "index") {
+    return "Calgary movers, moving company Calgary, residential movers Calgary, commercial movers Alberta, long distance movers Canada, All Day Movers";
+  }
+
+  if (pageType === "location" || slug.startsWith("movers-in-") || slug.startsWith("long-distance-movers-in-")) {
+    const city = titleCaseFromSlug(slug.replace(/^long-distance-/, ""));
+    return `movers in ${city}, ${city} moving company, residential movers ${city}, commercial movers ${city}, long distance movers ${city}, All Day Movers`;
+  }
+
+  if (pageType === "service") {
+    const serviceName = rawTitle || titleCaseFromSlug(slug);
+    return `${serviceName}, ${titleCaseFromSlug(slug)} Calgary, moving services Calgary, Alberta movers, All Day Movers`;
+  }
+
+  if (pageType === "blog-index" || slug === "blog" || slug.startsWith("blog__q_")) {
+    return "moving blog Calgary, packing tips, relocation guides, Alberta moving advice, All Day Movers blog";
+  }
+
+  if (pageType === "blog-post") {
+    const topic = rawTitle || titleCaseFromSlug(slug);
+    return `${topic}, Calgary moving tips, packing and relocation guide, All Day Movers`;
+  }
+
+  const label = rawTitle || titleCaseFromSlug(slug);
+  return `${label}, Calgary movers, Alberta moving company, All Day Movers`;
+}
+
 export function buildNextMetadata(page: PageData): Metadata {
   const { seo } = page;
   const ogImage = seo.openGraph["og:image"] || "/assets/images/logo.png";
   const twitterImage = seo.twitter["twitter:image"] || ogImage;
   const ogType = seo.openGraph["og:type"] === "article" ? "article" : "website";
+  const keywords = seo.keywords?.trim() || buildDefaultKeywords(page);
 
   return {
     title: seo.title,
     description: seo.description,
-    keywords: seo.keywords || undefined,
+    keywords,
     robots: seo.robots || undefined,
     alternates: {
       canonical: seo.canonical || page.url,

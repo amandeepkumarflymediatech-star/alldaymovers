@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { buildNextMetadata, getPageDataAsync } from "@/lib/site-data";
 import { applyDynamicFaqsToPage } from "@/lib/faqs-db";
 import { PageContentRenderer } from "@/components/PageContentRenderer";
-import { JsonLd } from "@/components/JsonLd";
+import { HeadJsonLdSync } from "@/components/HeadJsonLdSync";
 
 export const dynamic = "force-dynamic";
 
@@ -23,7 +23,7 @@ export default async function HomePage() {
 
   return (
     <>
-      <JsonLd schemas={page.seo.jsonLd} />
+      <HeadJsonLdSync schemas={page.seo.jsonLd} />
       <PageContentRenderer page={page} />
     </>
   );

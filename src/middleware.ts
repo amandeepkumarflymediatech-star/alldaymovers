@@ -9,12 +9,20 @@ import {
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
 
+  const requestHeaders = new Headers(request.headers);
+  requestHeaders.set("x-pathname", pathname);
+  requestHeaders.set("x-search", request.nextUrl.search || "");
+
   if (isBypassedUrlPath(pathname)) {
-    return NextResponse.next();
+    return NextResponse.next({
+      request: { headers: requestHeaders },
+    });
   }
 
   if (pathname === "/404" || pathname === URL_GUARD_CONFIG.notFoundPath) {
-    return NextResponse.next();
+    return NextResponse.next({
+      request: { headers: requestHeaders },
+    });
   }
 
   const originalUrl = request.headers.get("x-original-url");
@@ -30,7 +38,9 @@ export function middleware(request: NextRequest) {
     );
   }
 
-  return NextResponse.next();
+  return NextResponse.next({
+    request: { headers: requestHeaders },
+  });
 }
 
 export const config = {
