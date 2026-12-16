@@ -175,8 +175,8 @@ export function buildBlogPostBodyHtml(input: {
 
     ${
       input.featuredImage
-        ? `<div class="post-hero-featured-img" style="margin-top: 28px; border-radius: 16px; overflow: hidden; max-height: 460px;">
-             <img src="${safeImg}" alt="${safeTitle}" style="width: 100%; height: auto; display: block; object-fit: cover;" />
+        ? `<div class="post-hero-img-wrap">
+             <img src="${safeImg}" alt="${safeTitle}" class="post-hero-img" />
            </div>`
         : ""
     }

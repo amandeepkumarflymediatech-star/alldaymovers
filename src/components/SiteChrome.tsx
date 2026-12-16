@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import {
   URL_GUARD_CONFIG,
@@ -17,7 +17,21 @@ import { SiteFooter } from "./SiteFooter";
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const router = useRouter();
+  const prevPathnameRef = useRef<string | null>(pathname);
   const isAdmin = pathname?.startsWith("/admin");
+
+  useEffect(() => {
+    if (prevPathnameRef.current !== pathname) {
+      prevPathnameRef.current = pathname;
+      if (!window.location.hash) {
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        const rafId = window.requestAnimationFrame(() => {
+          window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        });
+        return () => window.cancelAnimationFrame(rafId);
+      }
+    }
+  }, [pathname]);
 
   useEffect(() => {
     const checkMalformedUrl = () => {

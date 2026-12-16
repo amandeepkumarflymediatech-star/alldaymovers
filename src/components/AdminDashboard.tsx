@@ -1544,6 +1544,31 @@ export function AdminDashboard() {
                     </div>
                   </div>
 
+                  {blogFeaturedImage && (
+                    <div className="adm-field">
+                      <label>Featured Image Preview</label>
+                      <div
+                        style={{
+                          maxWidth: 320,
+                          borderRadius: 10,
+                          overflow: "hidden",
+                          border: "1px solid #cbd5e1",
+                          background: "#ffffff",
+                        }}
+                      >
+                        <img
+                          src={blogFeaturedImage}
+                          alt={blogTitle || "Featured image preview"}
+                          style={{
+                            display: "block",
+                            width: "100%",
+                            height: "auto",
+                          }}
+                        />
+                      </div>
+                    </div>
+                  )}
+
                   <div className="adm-field">
                     <label>Short Excerpt</label>
                     <textarea

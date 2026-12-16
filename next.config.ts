@@ -29,12 +29,21 @@ const nextConfig: NextConfig = {
     ];
   },
   async rewrites() {
-    return [
-      {
-        source: "/api/submit-inquiry.php",
-        destination: "/api/submit-inquiry/",
-      },
-    ];
+    return {
+      beforeFiles: [
+        {
+          source: "/assets/uploads/:path*",
+          destination: "/api/uploads/:path*/",
+        },
+      ],
+      afterFiles: [
+        {
+          source: "/api/submit-inquiry.php",
+          destination: "/api/submit-inquiry/",
+        },
+      ],
+      fallback: [],
+    };
   },
 };
 

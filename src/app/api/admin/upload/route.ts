@@ -43,7 +43,7 @@ export async function POST(request: NextRequest) {
 
     return NextResponse.json({
       success: true,
-      url: `/assets/uploads/blog/${fileName}`,
+      url: `/api/uploads/blog/${fileName}/`,
     });
   } catch (error) {
     console.error("[POST /api/admin/upload]", error);

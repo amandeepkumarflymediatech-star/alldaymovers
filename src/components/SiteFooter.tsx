@@ -11,6 +11,17 @@ export function SiteFooter() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
+  const handleFooterNavClick = (e: React.MouseEvent<HTMLElement>) => {
+    const anchor = (e.target as HTMLElement | null)?.closest("a");
+    if (!anchor) return;
+    const href = anchor.getAttribute("href");
+    if (href && href.startsWith("/") && !href.startsWith("//")) {
+      if (anchor.pathname === window.location.pathname) {
+        window.scrollTo({ top: 0, left: 0, behavior: "smooth" });
+      }
+    }
+  };
+
   return (
     <footer className="site-footer" id="siteFooter">
       {/* Pre-Footer Action Banner */}
@@ -67,7 +78,7 @@ export function SiteFooter() {
       </div>
 
       {/* Main Footer Columns */}
-      <div className="main-footer-body">
+      <div className="main-footer-body" onClick={handleFooterNavClick}>
         <div className="site-container">
           <div className="footer-grid">
             <div className="footer-col-brand">
