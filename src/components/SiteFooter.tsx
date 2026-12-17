@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { useQuoteModal } from "./QuoteModalContext";
+import { ChristmasTreeIcon } from "./ChristmasTheme";
 
 export function SiteFooter() {
   const { openQuoteModal } = useQuoteModal();
@@ -29,6 +30,10 @@ export function SiteFooter() {
         <div className="site-container">
           <div className="pre-footer-inner">
             <div className="pre-footer-content">
+              <div className="xmas-footer-holiday-tag">
+                <ChristmasTreeIcon className="xmas-footer-tree-icon" />
+                <span>Season&apos;s Greetings • Holiday Moving Dispatch</span>
+              </div>
               <h3>
                 Ready for a Smooth, <span className="gold">Stress-Free Move?</span>
               </h3>

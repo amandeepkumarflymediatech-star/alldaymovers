@@ -1,0 +1,782 @@
+@charset "UTF-8";
+/**
+ * AllDay Movers - Full Website Christmas Holiday Theme
+ * Palette: Evergreen Pine (#0f291e), Christmas Crimson (#b91c1c),
+ *          Luxury Gold (#D4A017), Winter Frost (#f6faf7)
+ * Respects prefers-reduced-motion and interactive Pause Snow toggle.
+ */
+
+:root {
+  --xmas-pine-deep: #091c13;
+  --xmas-pine: #0f291e;
+  --xmas-pine-mid: #163b2b;
+  --xmas-pine-light: #1e4d38;
+  --xmas-red: #b91c1c;
+  --xmas-red-dark: #991b1b;
+  --xmas-red-bright: #dc2626;
+  --xmas-red-soft: #fef2f2;
+  --xmas-frost: #f5f9f6;
+  --xmas-frost-card: #ffffff;
+  --xmas-border: #dce6df;
+  --xmas-candy-stripe: repeating-linear-gradient(
+    135deg,
+    #b91c1c 0 10px,
+    #ffffff 10px 20px,
+    #15803d 20px 30px,
+    #ffffff 30px 40px
+  );
+
+  /* Override shared page theme tokens */
+  --off-white: #f5f9f6;
+  --border: #dce6df;
+  --loc-dark: #0f291e;
+  --loc-card-dark: #163b2b;
+  --loc-slate-bg: #f5f9f6;
+  --adm-dark: #0f291e;
+  --adm-card-dark: #163b2b;
+  --adm-slate-bg: #f5f9f6;
+  --dark-bg: #0f291e;
+  --dark-card: #163b2b;
+}
+
+/* ==========================================================================
+   GLOBAL WINTER CANVAS
+   ========================================================================== */
+body {
+  background-color: var(--xmas-frost);
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(185, 28, 28, 0.04) 0%, transparent 28%),
+    radial-gradient(circle at 88% 18%, rgba(21, 128, 61, 0.05) 0%, transparent 32%);
+}
+
+/* ==========================================================================
+   HOLIDAY ANNOUNCEMENT RIBBON & MOTION CONTROL
+   ========================================================================== */
+.xmas-holiday-ribbon {
+  background: linear-gradient(90deg, #7f1d1d 0%, #b91c1c 35%, #991b1b 70%, #7f1d1d 100%);
+  color: #ffffff !important;
+  border-bottom: 2px solid #D4A017;
+  font-family: var(--font-nav);
+  font-size: 12.5px;
+  line-height: 1.4;
+  position: relative;
+  z-index: 12;
+}
+
+.xmas-holiday-ribbon-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 36px;
+  padding: 6px 0;
+  flex-wrap: wrap;
+}
+
+.xmas-ribbon-copy {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  letter-spacing: 0.15px;
+  color: #ffffff !important;
+  flex-wrap: wrap;
+}
+
+.xmas-ribbon-copy > span:not(.xmas-ribbon-badge) {
+  color: #ffffff !important;
+}
+
+.xmas-ribbon-tree-icon {
+  width: 20px;
+  height: 23px;
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.3));
+}
+
+.xmas-ribbon-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #7f1d1d;
+  border: 1px solid rgba(253, 224, 71, 0.65);
+  color: #fef08a !important;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 2px 9px;
+  border-radius: 9999px;
+  white-space: nowrap;
+}
+
+.xmas-ribbon-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.xmas-snow-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: #0f291e;
+  color: #ffffff !important;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 9999px;
+  padding: 3px 11px;
+  font-family: var(--font-nav);
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.xmas-snow-toggle-btn span {
+  color: #ffffff !important;
+}
+
+.xmas-snow-toggle-btn:hover {
+  background: #091c13;
+  border-color: #D4A017;
+}
+
+.xmas-snow-toggle-btn:focus-visible {
+  outline: 2px solid #fef08a;
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   HEADER, LOGO SANTA ACCENT & NAVIGATION
+   ========================================================================== */
+.top-bar-header {
+  background: linear-gradient(90deg, var(--xmas-pine-deep) 0%, var(--xmas-pine-mid) 50%, var(--xmas-pine-deep) 100%);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.25);
+}
+
+.top-pill {
+  background: rgba(185, 28, 28, 0.28);
+  border-color: rgba(248, 113, 113, 0.45);
+  color: #fef3c7;
+}
+
+.top-pill-dot {
+  background-color: #f87171;
+  box-shadow: 0 0 8px #ef4444;
+}
+
+.middle-header {
+  background: linear-gradient(180deg, #ffffff 0%, #f6faf7 100%);
+  border-bottom: 1px solid var(--xmas-border);
+  z-index: 11;
+}
+
+.xmas-quote-btn-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.xmas-santa-hat {
+  position: absolute;
+  top: -18px;
+  right: -14px;
+  left: auto;
+  width: 42px;
+  height: auto;
+  pointer-events: none;
+  transform: rotate(15deg);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.25));
+  z-index: 4;
+}
+
+.info-icon-wrapper {
+  background-color: var(--xmas-red-soft);
+  color: var(--xmas-red);
+  border-color: rgba(185, 28, 28, 0.22);
+}
+
+.info-card:hover {
+  background-color: #fef7f7;
+}
+
+.info-card:hover .info-icon-wrapper {
+  background-color: var(--xmas-red);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(185, 28, 28, 0.3);
+}
+
+.main-navbar {
+  background-color: #ffffff;
+  border-bottom: 3px solid var(--xmas-pine-mid);
+  box-shadow: 0 4px 18px rgba(15, 41, 30, 0.07);
+  position: relative;
+  z-index: 12;
+}
+
+.nav-link {
+  color: var(--xmas-pine) !important;
+}
+
+.nav-link svg.chevron {
+  color: var(--xmas-red);
+}
+
+.nav-link:hover,
+.nav-item:hover .nav-link,
+.nav-item.active .nav-link {
+  color: var(--xmas-red) !important;
+}
+
+.nav-link::after {
+  background: linear-gradient(90deg, var(--xmas-red), var(--primary));
+}
+
+.nav-badge-pill {
+  background-color: var(--xmas-red);
+  color: #ffffff;
+}
+
+.nav-call-banner {
+  color: var(--xmas-pine) !important;
+  border-color: rgba(21, 128, 61, 0.25);
+  background: #f0fdf4;
+}
+
+.nav-call-banner strong {
+  color: var(--xmas-red) !important;
+}
+
+.nav-call-banner svg {
+  stroke: var(--xmas-red) !important;
+}
+
+.nav-call-banner:hover {
+  border-color: var(--xmas-red);
+  background: var(--xmas-red-soft);
+  color: var(--xmas-red-dark) !important;
+}
+
+.dropdown-menu,
+.mega-menu-container {
+  border-top: 3px solid var(--xmas-red);
+}
+
+.mega-header-badge {
+  background-color: var(--xmas-red-soft);
+  color: var(--xmas-red-dark);
+}
+
+.mega-item-icon {
+  background-color: var(--xmas-red-soft);
+  color: var(--xmas-red);
+}
+
+.mega-item-link:hover {
+  background-color: #f4faf6;
+}
+
+.mega-item-link:hover .mega-item-icon {
+  background-color: var(--xmas-pine-mid);
+  color: #ffffff;
+}
+
+.mega-menu-footer-bar {
+  background: linear-gradient(135deg, var(--xmas-pine-deep) 0%, var(--xmas-pine-mid) 100%);
+}
+
+/* ==========================================================================
+   FESTIVE BUTTONS (HIGH CONTRAST)
+   ========================================================================== */
+.btn-header-quote,
+.btn-hero-calc,
+.btn-submit-quote,
+.drawer-quote-btn {
+  background: linear-gradient(135deg, var(--xmas-red) 0%, var(--xmas-red-dark) 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(212, 160, 23, 0.55) !important;
+  box-shadow: 0 6px 18px rgba(185, 28, 28, 0.3) !important;
+}
+
+.btn-header-quote span,
+.btn-header-quote svg,
+.btn-hero-calc span,
+.btn-hero-calc svg,
+.btn-submit-quote span,
+.btn-submit-quote svg,
+.drawer-quote-btn span,
+.drawer-quote-btn svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+}
+
+.btn-header-quote:hover,
+.btn-hero-calc:hover,
+.btn-submit-quote:hover,
+.drawer-quote-btn:hover {
+  background: linear-gradient(135deg, var(--xmas-red-bright) 0%, var(--xmas-red) 100%) !important;
+  box-shadow: 0 10px 24px rgba(185, 28, 28, 0.4) !important;
+}
+
+.sidebar-submit-btn {
+  background: linear-gradient(135deg, var(--xmas-red) 0%, var(--xmas-red-dark) 100%) !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(212, 160, 23, 0.5) !important;
+  box-shadow: 0 6px 18px rgba(185, 28, 28, 0.28) !important;
+}
+
+.sidebar-submit-btn span {
+  color: #ffffff !important;
+}
+
+.sidebar-submit-btn svg {
+  stroke: #ffffff !important;
+}
+
+.sidebar-submit-btn:hover {
+  background: linear-gradient(135deg, var(--xmas-red-bright) 0%, var(--xmas-red) 100%) !important;
+}
+
+/* Keep Gold primary buttons high contrast with holiday glow */
+.btn-primary,
+.btn-gold,
+.loc-btn-gold,
+.adm-btn-gold {
+  box-shadow: 0 8px 22px rgba(212, 160, 23, 0.32), 0 0 0 1px rgba(185, 28, 28, 0.16);
+  color: #171717 !important;
+}
+
+.btn-primary span,
+.btn-gold span,
+.loc-btn-gold span,
+.adm-btn-gold span {
+  color: #171717 !important;
+}
+
+.btn-primary svg,
+.btn-gold svg,
+.loc-btn-gold svg,
+.adm-btn-gold svg {
+  stroke: #171717 !important;
+}
+
+/* Ensure .btn-footer-call placed on light sections stays readable */
+.hero-showcase .btn-footer-call,
+#mainContent > section .btn-footer-call {
+  background: var(--xmas-pine) !important;
+  color: #ffffff !important;
+  border-color: var(--xmas-pine) !important;
+}
+
+.hero-showcase .btn-footer-call span,
+#mainContent > section .btn-footer-call span {
+  color: #ffffff !important;
+}
+
+.hero-showcase .btn-footer-call:hover,
+#mainContent > section .btn-footer-call:hover {
+  background: var(--xmas-red) !important;
+  border-color: var(--xmas-red) !important;
+  color: #ffffff !important;
+}
+
+.btn-secondary:hover {
+  border-color: var(--xmas-red);
+  color: var(--xmas-red-dark);
+  background-color: var(--xmas-red-soft);
+}
+
+/* ==========================================================================
+   HERO SECTIONS (HOME + INNER + BLOG + ALL LOCATIONS)
+   ========================================================================== */
+.hero-showcase {
+  position: relative;
+  background:
+    radial-gradient(circle at 8% 15%, rgba(185, 28, 28, 0.08) 0%, transparent 38%),
+    radial-gradient(circle at 92% 10%, rgba(21, 128, 61, 0.09) 0%, transparent 42%),
+    linear-gradient(180deg, #ffffff 0%, #f1f7f3 100%);
+  border-bottom: 2px solid var(--xmas-border);
+}
+
+.hero-showcase::after {
+  content: "";
+  position: absolute;
+  right: 18px;
+  bottom: 0;
+  width: 210px;
+  height: 150px;
+  pointer-events: none;
+  opacity: 0.16;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 140'%3E%3Cpolygon points='55,14 57.5,19 63,19.8 59,23.5 60,29 55,26.2 50,29 51,23.5 47,19.8 52.5,19' fill='%23D4A017'/%3E%3Cpolygon points='55,26 33,56 77,56' fill='%2315803D'/%3E%3Cpolygon points='55,44 25,82 85,82' fill='%23166534'/%3E%3Cpolygon points='55,66 18,112 92,112' fill='%2314532D'/%3E%3Crect x='49' y='112' width='12' height='18' fill='%2378350F'/%3E%3Ccircle cx='48' cy='52' r='3' fill='%23B91C1C'/%3E%3Ccircle cx='63' cy='72' r='3' fill='%23D4A017'/%3E%3Ccircle cx='42' cy='94' r='3.2' fill='%23B91C1C'/%3E%3Ccircle cx='67' cy='98' r='3' fill='%23D4A017'/%3E%3Cpolygon points='128,34 130,38 134,38.6 131,41.5 131.8,45.5 128,43.5 124.2,45.5 125,41.5 122,38.6 126,38' fill='%23D4A017'/%3E%3Cpolygon points='128,44 110,68 146,68' fill='%2315803D'/%3E%3Cpolygon points='128,59 103,91 153,91' fill='%23166534'/%3E%3Cpolygon points='128,77 97,116 159,116' fill='%2314532D'/%3E%3Crect x='123' y='116' width='10' height='14' fill='%2378350F'/%3E%3Ccircle cx='124' cy='65' r='2.5' fill='%23B91C1C'/%3E%3Ccircle cx='135' cy='83' r='2.5' fill='%23D4A017'/%3E%3Ccircle cx='118' cy='102' r='2.8' fill='%23B91C1C'/%3E%3C/svg%3E");
+}
+
+.hero-pill {
+  background: var(--xmas-red-soft);
+  border-color: rgba(185, 28, 28, 0.35);
+  color: var(--xmas-red-dark);
+}
+
+.hero-showcase .hero-title span.gold {
+  color: var(--xmas-red);
+}
+
+.hero-quote-card {
+  position: relative;
+  border-color: var(--xmas-border);
+  border-top: 5px solid var(--xmas-red);
+  box-shadow: 0 18px 42px rgba(15, 41, 30, 0.12);
+}
+
+.hero-quote-card::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--xmas-candy-stripe);
+  border-radius: 16px 16px 0 0;
+}
+
+.hero-image-card {
+  border-color: #ffffff;
+  box-shadow: 0 20px 44px rgba(15, 41, 30, 0.16);
+}
+
+.hero-floating-badge {
+  border: 1px solid rgba(185, 28, 28, 0.2);
+}
+
+.floating-badge-icon {
+  background-color: var(--xmas-red-soft);
+  color: var(--xmas-red);
+}
+
+/* Dark Hero Banners across Inner, Blog, Service & Location Pages */
+.page-hero-banner,
+.blog-hero,
+.post-hero-wrap,
+.loc-hero,
+.adm-hero-bg,
+.hero-banner,
+.chest-hero,
+.langdon-hero,
+.strath-hero,
+.atha-hero,
+.banff-hero,
+.barr-hero,
+.west-hero,
+.weta-hero,
+.white-hero {
+  position: relative;
+  background:
+    radial-gradient(circle at 86% 18%, rgba(185, 28, 28, 0.26) 0%, transparent 42%),
+    radial-gradient(circle at 14% 85%, rgba(212, 160, 23, 0.18) 0%, transparent 44%),
+    linear-gradient(135deg, var(--xmas-pine-deep) 0%, var(--xmas-pine) 52%, var(--xmas-pine-mid) 100%) !important;
+  border-bottom: 3px solid var(--primary) !important;
+}
+
+.hero-showcase > .site-container,
+.page-hero-banner > .site-container,
+.blog-hero > .site-container,
+.post-hero-wrap > .site-container,
+.loc-hero > .site-container,
+.adm-hero-bg > .site-container,
+.hero-banner > .site-container {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero-banner::after,
+.blog-hero::after,
+.post-hero-wrap::after,
+.loc-hero::after,
+.adm-hero-bg::after,
+.hero-banner::after {
+  content: "";
+  position: absolute;
+  right: 24px;
+  bottom: 0;
+  width: 220px;
+  height: 150px;
+  pointer-events: none;
+  opacity: 0.24;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 140'%3E%3Cpolygon points='55,14 57.5,19 63,19.8 59,23.5 60,29 55,26.2 50,29 51,23.5 47,19.8 52.5,19' fill='%23FACC15'/%3E%3Cpolygon points='55,26 33,56 77,56' fill='%2322C55E'/%3E%3Cpolygon points='55,44 25,82 85,82' fill='%2316A34A'/%3E%3Cpolygon points='55,66 18,112 92,112' fill='%2315803D'/%3E%3Crect x='49' y='112' width='12' height='18' fill='%2392400E'/%3E%3Ccircle cx='48' cy='52' r='3' fill='%23EF4444'/%3E%3Ccircle cx='63' cy='72' r='3' fill='%23FACC15'/%3E%3Ccircle cx='42' cy='94' r='3.2' fill='%23EF4444'/%3E%3Ccircle cx='67' cy='98' r='3' fill='%23FFFFFF'/%3E%3Cpolygon points='128,34 130,38 134,38.6 131,41.5 131.8,45.5 128,43.5 124.2,45.5 125,41.5 122,38.6 126,38' fill='%23FACC15'/%3E%3Cpolygon points='128,44 110,68 146,68' fill='%2322C55E'/%3E%3Cpolygon points='128,59 103,91 153,91' fill='%2316A34A'/%3E%3Cpolygon points='128,77 97,116 159,116' fill='%2315803D'/%3E%3Crect x='123' y='116' width='10' height='14' fill='%2392400E'/%3E%3Ccircle cx='124' cy='65' r='2.5' fill='%23EF4444'/%3E%3Ccircle cx='135' cy='83' r='2.5' fill='%23FACC15'/%3E%3Ccircle cx='118' cy='102' r='2.8' fill='%23FFFFFF'/%3E%3C/svg%3E");
+}
+
+.loc-pill,
+.adm-pill {
+  background: var(--xmas-red-soft) !important;
+  border-color: rgba(185, 28, 28, 0.3) !important;
+  color: var(--xmas-red-dark) !important;
+}
+
+.loc-hero .loc-pill,
+.loc-section-dark .loc-pill,
+.loc-cta-pill,
+.adm-hero-bg .adm-pill,
+.adm-section-dark .adm-pill,
+.adm-cta-pill {
+  background: rgba(185, 28, 28, 0.25) !important;
+  border-color: rgba(250, 204, 21, 0.55) !important;
+  color: #fde68a !important;
+}
+
+/* ==========================================================================
+   CONTENT SECTIONS, CARDS, TRUST BAR & FAQS
+   ========================================================================== */
+.stats-trust-strip {
+  background: linear-gradient(90deg, #ffffff 0%, #f5faf6 50%, #ffffff 100%);
+  border-bottom: 1px solid var(--xmas-border);
+}
+
+.section-subtitle {
+  color: var(--xmas-red);
+}
+
+.why-choose-section,
+.service-cta-box,
+.cta-banner,
+.loc-cta-banner,
+.adm-cta-banner,
+.sidebar-help-widget {
+  background:
+    radial-gradient(circle at 90% 15%, rgba(185, 28, 28, 0.22) 0%, transparent 40%),
+    linear-gradient(135deg, var(--xmas-pine-deep) 0%, var(--xmas-pine-mid) 100%) !important;
+  border-color: rgba(212, 160, 23, 0.28) !important;
+}
+
+.why-card-new {
+  background-color: var(--xmas-pine-mid) !important;
+  border-color: rgba(212, 160, 23, 0.22) !important;
+}
+
+.process-steps-section,
+.faqs-section,
+.testimonials-section {
+  background: linear-gradient(180deg, #ffffff 0%, #f5f9f6 100%);
+}
+
+.modern-service-card:hover,
+.service-card-modern:hover,
+.testimonial-card:hover,
+.blog-card:hover {
+  border-color: var(--xmas-red);
+  box-shadow: 0 14px 32px rgba(15, 41, 30, 0.1);
+}
+
+.blog-card-cat {
+  background-color: var(--xmas-red-soft);
+  color: var(--xmas-red-dark);
+}
+
+.faq-item {
+  border-color: var(--xmas-border);
+}
+
+.faq-item.active {
+  border-color: var(--xmas-red);
+  box-shadow: 0 8px 24px rgba(185, 28, 28, 0.08);
+}
+
+.faq-item.active .faq-indicator {
+  background-color: var(--xmas-red);
+  color: #ffffff;
+  border-color: var(--xmas-red);
+}
+
+.service-sidebar-widget,
+.contact-form-card,
+.contact-map-card,
+.quote-modal-card {
+  border-top: 4px solid var(--xmas-red);
+}
+
+.quote-modal-card {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.quote-modal-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--xmas-candy-stripe);
+}
+
+.sidebar-services-widget {
+  border-top: 4px solid var(--xmas-pine-mid);
+}
+
+.sidebar-service-link:hover,
+.sidebar-service-link.active {
+  background-color: #f0fdf4;
+  color: var(--xmas-pine) !important;
+  border-color: rgba(21, 128, 61, 0.25);
+}
+
+.sidebar-service-link.is-active,
+.sidebar-service-link.is-active:hover {
+  background: var(--xmas-pine) !important;
+  color: #ffffff !important;
+  border-color: var(--xmas-pine) !important;
+}
+
+/* ==========================================================================
+   FOOTER CHRISTMAS STYLING
+   ========================================================================== */
+.site-footer {
+  background: linear-gradient(180deg, var(--xmas-pine) 0%, var(--xmas-pine-deep) 100%);
+  border-top: 5px solid var(--primary);
+}
+
+.pre-footer-banner {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(185, 28, 28, 0.22) 0%, transparent 45%),
+    linear-gradient(135deg, var(--xmas-pine-mid) 0%, var(--xmas-pine-deep) 100%);
+  border-bottom: 1px solid rgba(212, 160, 23, 0.22);
+}
+
+.pre-footer-banner::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  bottom: 0;
+  width: 190px;
+  height: 135px;
+  pointer-events: none;
+  opacity: 0.2;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-position: right bottom;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 140'%3E%3Cpolygon points='55,14 57.5,19 63,19.8 59,23.5 60,29 55,26.2 50,29 51,23.5 47,19.8 52.5,19' fill='%23FACC15'/%3E%3Cpolygon points='55,26 33,56 77,56' fill='%2322C55E'/%3E%3Cpolygon points='55,44 25,82 85,82' fill='%2316A34A'/%3E%3Cpolygon points='55,66 18,112 92,112' fill='%2315803D'/%3E%3Crect x='49' y='112' width='12' height='18' fill='%2392400E'/%3E%3Ccircle cx='48' cy='52' r='3' fill='%23EF4444'/%3E%3Ccircle cx='63' cy='72' r='3' fill='%23FACC15'/%3E%3Ccircle cx='42' cy='94' r='3.2' fill='%23EF4444'/%3E%3Cpolygon points='128,34 130,38 134,38.6 131,41.5 131.8,45.5 128,43.5 124.2,45.5 125,41.5 122,38.6 126,38' fill='%23FACC15'/%3E%3Cpolygon points='128,44 110,68 146,68' fill='%2322C55E'/%3E%3Cpolygon points='128,59 103,91 153,91' fill='%2316A34A'/%3E%3Cpolygon points='128,77 97,116 159,116' fill='%2315803D'/%3E%3Crect x='123' y='116' width='10' height='14' fill='%2392400E'/%3E%3Ccircle cx='124' cy='65' r='2.5' fill='%23EF4444'/%3E%3Ccircle cx='135' cy='83' r='2.5' fill='%23FACC15'/%3E%3C/svg%3E");
+}
+
+.pre-footer-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.xmas-footer-holiday-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(185, 28, 28, 0.28);
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  color: #fde68a;
+  font-family: var(--font-nav);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  margin-bottom: 12px;
+}
+
+.xmas-footer-tree-icon {
+  width: 18px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
+#footerMapSection.footer-map-strip {
+  background-color: transparent;
+}
+
+.footer-badge-tag {
+  background: rgba(185, 28, 28, 0.25);
+  border-color: rgba(248, 113, 113, 0.4);
+  color: #fde68a;
+}
+
+.footer-links-list a:hover {
+  color: #fde047;
+}
+
+/* ==========================================================================
+   LIGHTWEIGHT CSS SNOWFALL OVERLAY (COMPOSITOR-ONLY)
+   ========================================================================== */
+.xmas-snow-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 9990;
+  overflow: hidden;
+  display: none;
+}
+
+.xmas-snowflake {
+  position: absolute;
+  top: -16px;
+  left: var(--x, 50%);
+  width: var(--s, 6px);
+  height: var(--s, 6px);
+  border-radius: 50%;
+  background: radial-gradient(circle, #ffffff 40%, rgba(255, 255, 255, 0.35) 100%);
+  box-shadow: 0 0 6px rgba(255, 255, 255, 0.85), 0 0 2px rgba(15, 41, 30, 0.15);
+  opacity: var(--o, 0.72);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html:not([data-xmas-snow="paused"]) .xmas-snow-layer {
+    display: block;
+  }
+
+  html:not([data-xmas-snow="paused"]) .xmas-snowflake {
+    animation: xmasSnowFall var(--d, 13s) linear var(--delay, 0s) infinite;
+  }
+}
+
+html[data-xmas-snow="paused"] .xmas-snow-layer {
+  display: none !important;
+}
+
+@keyframes xmasSnowFall {
+  0% {
+    transform: translate3d(0, -16px, 0);
+  }
+  50% {
+    transform: translate3d(var(--sway, 24px), 52vh, 0);
+  }
+  100% {
+    transform: translate3d(calc(var(--sway, 24px) * -0.5), 106vh, 0);
+  }
+}
+
+@media (max-width: 640px) {
+  .xmas-holiday-ribbon-inner {
+    justify-content: center;
+    text-align: center;
+  }
+  .xmas-quote-btn-wrap {
+    display: none;
+  }
+  .hero-showcase::after,
+  .page-hero-banner::after,
+  .blog-hero::after,
+  .post-hero-wrap::after,
+  .loc-hero::after,
+  .adm-hero-bg::after,
+  .hero-banner::after,
+  .pre-footer-banner::after {
+    width: 130px;
+    height: 96px;
+    opacity: 0.14;
+  }
+}

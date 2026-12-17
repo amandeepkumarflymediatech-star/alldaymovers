@@ -13,6 +13,7 @@ import { QuoteModalProvider } from "./QuoteModalContext";
 import { SiteHeader } from "./SiteHeader";
 import { QuoteModal } from "./QuoteModal";
 import { SiteFooter } from "./SiteFooter";
+import { ChristmasSnowfall } from "./ChristmasTheme";
 
 export function SiteChrome({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -66,11 +67,17 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
     <>
       <link rel="stylesheet" href="/assets/css/style.css" precedence="default" />
       <QuoteModalProvider>
+        <ChristmasSnowfall />
         <SiteHeader />
         <QuoteModal />
         {children}
         <SiteFooter />
       </QuoteModalProvider>
+      <link
+        rel="stylesheet"
+        href="/assets/css/christmas-theme.css?v=8"
+        precedence="christmas"
+      />
     </>
   );
 }

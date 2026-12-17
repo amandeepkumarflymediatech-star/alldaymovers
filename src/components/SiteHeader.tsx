@@ -4,6 +4,10 @@ import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useQuoteModal } from "./QuoteModalContext";
+import {
+  ChristmasHolidayRibbon,
+  ChristmasSantaHat,
+} from "./ChristmasTheme";
 
 const ABOUT_LINKS = [
   { title: "About Us", href: "/about-us/" },
@@ -249,6 +253,7 @@ export function SiteHeader() {
   return (
     <>
       <header className="site-header" id="siteHeader">
+        <ChristmasHolidayRibbon />
         {/* Top Bar Header */}
         <div className="top-bar-header">
           <div className="site-container">
@@ -370,18 +375,21 @@ export function SiteHeader() {
               </div>
 
               <div className="header-actions">
-                <button
-                  type="button"
-                  className="btn-header-quote"
-                  id="headerQuoteBtn"
-                  onClick={openQuoteModal}
-                >
-                  <span>GET A FREE QUOTE</span>
-                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                    <polyline points="12 5 19 12 12 19" />
-                  </svg>
-                </button>
+                <span className="xmas-quote-btn-wrap">
+                  <ChristmasSantaHat />
+                  <button
+                    type="button"
+                    className="btn-header-quote"
+                    id="headerQuoteBtn"
+                    onClick={openQuoteModal}
+                  >
+                    <span>GET A FREE QUOTE</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                      <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                  </button>
+                </span>
 
                 <button
                   type="button"
