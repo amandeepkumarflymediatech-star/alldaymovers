@@ -75,7 +75,7 @@ export function SiteChrome({ children }: { children: React.ReactNode }) {
       </QuoteModalProvider>
       <link
         rel="stylesheet"
-        href="/assets/css/christmas-theme.css?v=8"
+        href="/assets/css/christmas-theme.css?v=9"
         precedence="christmas"
       />
     </>

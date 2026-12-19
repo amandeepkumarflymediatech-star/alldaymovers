@@ -1,12 +1,35 @@
 import type { Metadata } from "next";
 import React from "react";
 import { headers } from "next/headers";
+import { Cormorant_Garamond, DM_Sans, Manrope } from "next/font/google";
 import { SiteChrome } from "@/components/SiteChrome";
 import { ScriptSnippetRunner } from "@/components/ScriptSnippetRunner";
 import { JsonLd } from "@/components/JsonLd";
 import { getGlobalScripts } from "@/lib/settings-db";
 import { resolveHeadJsonLdForRequest } from "@/lib/head-seo";
 import { parseGlobalSnippets } from "@/lib/head-scripts";
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-next-heading",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-next-nav",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700", "800"],
+  variable: "--font-next-body",
+  display: "swap",
+});
 
 export const dynamic = "force-dynamic";
 
@@ -56,18 +79,11 @@ export default async function RootLayout({
     : parseGlobalSnippets(globalHeadScripts, globalFooterScripts);
 
   return (
-    <html lang="en-CA">
+    <html
+      lang="en-CA"
+      className={`${cormorant.variable} ${dmSans.variable} ${manrope.variable}`}
+    >
       <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet"
-        />
         <JsonLd schemas={headJsonLd} />
         {headTags.map((item, idx) => {
           const key = `adm-head-${idx}`;

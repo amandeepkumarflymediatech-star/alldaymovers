@@ -543,6 +543,16 @@ body {
   color: var(--xmas-red);
 }
 
+.journey-stage-tag {
+  color: var(--xmas-red-dark);
+  background: var(--xmas-red-soft);
+}
+
+.card-badge-category {
+  color: var(--xmas-red-dark);
+  background-color: var(--xmas-red-soft);
+}
+
 .why-choose-section,
 .service-cta-box,
 .cta-banner,

@@ -1,8 +1,9 @@
 "use client";
 
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useMemo, useRef } from "react";
 import { useRouter } from "next/navigation";
 import type { PageData } from "@/types/site";
+import { optimizePageBodyHtml } from "@/lib/html-perf";
 import {
   showErrorAlert,
   showSuccessAlert,
@@ -38,6 +39,10 @@ declare global {
 export function PageContentRenderer({ page }: { page: PageData }) {
   const router = useRouter();
   const containerRef = useRef<HTMLDivElement | null>(null);
+  const optimizedBodyHtml = useMemo(
+    () => optimizePageBodyHtml(page.bodyHtml, page.slug),
+    [page.bodyHtml, page.slug]
+  );
 
   useEffect(() => {
     const root = containerRef.current;
@@ -118,17 +123,36 @@ export function PageContentRenderer({ page }: { page: PageData }) {
         src.includes("youtube-nocookie.com") ||
         src.includes("google.com/maps")
       ) {
-        if (iframe.getAttribute("loading") === "lazy") {
-          iframe.setAttribute("loading", "eager");
-        }
         if (iframe.getAttribute("referrerpolicy") !== "strict-origin-when-cross-origin") {
           iframe.setAttribute("referrerpolicy", "strict-origin-when-cross-origin");
           iframe.referrerPolicy = "strict-origin-when-cross-origin";
-          // Reload embed once with strict-origin-when-cross-origin referrer
-          iframe.src = src;
         }
       }
     });
+
+    // Click-to-play handler for lightweight YouTube facade embeds
+    const onYtFacadeClick = (e: MouseEvent) => {
+      const target = e.target as HTMLElement | null;
+      const btn = target?.closest<HTMLButtonElement>(".yt-facade-btn");
+      if (!btn) return;
+      const videoId = btn.getAttribute("data-yt-id");
+      if (!videoId) return;
+      const title = btn.getAttribute("data-yt-title") || "YouTube video";
+
+      const iframe = document.createElement("iframe");
+      iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(
+        videoId
+      )}?autoplay=1&rel=0`;
+      iframe.title = title;
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.setAttribute("frameborder", "0");
+      btn.replaceWith(iframe);
+    };
+    root.addEventListener("click", onYtFacadeClick);
+    cleanups.push(() => root.removeEventListener("click", onYtFacadeClick));
 
     // 2. Global helpers expected by inline onclick/onsubmit attributes in migrated HTML
     window.setFormMoveType = (btn: HTMLElement, val: string) => {
@@ -671,10 +695,10 @@ export function PageContentRenderer({ page }: { page: PageData }) {
           <main
             id={page.mainId || undefined}
             className={page.mainClass || undefined}
-            dangerouslySetInnerHTML={{ __html: page.bodyHtml }}
+            dangerouslySetInnerHTML={{ __html: optimizedBodyHtml }}
           />
         ) : (
-          <div dangerouslySetInnerHTML={{ __html: page.bodyHtml }} />
+          <div dangerouslySetInnerHTML={{ __html: optimizedBodyHtml }} />
         )}
       </div>
     </>

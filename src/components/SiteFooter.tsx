@@ -93,6 +93,10 @@ export function SiteFooter() {
                     src="/assets/images/logo.png"
                     alt="AllDay Movers Calgary"
                     className="footer-logo-img"
+                    width={881}
+                    height={201}
+                    loading="lazy"
+                    decoding="async"
                   />
                 </Link>
               </div>

@@ -16,18 +16,18 @@
  * Navigation / Buttons: "DM Sans", sans-serif
  */
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,500&family=Manrope:wght@300;400;500;600;700;800&display=swap');
+/* Fonts are self-hosted via next/font/google in src/app/layout.tsx */
 
 :root {
     --primary: #D4A017;
-    --primary-dark: #b6870f;
+    --primary-dark: #9A6E04;
     --primary-light: #e5b638;
     --primary-subtle: rgba(212, 160, 23, 0.12);
     --dark: #171717;
     --dark-surface: #202020;
     --dark-muted: #2b2b2b;
-    --body: #555555;
-    --body-light: #777777;
+    --body: #4b5563;
+    --body-light: #595959;
     --white: #FFFFFF;
     --off-white: #F8F7F3;
     --soft-gold: #FBF4DE;
@@ -35,9 +35,9 @@
     --border: #E8E5DD;
     --border-dark: #2a2a2a;
     
-    --font-heading: "Cormorant Garamond", Georgia, serif;
-    --font-body: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    --font-nav: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-heading: var(--font-next-heading, "Cormorant Garamond"), Georgia, serif;
+    --font-body: var(--font-next-body, "Manrope"), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-nav: var(--font-next-nav, "DM Sans"), -apple-system, BlinkMacSystemFont, sans-serif;
     
     --radius-sm: 6px;
     --radius-md: 10px;
@@ -299,6 +299,7 @@ button, input, select, textarea {
 .brand-logo-img {
     height: 60px;
     width: auto;
+    aspect-ratio: 881 / 201;
     object-fit: contain;
     transition: var(--transition);
 }
@@ -363,7 +364,7 @@ button, input, select, textarea {
     font-size: 11px;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    color: #888888;
+    color: #595959;
     font-weight: 600;
 }
 
@@ -378,7 +379,7 @@ button, input, select, textarea {
 .info-subtext {
     font-family: var(--font-body);
     font-size: 11px;
-    color: #888888;
+    color: #595959;
 }
 
 .header-actions {
@@ -1441,6 +1442,7 @@ button, input, select, textarea {
     text-align: left;
 }
 
+.hero-quote-card-header h2,
 .hero-quote-card-header h3 {
     font-size: 24px;
     color: var(--dark);
@@ -1829,7 +1831,7 @@ button, input, select, textarea {
 }
 
 .why-choose-section .section-desc {
-    color: #aaaaaa;
+    color: #cbd5e1;
 }
 
 .why-choose-grid {
@@ -2098,8 +2100,8 @@ button, input, select, textarea {
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 1px;
-    color: var(--primary);
-    background: rgba(212, 160, 23, 0.1);
+    color: var(--primary-dark);
+    background: rgba(212, 160, 23, 0.14);
     padding: 3px 10px;
     border-radius: 20px;
     margin-bottom: 10px;
@@ -2208,7 +2210,7 @@ button, input, select, textarea {
 
 .testimonial-status {
     font-size: 12px;
-    color: #888;
+    color: #595959;
 }
 
 /* --- Complete FAQs (2-Column Modern Grid) --- */
@@ -2434,7 +2436,7 @@ button, input, select, textarea {
 }
 
 .pre-footer-content p {
-    color: #aaaaaa;
+    color: #cbd5e1;
     font-size: 15px;
     max-width: 600px;
 }
@@ -2501,6 +2503,7 @@ button, input, select, textarea {
 .footer-logo-img {
     height: 48px;
     width: auto;
+    aspect-ratio: 881 / 201;
     display: block;
     filter: none;
 }
@@ -2508,7 +2511,7 @@ button, input, select, textarea {
 .footer-about-text {
     font-size: 14px;
     line-height: 1.65;
-    color: #aaaaaa;
+    color: #cbd5e1;
     margin-bottom: 20px;
 }
 
@@ -4176,6 +4179,116 @@ button, input, select, textarea {
     border: 0;
     display: block;
     z-index: 1;
+}
+
+/* Lightweight Click-to-Play YouTube Facade */
+.yt-facade-btn {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    border: 0;
+    background: #0b192c;
+    cursor: pointer;
+    display: block;
+    overflow: hidden;
+}
+
+.yt-facade-btn img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.yt-facade-btn:hover img {
+    transform: scale(1.04);
+}
+
+.yt-facade-play {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 62px;
+    height: 44px;
+    border-radius: 12px;
+    background: rgba(185, 28, 28, 0.94);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.yt-facade-btn:hover .yt-facade-play {
+    background: #dc2626;
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.yt-facade-btn:focus-visible {
+    outline: 3px solid #D4A017;
+    outline-offset: -3px;
+}
+
+/* Critical Ribbon Structural Rules (prevents CLS before theme stylesheet arrives) */
+.xmas-holiday-ribbon {
+    min-height: 38px;
+    font-family: var(--font-nav);
+    font-size: 12.5px;
+    line-height: 1.4;
+}
+
+.xmas-holiday-ribbon-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: 36px;
+    padding: 6px 0;
+    flex-wrap: wrap;
+}
+
+.xmas-ribbon-copy {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    flex-wrap: wrap;
+}
+
+.xmas-ribbon-tree-icon {
+    width: 20px;
+    height: 23px;
+    flex-shrink: 0;
+}
+
+.xmas-ribbon-badge {
+    display: inline-flex;
+    align-items: center;
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 2px 9px;
+    border-radius: 9999px;
+    white-space: nowrap;
+}
+
+.xmas-snow-toggle-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-radius: 9999px;
+    padding: 3px 11px;
+    font-family: var(--font-nav);
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 #homeVideoSection .home-video-title {

@@ -325,6 +325,10 @@ export function SiteHeader() {
                     src="/assets/images/logo.png"
                     alt="AllDay Movers Calgary"
                     className="brand-logo-img"
+                    width={881}
+                    height={201}
+                    decoding="async"
+                    fetchPriority="high"
                   />
                 </Link>
               </div>
@@ -594,7 +598,14 @@ export function SiteHeader() {
       >
         <div className="drawer-header">
           <div className="drawer-logo">
-            <img src="/assets/images/logo.png" alt="AllDay Movers Calgary" />
+            <img
+              src="/assets/images/logo.png"
+              alt="AllDay Movers Calgary"
+              width={881}
+              height={201}
+              loading="lazy"
+              decoding="async"
+            />
           </div>
           <button
             type="button"
